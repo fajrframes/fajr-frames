@@ -481,10 +481,11 @@ async function main() {
 
   /* What happened to posts that were due: sent, or failed with Buffer's reason. */
   if (live) {
-    for (const post of history.posts.filter(x => x.status === 'scheduled' && x.bufferPostId && Date.parse(x.dueAt) < Date.now() - 5 * 60 * 1000)) {
+    /* All waiting posts are checked: a post can also go out early (for example with Share now in Buffer). */
+    for (const post of history.posts.filter(x => x.status === 'scheduled' && x.bufferPostId)) {
       try {
         const st = await buffer.postStatus(post.bufferPostId);
-        if (st.status === 'sent') { post.status = 'sent'; post.sentAt = st.sentAt; post.link = st.externalLink; }
+        if (st.status === 'sent') { post.status = 'sent'; post.sentAt = st.sentAt; post.link = st.externalLink; if (st.sentAt && Math.abs(Date.parse(st.sentAt) - Date.parse(post.dueAt)) > 3600e3) { log(`Post planned for ${post.dueAt} (${post.kind}) went out early, at ${st.sentAt}`); post.plannedFor = post.dueAt; post.dueAt = st.sentAt; } }
         else if (st.status === 'error') { post.status = 'failed'; post.error = st.error?.message || 'unknown'; log(`Post ${post.dueAt} (${post.kind}) failed in Buffer: ${post.error}`); }
       } catch (e) { if (/not found/i.test(e.message)) post.status = 'missing'; }
     }
