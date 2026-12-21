@@ -1349,8 +1349,9 @@
         }
       ],
       "bufferPostId": "6b2913c347258d916e23c128",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T11:55:47.929Z"
+      "status": "missing",
+      "createdAt": "2026-12-21T11:55:47.929Z",
+      "note": "Not found in Buffer when moving on 2026-12-21"
     },
     {
       "date": "2026-12-28",

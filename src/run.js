@@ -163,7 +163,10 @@ async function main() {
         log(`Moved Buffer post ${post.bufferPostId}: ${post.dueAt} -> ${to.dueAt}`);
         post.movedFrom = post.dueAt; post.dueAt = to.dueAt; post.date = to.day; post.slot = to.time;
         writeJson(histFile, history);
-      } catch (e) { log(`Could not move ${post.bufferPostId}: ${e.message}`); }
+      } catch (e) {
+        log(`Could not move ${post.bufferPostId}: ${e.message}`);
+        if (/not ?found/i.test(e.message)) { post.status = 'missing'; writeJson(histFile, history); }
+      }
     }
   }
 
