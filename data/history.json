@@ -1439,8 +1439,9 @@
         }
       ],
       "bufferPostId": "6b29153e30765c7d27f4b63d",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T12:02:07.149Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T12:02:07.149Z",
+      "deletedAt": "2026-12-21T12:06:53.653Z"
     },
     {
       "date": "2026-12-28",
@@ -1529,8 +1530,9 @@
         }
       ],
       "bufferPostId": "6b29154d0490cf808162043b",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T12:02:21.918Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T12:02:21.918Z",
+      "deletedAt": "2026-12-21T12:06:53.922Z"
     },
     {
       "date": "2026-12-28",
@@ -1619,8 +1621,9 @@
         }
       ],
       "bufferPostId": "6b29155c757db72e6df7fe3e",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T12:02:36.368Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T12:02:36.368Z",
+      "deletedAt": "2026-12-21T12:06:54.122Z"
     },
     {
       "date": "2026-12-29",
@@ -1709,8 +1712,9 @@
         }
       ],
       "bufferPostId": "6b29156a0490cf80816213a6",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T12:02:50.911Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T12:02:50.911Z",
+      "deletedAt": "2026-12-21T12:06:54.392Z"
     },
     {
       "date": "2026-12-29",
@@ -1799,8 +1803,9 @@
         }
       ],
       "bufferPostId": "6b29157a5697d6cc9214fbf7",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T12:03:06.246Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T12:03:06.246Z",
+      "deletedAt": "2026-12-21T12:06:54.611Z"
     },
     {
       "date": "2026-12-29",
@@ -1889,8 +1894,9 @@
         }
       ],
       "bufferPostId": "6b29158847258d916e24aeca",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T12:03:21.217Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T12:03:21.217Z",
+      "deletedAt": "2026-12-21T12:06:54.796Z"
     },
     {
       "date": "2026-12-30",
@@ -1979,8 +1985,9 @@
         }
       ],
       "bufferPostId": "6b2915985697d6cc92150d04",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T12:03:36.713Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T12:03:36.713Z",
+      "deletedAt": "2026-12-21T12:06:55.000Z"
     },
     {
       "date": "2026-12-30",
@@ -2069,8 +2076,729 @@
         }
       ],
       "bufferPostId": "6b2915a70490cf808162305f",
+      "status": "deleted",
+      "createdAt": "2026-12-21T12:03:51.912Z",
+      "deletedAt": "2026-12-21T12:06:55.284Z"
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "07:00",
+      "dueAt": "2026-12-28T07:00:00.000Z",
+      "name": "2026-12-28_0700",
+      "theme": "dhikr",
+      "hook": "A reminder every time you pick up your phone",
+      "texts": [
+        "q01",
+        "q12",
+        "d02",
+        "d03"
+      ],
+      "title": "A reminder every time you pick up your phone",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "2700931",
+          "url": "https://pixabay.com/get/gb4cbf50e16485a1062f83313c7fcd3a462d73602958159f97f1a42df13b1b518c347054c9698474d2e18f86e17a8f9ed9b576a5e93d99b1e9f3580cc7c4ec568_1280.jpg",
+          "page": "https://pixabay.com/photos/cloud-blue-white-landscape-2700931/",
+          "author": "Engin_Akyurt",
+          "license": "Pixabay Content License",
+          "w": 4996,
+          "h": 7490,
+          "query": "soft clouds"
+        },
+        {
+          "provider": "pixabay",
+          "id": "5765139",
+          "url": "https://pixabay.com/get/gaa65050cca740adf6e18fc4efee7030eb81e88e898e68bf529355024af149e6fc0f4a36f2b3f903135c6df4eb83e23f654d6c1f532dd31994ef654b24d245c32_1280.jpg",
+          "page": "https://pixabay.com/photos/lake-hill-sky-reflection-water-5765139/",
+          "author": "Lido5",
+          "license": "Pixabay Content License",
+          "w": 2160,
+          "h": 4830,
+          "query": "still water reflection"
+        },
+        {
+          "provider": "pixabay",
+          "id": "10283229",
+          "url": "https://pixabay.com/get/gca3439a84fc7d53a1345247c65eed6a60d71b70ee85f4e2083e0d370b15fdbbc87ce8a68fcaac5415ec4ea4b8ba24b729ab61548ab293e00d350d2ea18ada193_1280.jpg",
+          "page": "https://pixabay.com/photos/cup-ceramic-traditional-teapot-10283229/",
+          "author": "ahuanzuishuai111",
+          "license": "Pixabay Content License",
+          "w": 5304,
+          "h": 7952,
+          "query": "still water reflection"
+        },
+        {
+          "provider": "pixabay",
+          "id": "4867809",
+          "url": "https://pixabay.com/get/g607f3a0a3923998ca88bd9f14fcf6321ba01861e49622fb65442abea3e39864037a6406a39e2162443a046338e47bf006357d0d6403954ee4986d9ee0731b146_1280.jpg",
+          "page": "https://pixabay.com/photos/forest-tree-trunk-autumn-leaves-4867809/",
+          "author": "fietzfotos",
+          "license": "Pixabay Content License",
+          "w": 3362,
+          "h": 5043,
+          "query": "forest sunbeams"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Aref Ruqaa"
+        }
+      ],
+      "bufferPostId": "6b29167f5697d6cc921579ad",
       "status": "scheduled",
-      "createdAt": "2026-12-21T12:03:51.912Z"
+      "createdAt": "2026-12-21T12:07:27.855Z"
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "12:00",
+      "dueAt": "2026-12-28T12:00:00.000Z",
+      "name": "2026-12-28_1200",
+      "theme": "hope",
+      "hook": "For the hard week you are having",
+      "texts": [
+        "q05",
+        "q35",
+        "q09",
+        "q20"
+      ],
+      "title": "For the hard week you are having",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "3563483",
+          "url": "https://pixabay.com/get/g584d70a81ae991191ebf775af8ec9b2ab5088ff3c9561aac004e819b67533f40903316f369e0cdd8015af4a65493e62499d30a5caa128e1288881f2c704b606a_1280.jpg",
+          "page": "https://pixabay.com/photos/lighthouse-coast-sunset-clouds-3563483/",
+          "author": "NikolasV",
+          "license": "Pixabay Content License",
+          "w": 3812,
+          "h": 5732,
+          "query": "dawn horizon sea"
+        },
+        {
+          "provider": "pixabay",
+          "id": "4814610",
+          "url": "https://pixabay.com/get/gb1a1b2856c3d37459e08c26c9d075b029f24d6ff0173ec7e327d3efdb78ed1f089d455c698efb4efd5e3110db94f3385cbe049724daa9b9d3587578d74f7ede7_1280.jpg",
+          "page": "https://pixabay.com/photos/kayak-boat-paddle-kayaking-lake-4814610/",
+          "author": "PattiRey",
+          "license": "Pixabay Content License",
+          "w": 3024,
+          "h": 4032,
+          "query": "sunrise clouds"
+        },
+        {
+          "provider": "pixabay",
+          "id": "211078",
+          "url": "https://pixabay.com/get/g5a9d5b3bede56072455acffe2d615ecdd68fbc8a2568209dd3ef7a8879b0b41c2f67d209448aff81138ee587321102528d60deb6e0c78adbe514bb541bfe168d_1280.jpg",
+          "page": "https://pixabay.com/photos/forest-trees-fall-sunset-211078/",
+          "author": "khfalk",
+          "license": "Pixabay Content License",
+          "w": 3456,
+          "h": 5184,
+          "query": "light through forest"
+        },
+        {
+          "provider": "pixabay",
+          "id": "5264558",
+          "url": "https://pixabay.com/get/g92b34072594176bd198b8e3f833954451bd96a9cf853bd3469f1abce361dc98d46d5f2b3fbe30053c48d302595fa75896b55a30b4a6a723997807bdfc6ab6d33_1280.jpg",
+          "page": "https://pixabay.com/photos/tree-path-nature-landscape-trees-5264558/",
+          "author": "AJS1",
+          "license": "Pixabay Content License",
+          "w": 3963,
+          "h": 4961,
+          "query": "light through forest"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "sand",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "split",
+          "grade": "warm",
+          "paper": "sand",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "sand",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "sand",
+          "font": "Amiri Quran"
+        }
+      ],
+      "bufferPostId": "6b29168d47258d916e254237",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T12:07:42.014Z"
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "18:00",
+      "dueAt": "2026-12-28T18:00:00.000Z",
+      "name": "2026-12-28_1800",
+      "theme": "names",
+      "hook": "Which Name of Allah do you need today?",
+      "texts": [
+        "n14",
+        "n22",
+        "n00",
+        "n12"
+      ],
+      "title": "Which Name of Allah do you need today?",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "8117525",
+          "url": "https://pixabay.com/get/g1e4c78d7b4aaf11971c778f56eafd9503cea1687ccd5e9468108a97be9418b4222e673f66d36595ca8837c9cbdfe61437d87e11446e34e948b54b230fd466e8d_1280.jpg",
+          "page": "https://pixabay.com/photos/mountain-road-highway-spring-8117525/",
+          "author": "George59",
+          "license": "Pixabay Content License",
+          "w": 2836,
+          "h": 4276,
+          "query": "clouds above mountains"
+        },
+        {
+          "provider": "pixabay",
+          "id": "10365581",
+          "url": "https://pixabay.com/get/g9cceb4a09e44b392f701e2de8f24d27e637af363a39f47aaec497352ee95c34173bd69d8a41c4149d04768c4f9ad68606ea002e4457153c0a9c6f5a554805984_1280.jpg",
+          "page": "https://pixabay.com/photos/coast-sea-clouds-calm-waves-10365581/",
+          "author": "Engin_Akyurt",
+          "license": "Pixabay Content License",
+          "w": 7500,
+          "h": 10000,
+          "query": "ocean horizon"
+        },
+        {
+          "provider": "pixabay",
+          "id": "534029",
+          "url": "https://pixabay.com/get/gf911737caa3b46972fec3f64dac3626193b9311e178a34112451bf15f2a428724f43020e20785d0d9d63639f1c290f45c8febb6f1e13be53266c11f794ba844a_1280.jpg",
+          "page": "https://pixabay.com/photos/clouds-sun-heaven-nature-sunlight-534029/",
+          "author": "mko",
+          "license": "Pixabay Content License",
+          "w": 1536,
+          "h": 2048,
+          "query": "clouds above mountains"
+        },
+        {
+          "provider": "pixabay",
+          "id": "9442958",
+          "url": "https://pixabay.com/get/g88f7488087cefb2ee9aa129eea4766a7c22ca3c40481dcf5c55dad7d6635c2daa8a08965f90b09839b70906362d25e4c58893e12ddffebee9679a5527666ae22_1280.jpg",
+          "page": "https://pixabay.com/photos/desert-dunes-road-nature-namibia-9442958/",
+          "author": "Haim_Charbit",
+          "license": "Pixabay Content License",
+          "w": 3212,
+          "h": 5088,
+          "query": "misty valley"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Reem Kufi"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Amiri"
+        }
+      ],
+      "bufferPostId": "6b29169d757db72e6df89a1b",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T12:07:57.723Z"
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "07:00",
+      "dueAt": "2026-12-29T07:00:00.000Z",
+      "name": "2026-12-29_0700",
+      "theme": "hope",
+      "hook": "Lock screens for the days that feel heavy",
+      "texts": [
+        "q27",
+        "q26",
+        "q36",
+        "q46"
+      ],
+      "title": "Lock screens for the days that feel heavy",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "6118180",
+          "url": "https://pixabay.com/get/ge3de42bb4719e896aa9a854f1a2420a2a9378a9903315484e37ae6c87c8a4cd151a862b9ccb1ebeb780dc5a191215d51d1900936d6b70b59f237208ca530c183_1280.jpg",
+          "page": "https://pixabay.com/photos/mountains-snow-sunset-sunrise-ice-6118180/",
+          "author": "RyanK14",
+          "license": "Pixabay Content License",
+          "w": 4480,
+          "h": 6720,
+          "query": "mountain sunrise"
+        },
+        {
+          "provider": "pixabay",
+          "id": "5011715",
+          "url": "https://pixabay.com/get/gbad3fced27337fb4bc9279cd087a66bf07862cb86914dc672cd0f66c1bdf5e936a2d57a16a709236e90310b55922a45643b4d9f7e689c28f0c4fccbf9eef1482_1280.jpg",
+          "page": "https://pixabay.com/photos/lake-water-calm-nature-landscape-5011715/",
+          "author": "JessicaKwok",
+          "license": "Pixabay Content License",
+          "w": 2592,
+          "h": 3888,
+          "query": "mountain sunrise"
+        },
+        {
+          "provider": "pixabay",
+          "id": "3631349",
+          "url": "https://pixabay.com/get/gb62e27c4c7f475f648df050d3d53bdb29fbfc7a85bc53f273eb17e6f925cba765ebc2e5a4f1bd9aa013c28965e113f5f29fc6303facdf0018042916bd66faae4_1280.jpg",
+          "page": "https://pixabay.com/photos/mountain-nature-flowers-sky-alpine-3631349/",
+          "author": "9180269",
+          "license": "Pixabay Content License",
+          "w": 4480,
+          "h": 6720,
+          "query": "mountain sunrise"
+        },
+        {
+          "provider": "pixabay",
+          "id": "5162263",
+          "url": "https://pixabay.com/get/g5777d0b5fcdb61c404855c48edeae5916df2443368dd640ad2ab7592a3124df0d1cf2ac15ba9f8b29170827b6e59bc4d572323c846ff28352729d8c4d860660a_1280.jpg",
+          "page": "https://pixabay.com/photos/sunrise-sea-ocean-beach-travel-5162263/",
+          "author": "Anestiev",
+          "license": "Pixabay Content License",
+          "w": 3913,
+          "h": 5869,
+          "query": "sun rays clouds"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "clay",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "clay",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "clay",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "arch",
+          "grade": "warm",
+          "paper": "clay",
+          "font": "Amiri Quran"
+        }
+      ],
+      "bufferPostId": "6b2916ab0490cf808162b3cc",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T12:08:11.982Z"
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "12:00",
+      "dueAt": "2026-12-29T12:00:00.000Z",
+      "name": "2026-12-29_1200",
+      "theme": "dua",
+      "hook": "Short duas to keep on your phone",
+      "texts": [
+        "q44",
+        "q06",
+        "q21",
+        "q45"
+      ],
+      "title": "Short duas to keep on your phone",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "4646114",
+          "url": "https://pixabay.com/get/gdf63691742d070cf849beb331675dfc21f8a980971e311f93f96edc2b1d71e8c5838114b506334bff7a8d1eaa11257c0212580dad9bf50b8492a55074ae9be79_1280.jpg",
+          "page": "https://pixabay.com/photos/valley-river-mountain-landscape-4646114/",
+          "author": "treytallent",
+          "license": "Pixabay Content License",
+          "w": 4000,
+          "h": 5000,
+          "query": "starry sky mountains"
+        },
+        {
+          "provider": "pixabay",
+          "id": "6572403",
+          "url": "https://pixabay.com/get/g943d273639cc167b500ba62831cdf81c68a011f9e00e997dbebbba28c16422907fb31bb883617595804552c461822afaefc62ac444e08edcb0b20379797bd25f_1280.jpg",
+          "page": "https://pixabay.com/photos/apartment-living-room-6572403/",
+          "author": "kieumy16021997",
+          "license": "Pixabay Content License",
+          "w": 3648,
+          "h": 5472,
+          "query": "window light"
+        },
+        {
+          "provider": "pixabay",
+          "id": "8512489",
+          "url": "https://pixabay.com/get/g23d028f0e8dae34d2e4b17a203479816002b261ce0441ed67a42a0ff21fa6a6f94bf6b4ab8f08387feec5103651914969fd7eeea6293520fb032a3a95ac7abdb_1280.jpg",
+          "page": "https://pixabay.com/photos/coffee-snow-window-cozy-warm-8512489/",
+          "author": "JillWellington",
+          "license": "Pixabay Content License",
+          "w": 3840,
+          "h": 5760,
+          "query": "window light"
+        },
+        {
+          "provider": "pixabay",
+          "id": "5718302",
+          "url": "https://pixabay.com/get/g85786efb5a98c68c76cbc725a3e3ebeaab1ef023199b5f1d3aefe6367b03fcd3e3524c9252da38183a236f768e8b4fd23853a7da08759405506c2214f759ee27_1280.jpg",
+          "page": "https://pixabay.com/photos/milky-way-stars-night-evening-5718302/",
+          "author": "Mirkowa73",
+          "license": "Pixabay Content License",
+          "w": 4421,
+          "h": 6674,
+          "query": "night sky stars"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "dusk",
+          "paper": "black",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "dusk",
+          "paper": "black",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "dusk",
+          "paper": "black",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "dusk",
+          "paper": "black",
+          "font": "Amiri Quran"
+        }
+      ],
+      "bufferPostId": "6b2916ba5697d6cc921593c4",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T12:08:27.068Z"
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "18:00",
+      "dueAt": "2026-12-29T18:00:00.000Z",
+      "name": "2026-12-29_1800",
+      "theme": "tawakkul",
+      "hook": "He is closer than you think",
+      "texts": [
+        "h03",
+        "q10",
+        "q42",
+        "q07"
+      ],
+      "title": "He is closer than you think",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "4720927",
+          "url": "https://pixabay.com/get/gf154903f65e5a96f239d385caf9e5c2efb348278baa94d87d02ed3dd470795a6823bbbdb1c3947f7ead26880993dd087fd376adeb1353b13991eb2a95b838b47_1280.jpg",
+          "page": "https://pixabay.com/photos/tree-landscape-green-grass-clouds-4720927/",
+          "author": "RitaE",
+          "license": "Pixabay Content License",
+          "w": 4000,
+          "h": 6000,
+          "query": "lone tree field"
+        },
+        {
+          "provider": "pixabay",
+          "id": "5398852",
+          "url": "https://pixabay.com/get/gc935929c3971ac601c70dc1c4f1276c5d27a22e266aab72a357785e0d550724983c67342850a9d68121794ea74958c37261569293ef67bb805dc005a289e63e1_1280.jpg",
+          "page": "https://pixabay.com/photos/alps-mountains-landscape-nature-5398852/",
+          "author": "denfran",
+          "license": "Pixabay Content License",
+          "w": 3727,
+          "h": 4969,
+          "query": "mountain peak clouds"
+        },
+        {
+          "provider": "pixabay",
+          "id": "8068632",
+          "url": "https://pixabay.com/get/gfad155da591eb4e511c9183ec1135072569ca54d690e912d41e9ef0d07fafb64979ca25233768960f79e4e8298f9399a0b768ab07dc789931d04b78f8663b5dd_1280.jpg",
+          "page": "https://pixabay.com/photos/switzerland-mountains-appenzell-8068632/",
+          "author": "GernotBra",
+          "license": "Pixabay Content License",
+          "w": 3937,
+          "h": 5906,
+          "query": "mountain peak clouds"
+        },
+        {
+          "provider": "pixabay",
+          "id": "7546818",
+          "url": "https://pixabay.com/get/ga9a0f308b8d29799376d95a52243555802b5f507e45c219866bbc0bc68ae29f917e6f167b51eeebdcec07bff750eda4f802dfdfd7f40a39d1dc6a329ba022522_1280.jpg",
+          "page": "https://pixabay.com/photos/house-snow-night-winter-evening-7546818/",
+          "author": "DesignScape",
+          "license": "Pixabay Content License",
+          "w": 3885,
+          "h": 5820,
+          "query": "forest path light"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "sand",
+          "font": "Aref Ruqaa"
+        },
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "sand",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "sand",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "sand",
+          "font": "Scheherazade New"
+        }
+      ],
+      "bufferPostId": "6b2916cbef20f70279ad6c51",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T12:08:43.298Z"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "07:00",
+      "dueAt": "2026-12-30T07:00:00.000Z",
+      "name": "2026-12-30_0700",
+      "theme": "fajr",
+      "hook": "Lock screens for the ones who wake up for Fajr",
+      "texts": [
+        "q48",
+        "q49",
+        "q50",
+        "q18"
+      ],
+      "title": "Lock screens for the ones who wake up for Fajr",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "4625474",
+          "url": "https://pixabay.com/get/gca997be435e29ef144928e7a1cf54608456ce273fdf519ec19fd49c5c7b4684b4fb1bb8ef3269a768ad8d2fbed3569a3f45593be074832576b1969a41ece2dd4_1280.jpg",
+          "page": "https://pixabay.com/photos/winter-light-mood-sunrise-snow-4625474/",
+          "author": "Ted_Browning",
+          "license": "Pixabay Content License",
+          "w": 2824,
+          "h": 3680,
+          "query": "morning mist"
+        },
+        {
+          "provider": "pixabay",
+          "id": "4683509",
+          "url": "https://pixabay.com/get/g0d2f134d161944deaecccbe5628ac2b399d316abd7880995308d00a7c9cc6d25f177da7b21a9afca42b09d301bca2bdb153798e5e6df3f4935ae67d7975d7434_1280.jpg",
+          "page": "https://pixabay.com/photos/sea-water-waves-ocean-beach-nature-4683509/",
+          "author": "GrassNguyen",
+          "license": "Pixabay Content License",
+          "w": 3024,
+          "h": 4032,
+          "query": "sunrise sea"
+        },
+        {
+          "provider": "pixabay",
+          "id": "8027743",
+          "url": "https://pixabay.com/get/g921df3f9a40ea1c7a438131d33396b12cc84af3a10fe13d1549730246d1e6dee7630fa0c7aec8076b6f1b470a8bb9c0cf353bf48eff63ad3c308aca1e435fa04_1280.jpg",
+          "page": "https://pixabay.com/photos/mountains-morning-cloud-8027743/",
+          "author": "Kanenori",
+          "license": "Pixabay Content License",
+          "w": 4160,
+          "h": 6240,
+          "query": "sunrise mountains"
+        },
+        {
+          "provider": "pixabay",
+          "id": "1745661",
+          "url": "https://pixabay.com/get/gf6e24533a146f1de7d988b0c1a7624a17285752e6a65893c4583c4e6f49f8d6204d8eb82b613801cf3c538f294d1c2612008d8950bacab222a2b21a6de8115d6_1280.jpg",
+          "page": "https://pixabay.com/photos/forest-trees-nature-landscape-1745661/",
+          "author": "Kapa65",
+          "license": "Pixabay Content License",
+          "w": 4000,
+          "h": 6000,
+          "query": "morning mist"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "sepia",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "sepia",
+          "paper": "bone",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "sepia",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "sepia",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        }
+      ],
+      "bufferPostId": "6b2916da757db72e6df8aa64",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T12:08:58.789Z"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "12:00",
+      "dueAt": "2026-12-30T12:00:00.000Z",
+      "name": "2026-12-30_1200",
+      "theme": "names",
+      "hook": "Get to know Allah, one lock screen at a time",
+      "texts": [
+        "n21",
+        "n23",
+        "n07",
+        "n02"
+      ],
+      "title": "Get to know Allah, one lock screen at a time",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "4604604",
+          "url": "https://pixabay.com/get/g4037741da79b07f3ac106a679e35d5cfa9a91323b8f857771c244eed59d2b753aee63d368a182700cc51bd5f84148a79b68338e98671342d23bf95edd8596f3a_1280.jpg",
+          "page": "https://pixabay.com/photos/fog-silly-mystical-night-eaves-4604604/",
+          "author": "onkelglocke",
+          "license": "Pixabay Content License",
+          "w": 3168,
+          "h": 4752,
+          "query": "misty valley"
+        },
+        {
+          "provider": "pixabay",
+          "id": "5507863",
+          "url": "https://pixabay.com/get/g6571fd837bc29aec306c463817bedab6f7415adf9a8061743702dfeedf9bd5a3f3b71243db0d4f517b6827322d9f42d7dc43609339fd16029af0d4653f71d758_1280.jpg",
+          "page": "https://pixabay.com/photos/mountains-saturn-space-landscape-5507863/",
+          "author": "neharustagiofficial",
+          "license": "Pixabay Content License",
+          "w": 3448,
+          "h": 5168,
+          "query": "starry sky"
+        },
+        {
+          "provider": "pixabay",
+          "id": "4830922",
+          "url": "https://pixabay.com/get/gcecbfe8878c18ce6b6bfee03b9372546339be99383a5877db71146e4f77200476cb62432241ec7b579238a856c0d35d3ecafb4d991c300a52145bc69b41eee4f_1280.jpg",
+          "page": "https://pixabay.com/photos/astrophotography-astro-milkyway-4830922/",
+          "author": "Jo_Swiss",
+          "license": "Pixabay Content License",
+          "w": 4566,
+          "h": 6846,
+          "query": "starry sky"
+        },
+        {
+          "provider": "pixabay",
+          "id": "2719290",
+          "url": "https://pixabay.com/get/gf0b243d840f44082438e01c9251c267fcb9ab7499aaea66ee5c85c6925d29a6a894803114aa5ef5c6218672b4d3f174881d1f9e9499afbd757502c9b8dea21ff_1280.jpg",
+          "page": "https://pixabay.com/photos/sand-template-sand-pattern-desert-2719290/",
+          "author": "goodlynx",
+          "license": "Pixabay Content License",
+          "w": 3024,
+          "h": 4032,
+          "query": "desert dunes sunset"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "dusk",
+          "paper": "ink",
+          "font": "Aref Ruqaa"
+        },
+        {
+          "layout": "inset",
+          "grade": "dusk",
+          "paper": "ink",
+          "font": "Reem Kufi"
+        },
+        {
+          "layout": "full",
+          "grade": "dusk",
+          "paper": "ink",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "dusk",
+          "paper": "ink",
+          "font": "Reem Kufi"
+        }
+      ],
+      "bufferPostId": "6b2916e80490cf808162c502",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T12:09:12.900Z"
     }
   ]
 }
