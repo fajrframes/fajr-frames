@@ -11,7 +11,7 @@ const COCO = ['person', 'bicycle', 'car', 'motorcycle', 'airplane', 'bus', 'trai
 const BLOCK = {
   person: 0.2, bird: 0.3, cat: 0.3, dog: 0.3, horse: 0.3, sheep: 0.3, cow: 0.3, elephant: 0.3, bear: 0.3, zebra: 0.3, giraffe: 0.3,
   car: 0.4, truck: 0.35, bus: 0.35, train: 0.35, motorcycle: 0.35, airplane: 0.35, bicycle: 0.4, 'traffic light': 0.45, 'stop sign': 0.45,
-  'wine glass': 0.35, bottle: 0.5, 'teddy bear': 0.35, backpack: 0.35, handbag: 0.35, umbrella: 0.4, 'sports ball': 0.5, surfboard: 0.4, skis: 0.4, snowboard: 0.4, skateboard: 0.4, kite: 0.4, 'cell phone': 0.5, tv: 0.5, laptop: 0.5
+  'wine glass': 0.35, bottle: 0.5, 'teddy bear': 0.2, backpack: 0.35, handbag: 0.35, umbrella: 0.4, 'sports ball': 0.5, surfboard: 0.4, skis: 0.4, snowboard: 0.4, skateboard: 0.4, kite: 0.4, 'cell phone': 0.5, tv: 0.5, laptop: 0.5
 };
 
 let session = null;

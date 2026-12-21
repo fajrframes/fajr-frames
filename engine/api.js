@@ -128,7 +128,7 @@ function wordSlide(d, w, part) {
     label(ctx, W, 'Arabic word', 260);
     bigText(ctx, W, w.hook, 380, 64, 3);
     arabic(ctx, W, w.ar, 1020, 230);
-    let y = para(ctx, W, w.tr, 1180, 70, 600, '#f7f4ee', 900);
+    let y = para(ctx, W, w.tr, 1250, 70, 600, '#f7f4ee', 900);
     para(ctx, W, `“${w.meaning}”`, y + 10, 42, 500, 'rgba(247,244,238,0.8)', 900);
     brandFoot(ctx, W, H, '');
   } else if (part === 'root') {
