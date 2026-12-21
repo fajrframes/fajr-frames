@@ -1,11 +1,11 @@
-/* Daily run: keeps the next few days of TikTok carousels scheduled in Buffer.
+/* Runs twice a day: keeps the next posts (3 a day) scheduled in Buffer.
    Without a Buffer key (or with DRY_RUN=true) it only renders previews into out/. */
 import fs from 'node:fs';
 import path from 'node:path';
 import { p, readJson, writeJson, rngFrom, isoDay, addDays, longDate, hijri, log } from './util.js';
 import { themeFor, chooseTexts, chooseHook } from './plan.js';
 import { findPhoto } from './photos.js';
-import { carouselLook, layoutOrder } from './art.js';
+import { carouselLook, layoutPlan } from './art.js';
 import { openEngine, directDesign } from './render.js';
 import { buildCaption } from './captions.js';
 import { BufferClient } from './buffer.js';
@@ -20,40 +20,63 @@ const OUT = env.OUT_DIR || p('out');
 const startDate = env.START_DATE || cfg.startDate;
 const live = !!env.BUFFER_API_KEY && env.DRY_RUN !== 'true';
 
-function datesToFill() {
-  const tomorrow = addDays(isoDay(new Date()), 1);
-  const first = tomorrow > startDate ? tomorrow : startDate;
-  if (!live) {
-    const n = Number(env.PREVIEW_DAYS || 2);
-    return Array.from({ length: n }, (_, i) => addDays(first, i));
+/* The post slots to fill: the next free slots, until maxScheduled posts are waiting in Buffer. */
+function slotsToFill() {
+  const now = Date.now(), soon = now + 90 * 60 * 1000;
+  const today = isoDay(new Date());
+  const first = today > startDate ? today : startDate;
+  const all = [];
+  for (let k = 0; k < 40; k++) {
+    const day = addDays(first, k);
+    cfg.slots.forEach((slot, index) => all.push({ day, index, time: slot.time, dueAt: `${day}T${slot.time}:00.000Z` }));
   }
-  const last = addDays(tomorrow > startDate ? tomorrow : startDate, cfg.daysAhead - 1);
-  const have = new Set(history.posts.filter(x => x.status === 'scheduled').map(x => x.date));
-  const out = [];
-  for (let d = first; d <= last; d = addDays(d, 1)) if (!have.has(d)) out.push(d);
-  return out.slice(0, Number(env.MAX_NEW_POSTS || cfg.daysAhead));
+  const future = all.filter(x => Date.parse(x.dueAt) > soon);
+  if (!live) return future.slice(0, Number(env.PREVIEW_POSTS || 3));
+  const waiting = history.posts.filter(x => x.status === 'scheduled' && Date.parse(x.dueAt) > now);
+  const have = new Set(waiting.map(x => x.dueAt));
+  const room = Math.max(0, cfg.maxScheduled - waiting.length);
+  return future.filter(x => !have.has(x.dueAt)).slice(0, Math.min(room, Number(env.MAX_NEW_POSTS || room)));
 }
 
-async function makePost(engine, day, usedPhotoIds) {
-  const r = rngFrom(`${day}:${history.posts.length}`);
-  const themeKey = themeFor(day, cfg), theme = themes.themes[themeKey];
-  const items = chooseTexts({ day, themeKey, themes, bank, history, cfg, r });
-  const hook = chooseHook({ day, themeKey, themes, history, cfg, r });
-  const look = carouselLook(r, themeKey);
-  const layouts = layoutOrder(r, items.length);
-  const h = hijri(day);
-  log(`${day} (${h.day}/${h.month}/${h.year} AH) theme ${themeKey}: ${items.map(i => i.id).join(', ')}`);
+const lastFramed = () => {
+  for (const post of history.posts.slice().reverse()) {
+    if (post.status === 'deleted') continue;
+    const f = (post.looks || []).find(l => l.layout !== 'full');
+    if (f) return f.layout;
+  }
+  return null;
+};
 
-  const dir = path.join(OUT, day);
+async function makePost(engine, slot, usedPhotoIds) {
+  const { day, dueAt } = slot;
+  const r = rngFrom(`${dueAt}:${history.posts.length}`);
+  const themeKey = themeFor(day, slot.index, cfg), theme = themes.themes[themeKey];
+  const items = chooseTexts({ day, dueAt, themeKey, themes, bank, history, cfg, r });
+  const hook = chooseHook({ day, dueAt, themeKey, themes, history, cfg, r });
+  const look = carouselLook(r, themeKey);
+  const plan = layoutPlan(r, items.length, lastFramed());
+  const h = hijri(day);
+  log(`${day} ${slot.time} (${h.day}/${h.month}/${h.year} AH) theme ${themeKey}: ${items.map(i => i.id).join(', ')}`);
+
+  const name = `${day}_${slot.time.replace(':', '')}`;
+  const dir = path.join(OUT, name);
   fs.mkdirSync(dir, { recursive: true });
   await engine.setCfg({ lockDate: longDate(day), shopOpen: cfg.phase === 'shop' });
 
   const designs = [], photos = [];
   for (let i = 0; i < items.length; i++) {
-    const photo = await findPhoto({ queries: theme.photos, blocked: themes.blockedPhotoWords, usedIds: usedPhotoIds, env, cfg, r, dir: path.join(OUT, 'photos') });
-    const photoId = `${photo.provider}-${photo.id}`;
-    const size = await engine.addPhoto(photoId, photo.file);
-    const best = await directDesign(engine, r, { item: items[i], photoId, look, layouts: layouts[i] });
+    /* A full-photo design needs a photo that stays readable behind the Arabic: up to 3 photos are tried. */
+    let pickd = null;
+    for (let attempt = 0; attempt < (plan[i] === 'full' ? 3 : 1); attempt++) {
+      const photo = await findPhoto({ queries: theme.photos, blocked: themes.blockedPhotoWords, usedIds: usedPhotoIds, env, cfg, r, dir: path.join(OUT, 'photos') });
+      const photoId = `${photo.provider}-${photo.id}`;
+      const size = await engine.addPhoto(photoId, photo.file);
+      const best = await directDesign(engine, r, { item: items[i], photoId, look, layouts: [plan[i]] });
+      if (!pickd || best.score > pickd.best.score) pickd = { photo, size, best };
+      if (best.ok) break;
+      log(`  photo ${photo.provider} ${photo.id} is too busy or bright behind the text; trying another`);
+    }
+    const { photo, size, best } = pickd;
     log(`  ${i + 1}. ${items[i].id} on ${photo.provider} ${photo.id} (${size.w}x${size.h}) layout ${best.d.layout}, text ${(best.L.arFs * 100).toFixed(1)}% wide${best.L.onPhoto ? `, behind text ${best.L.mean.toFixed(2)}/${best.L.std.toFixed(2)}` : ''}`);
     designs.push(best.d); photos.push(photo);
   }
@@ -67,13 +90,13 @@ async function makePost(engine, day, usedPhotoIds) {
   for (const d of designs) await engine.dropPhoto(d.photoId);
 
   fs.mkdirSync(path.join(OUT, 'sheets'), { recursive: true });
-  fs.writeFileSync(path.join(OUT, 'sheets', `${day}.jpg`), await engine.sheet(slides));
+  fs.writeFileSync(path.join(OUT, 'sheets', `${name}.jpg`), await engine.sheet(slides));
   const caption = buildCaption({ hook, items, theme, cfg, year: day.slice(0, 4) });
   const credits = photos.map((ph, i) => `${i + 1}. ${ph.provider} ${ph.id} by ${ph.author} (${ph.license}) ${ph.page}`).join('\n');
   fs.writeFileSync(path.join(dir, 'caption.txt'), `${caption.text}\n`);
   fs.writeFileSync(path.join(dir, 'credits.txt'), `${credits}\n`);
   return {
-    date: day, dueAt: `${day}T${cfg.postTimeUTC}:00.000Z`, theme: themeKey, hook,
+    date: day, slot: slot.time, dueAt, name, theme: themeKey, hook,
     texts: items.map(i => i.id), title: caption.title,
     photos: photos.map(({ file, ...m }) => m), looks: designs.map(d => ({ layout: d.layout, grade: d.grade, paper: d.paper, font: d.font })),
     caption: caption.text, slides
@@ -83,9 +106,6 @@ async function makePost(engine, day, usedPhotoIds) {
 async function main() {
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.mkdirSync(OUT, { recursive: true });
-  const days = datesToFill();
-  log(`${live ? 'LIVE' : 'PREVIEW (nothing is posted)'}: ${days.length ? days.join(', ') : 'queue is already full'}`);
-  if (!days.length) return summary([], []);
 
   let buffer = null, target = null;
   if (live) {
@@ -96,15 +116,31 @@ async function main() {
     if (ch.isDisconnected) throw new Error('The TikTok channel is disconnected in Buffer. Reconnect it in Buffer, then run again.');
     if (ch.isLocked) throw new Error('The TikTok channel is locked in Buffer (plan limit?).');
     if (ch.isQueuePaused) log('Note: the Buffer queue is paused, so posts will wait until you unpause it.');
+
+    /* Manual runs can replace everything that is still waiting in Buffer with freshly made posts. */
+    if (env.REPLACE_SCHEDULED === 'true') {
+      for (const post of history.posts.filter(x => x.status === 'scheduled' && Date.parse(x.dueAt) > Date.now())) {
+        try {
+          await buffer.deletePost(post.bufferPostId);
+          post.status = 'deleted'; post.deletedAt = new Date().toISOString();
+          log(`Deleted Buffer post ${post.bufferPostId} (${post.dueAt})`);
+        } catch (e) { log(`Could not delete Buffer post ${post.bufferPostId}: ${e.message}`); }
+        writeJson(histFile, history);
+      }
+    }
   }
+
+  const slots = slotsToFill();
+  log(`${live ? 'LIVE' : 'PREVIEW (nothing is posted)'}: ${slots.length ? slots.map(x => `${x.day} ${x.time}`).join(', ') : 'queue is already full'}`);
+  if (!slots.length) return summary([], []);
 
   const usedPhotoIds = new Set(history.posts.flatMap(x => (x.photos || []).map(ph => `${ph.provider}:${ph.id}`)));
   const engine = await openEngine({ bank, cfg, env });
   const done = [], failed = [];
   try {
-    for (const day of days) {
+    for (const slot of slots) {
       try {
-        const post = await makePost(engine, day, usedPhotoIds);
+        const post = await makePost(engine, slot, usedPhotoIds);
         if (live) {
           const assetIds = [];
           for (const f of post.slides) assetIds.push(await buffer.upload(f, target.organizationId));
@@ -120,8 +156,8 @@ async function main() {
         }
         done.push(post);
       } catch (e) {
-        log(`FAILED ${day}: ${e.message}`);
-        failed.push({ day, error: e.message });
+        log(`FAILED ${slot.day} ${slot.time}: ${e.message}`);
+        failed.push({ day: `${slot.day} ${slot.time} UTC`, error: e.message });
         if (/Buffer refused|Buffer API 4|Buffer upload 4/.test(e.message)) break;
       }
     }
@@ -132,7 +168,7 @@ async function main() {
 
 function summary(done, failed) {
   const lines = [`## Fajr Frames: ${live ? 'scheduled' : 'preview only'}`, ''];
-  for (const x of done) lines.push(`- **${x.date}** (${x.theme}): ${x.hook} · texts ${x.texts.join(', ')}`);
+  for (const x of done) lines.push(`- **${x.date} ${x.slot} UTC** (${x.theme}): ${x.hook} · texts ${x.texts.join(', ')}`);
   for (const f of failed) lines.push(`- ❌ **${f.day}**: ${f.error}`);
   if (!done.length && !failed.length) lines.push('Nothing to do: the next days are already scheduled.');
   lines.push('', 'See the slides on the **previews** branch of this repository, or download the **preview** artifact from this run.');
@@ -140,7 +176,7 @@ function summary(done, failed) {
   /* A page with every post as a strip of slides, published to the "previews" branch so it can be viewed on GitHub. */
   if (done.length) {
     const page = [`# Fajr Frames previews`, '', `Made ${new Date().toISOString().slice(0, 16).replace('T', ' ')} UTC · ${live ? 'these posts are scheduled in Buffer' : 'preview only, nothing was posted'}`, ''];
-    for (const x of done) page.push(`## ${x.date} · ${x.theme}`, '', `![${x.date}](${x.date}.jpg)`, '', '```', x.caption, '```', '');
+    for (const x of done) page.push(`## ${x.date} · ${x.slot} UTC · ${x.theme}`, '', `![${x.name}](${x.name}.jpg)`, '', '```', x.caption, '```', '');
     for (const f of failed) page.push(`## ❌ ${f.day}`, '', f.error, '');
     fs.mkdirSync(path.join(OUT, 'sheets'), { recursive: true });
     fs.writeFileSync(path.join(OUT, 'sheets', 'README.md'), page.join('\n'));

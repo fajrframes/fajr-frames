@@ -3,12 +3,37 @@
   "handle": "@fajrframes114",
   "phase": "audience",
   "startDate": "2026-12-28",
-  "postTimeUTC": "18:00",
-  "daysAhead": 7,
+  "slots": [
+    {
+      "time": "07:00",
+      "themes": [
+        "fajr",
+        "dhikr",
+        "hope"
+      ]
+    },
+    {
+      "time": "12:00",
+      "themes": "weekday"
+    },
+    {
+      "time": "18:00",
+      "themes": [
+        "dua",
+        "names",
+        "tawakkul",
+        "sabr"
+      ]
+    }
+  ],
+  "maxScheduled": 9,
   "designsPerPost": 4,
-  "textCooldownDays": 18,
-  "hookCooldownDays": 21,
-  "photoProviders": ["pixabay", "openverse"],
+  "textCooldownDays": 6,
+  "hookCooldownDays": 7,
+  "photoProviders": [
+    "pixabay",
+    "openverse"
+  ],
   "weekdayThemes": {
     "Mon": "hope",
     "Tue": "dua",
@@ -18,11 +43,17 @@
     "Sat": "tawakkul",
     "Sun": "fajr"
   },
-  "baseHashtags": ["#islamicwallpaper", "#lockscreen", "#muslimtiktok", "#islamicreminder"],
+  "baseHashtags": [
+    "#islamicwallpaper",
+    "#lockscreen",
+    "#muslimtiktok",
+    "#islamicreminder"
+  ],
   "notes": {
     "phase": "audience = no shop yet (last slide says follow for more). Change to shop when the shop is open (last slide says link in bio).",
-    "postTimeUTC": "18:00 UTC is 19:00 in Germany in winter, 18:00 in the UK and 13:00 in New York.",
-    "daysAhead": "How many days are kept scheduled in Buffer. Buffer Free allows 10 scheduled posts per channel, so keep this at 9 or less.",
+    "slots": "One post per slot per day. Times are UTC: 07:00, 12:00 and 18:00 UTC are 08:00, 13:00 and 19:00 in Germany in winter. The morning and evening slots rotate through their theme lists; the midday slot follows weekdayThemes. Ramadan, Eid and Dhul Hijjah themes take over the midday and evening slots (all three on Eid).",
+    "maxScheduled": "How many posts are kept scheduled in Buffer. Buffer Free allows 10 scheduled posts per channel, so keep this at 10 or less.",
+    "textCooldownDays": "A text is not used again within this many days (if enough texts are left).",
     "startDate": "No post is scheduled before this date."
   }
 }

@@ -1,4 +1,4 @@
-import { pick, shuffle, between } from './util.js';
+import { pick, between } from './util.js';
 
 /* Automatic art direction. Every combination here passes the Studio's
    transformation check: recomposed (zoom 1.25+ or a frame layout), own colour grade, and a finish. */
@@ -14,7 +14,6 @@ const PAPERS_BY_GRADE = {
   warm: ['sand', 'bone', 'clay'], matte: ['bone', 'sand'], dusk: ['ink', 'black'],
   mono: ['bone', 'black', 'ink'], sepia: ['sand', 'bone'], duo: ['ink', 'olive']
 };
-const LAYOUTS = ['full', 'arch', 'inset', 'split'];
 
 /* One look for the whole carousel, so the four designs belong together. */
 export function carouselLook(r, themeKey) {
@@ -22,13 +21,15 @@ export function carouselLook(r, themeKey) {
   return { grade, paper: pick(r, PAPERS_BY_GRADE[grade]), gs: Math.round(between(r, 0.55, 0.85) * 100) / 100 };
 }
 
-/* First-choice layouts for the designs in one carousel: as varied as possible. */
-export function layoutOrder(r, n) {
-  const first = shuffle(r, LAYOUTS);
-  return Array.from({ length: n }, (_, i) => {
-    const a = first[i % first.length];
-    return [a, ...shuffle(r, LAYOUTS.filter(x => x !== a))];
-  });
+/* Layouts for one carousel: full-bleed photos, with at most one framed design
+   (arch, border or split) in about a third of the posts, never the same frame twice in a row. */
+export function layoutPlan(r, n, lastFramed) {
+  const plan = Array.from({ length: n }, () => 'full');
+  if (n > 1 && r() < 0.35) {
+    const k = 1 + Math.floor(r() * (n - 1));
+    plan[k] = pick(r, ['arch', 'inset', 'split'].filter(x => x !== lastFramed));
+  }
+  return plan;
 }
 
 function fontFor(r, item) {
@@ -50,8 +51,8 @@ export function designFor(r, { item, photoId, look, layout }) {
     bright: onPhoto ? -0.14 : r2(between(r, -0.06, 0)),
     blur: 0, grain: r2(between(r, 0.25, 0.45)), vig: r2(between(r, 0.3, 0.5)),
     font, tcol: 'auto', size: 0.9, shadow: true,
-    posY: layout === 'full' ? r2(between(r, 0.6, 0.68)) : layout === 'inset' ? 0.64 : 0.8,
-    showRef: true, showTr: !onPhoto && isQuran, brackets: isQuran && ['Amiri Quran', 'Scheherazade New'].includes(font) && r() < 0.6,
+    posY: layout === 'full' ? r2(between(r, 0.58, 0.72)) : layout === 'inset' ? 0.64 : 0.8,
+    showRef: true, showTr: isQuran && (!onPhoto || r() < 0.35), brackets: isQuran && ['Amiri Quran', 'Scheherazade New'].includes(font) && r() < 0.6,
     noText: false, custom: false
   };
 }

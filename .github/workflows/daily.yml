@@ -1,14 +1,18 @@
-name: Daily posts
+name: Posts
 
 on:
   schedule:
-    - cron: '23 5 * * *'   # every day at 05:23 UTC
+    - cron: '23 5,17 * * *'   # twice a day, 05:23 and 17:23 UTC
   workflow_dispatch:
     inputs:
       preview_only:
         description: 'Preview only: make the images, post nothing'
         type: boolean
         default: true
+      replace_scheduled:
+        description: 'Delete the posts still waiting in Buffer and make them new'
+        type: boolean
+        default: false
       max_new_posts:
         description: 'Most new posts to schedule in this run (empty = fill the week)'
         type: string
@@ -18,7 +22,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: daily-posts
+  group: posts
   cancel-in-progress: false
 
 jobs:
@@ -42,6 +46,7 @@ jobs:
           BUFFER_CHANNEL_ID: ${{ vars.BUFFER_CHANNEL_ID }}
           DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.preview_only) && 'true' || 'false' }}
           MAX_NEW_POSTS: ${{ inputs.max_new_posts }}
+          REPLACE_SCHEDULED: ${{ inputs.replace_scheduled }}
         run: node src/run.js
 
       - name: Save the list of scheduled posts
@@ -52,6 +57,7 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add data/history.json
             git commit -m "Scheduled posts $(date -u +%F)"
+            git pull --rebase -q
             git push
           fi
 

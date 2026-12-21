@@ -35,8 +35,12 @@ export class BufferClient {
     throw new Error(channelId ? `Buffer channel ${channelId} not found` : 'No TikTok channel is connected in Buffer');
   }
 
-  /* Uploads one image file (single-request tus upload) and returns its asset id. */
+  /* Uploads one image file (single-request tus upload) and returns its asset id.
+     Uploads are spaced out to stay under Buffer's 30 uploads per minute. */
   async upload(file, organizationId) {
+    const wait = (this.lastUpload || 0) + 2100 - Date.now();
+    if (wait > 0) await sleep(wait);
+    this.lastUpload = Date.now();
     const buf = fs.readFileSync(file);
     const b64 = s => Buffer.from(String(s)).toString('base64');
     for (let attempt = 1; attempt <= 3; attempt++) {
@@ -61,6 +65,14 @@ export class BufferClient {
       if (asset.status === 'failed') throw new Error(`Buffer could not process ${path.basename(file)}`);
       return asset.id;
     }
+  }
+
+  /* Deletes a post that is still waiting in Buffer. */
+  async deletePost(id) {
+    const d = await this.gql(`mutation DeletePost($input: DeletePostInput!) {
+      deletePost(input: $input) { __typename ... on DeletePostSuccess { id } }
+    }`, { input: { id } });
+    if (d.deletePost?.__typename !== 'DeletePostSuccess') throw new Error(`Buffer did not delete it (${d.deletePost?.__typename})`);
   }
 
   /* Schedules a TikTok photo post (carousel) at an exact time. */

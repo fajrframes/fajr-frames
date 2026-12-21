@@ -1,16 +1,16 @@
 # Fajr Frames
 
-Every morning this repository makes TikTok photo carousels of Islamic lock screens and schedules them in Buffer, a week ahead. No manual steps once the two keys are added.
+Twice a day this repository makes TikTok photo carousels of Islamic lock screens and keeps the next 9 posts (3 a day) scheduled in Buffer. No manual steps once the two keys are added.
 
-**What one post looks like:** a hook slide, 4 lock-screen mockups (numbered, watermarked with @fajrframes114), and a last slide ("Which one is your lock screen? Comment the number"). The caption lists every verse's reference and English translation, then hashtags.
+**What one post looks like:** a hook slide, 4 numbered lock-screen mockups, and a last slide ("Which one is your lock screen? Comment the number"). No watermark. The caption lists every verse's reference and English translation, then hashtags.
 
 ## How it works
 
-1. **Plan** (`src/plan.js`): picks a theme for the day. Islamic dates come first (Ramadan, last ten nights, Eid, Dhul Hijjah, new Hijri year, using the Umm al-Qura calendar, which can differ from local moon sighting by a day). Other days follow the weekday plan in `config.json`. Texts are not repeated within 18 days, hooks within 21.
+1. **Plan** (`src/plan.js`): 3 posts a day (07:00, 12:00 and 18:00 UTC), each with its own theme: the morning and evening slots rotate, the midday slot follows the weekday plan in `config.json`. Islamic dates take over the midday and evening slots (Ramadan, last ten nights, Eid, Dhul Hijjah, new Hijri year, using the Umm al-Qura calendar, which can differ from local moon sighting by a day). Texts are not repeated within 6 days (the bank has 86 texts and a day uses 12), hooks within 7.
 2. **Texts**: only from `data/textbank.json`, the verified bank (Quran text from Tanzil, letters checked against QuranEnc; English by Pickthall, 1930, public domain; hadith with their references). Nothing religious is ever written by AI, and Arabic is always typeset with real fonts.
 3. **Photos** (`src/photos.js`): Pixabay API first, then Openverse (CC0 and public-domain photographs only). Photos whose tags mention people, faces, animals, other religions' symbols, alcohol or AI generation are skipped. Every photo is used once only, and its credit is saved in `data/history.json` and `credits.txt`.
-4. **Design** (`engine/`, `src/art.js`, `src/render.js`): the same renderer as the Wallpaper Studio, in headless Chrome. Each design is recomposed, colour-graded and finished, so it passes the Studio's 4-point transformation check, and it is darkened or moved onto paper until the Arabic is readable.
-5. **Schedule** (`src/buffer.js`): uploads the 6 slides to Buffer and schedules the post for 18:00 UTC. Buffer then publishes it to TikTok.
+4. **Design** (`engine/`, `src/art.js`, `src/render.js`): the same renderer as the Wallpaper Studio, in headless Chrome. Designs are mostly full photos; about 1 post in 3 gets one framed design (arch, border or split), never the same frame twice in a row. Each design is recomposed, colour-graded and finished, so it passes the Studio's 4-point transformation check. If a photo is too bright or busy behind the Arabic, it is darkened, softened, or swapped for another photo.
+5. **Schedule** (`src/buffer.js`): uploads the 6 slides to Buffer and schedules the post at its slot time. Buffer then publishes it to TikTok.
 
 ## Setup (once)
 
@@ -21,11 +21,13 @@ Add two secrets: **Settings → Secrets and variables → Actions → New reposi
 | `PIXABAY_KEY` | Log in at pixabay.com, open pixabay.com/api/docs and copy the key shown under "Parameters". |
 | `BUFFER_API_KEY` | In Buffer: Settings → API (publish.buffer.com/settings/api) → create a key. Tick these scopes: posts:read, posts:write, account:read, assets:read, assets:write. |
 
-Then do a test run: **Actions → Daily posts → Run workflow** (leave "Preview only" ticked). Nothing is posted in preview mode. When it finishes, switch this repository to the **previews** branch: its page shows the slides and captions of the next 2 days (the run page also has a **preview** download with full-size files).
+Then do a test run: **Actions → Posts → Run workflow** (leave "Preview only" ticked). Nothing is posted in preview mode. When it finishes, switch this repository to the **previews** branch: its page shows the slides and captions of the next 2 days (the run page also has a **preview** download with full-size files).
 
 Every run updates the **previews** branch, so it always shows the posts that were scheduled last.
 
-After that it runs by itself every day at 05:23 UTC. Scheduled runs always post (preview only applies to manual runs).
+After that it runs by itself twice a day (05:23 and 17:23 UTC). Scheduled runs always post (preview only applies to manual runs).
+
+To remake everything that is still waiting in Buffer (for example after a design change), run the workflow by hand with "Preview only" unticked and "Delete the posts still waiting in Buffer and make them new" ticked.
 
 Without `BUFFER_API_KEY` it only makes previews. Without `PIXABAY_KEY` it uses Openverse only.
 
@@ -35,9 +37,9 @@ Without `BUFFER_API_KEY` it only makes previews. Without `PIXABAY_KEY` it uses O
 |---|---|
 | `phase` | `audience` now (last slide says "follow"). Change to `shop` when the shop opens (last slide says "link in bio"). |
 | `startDate` | No post before this date. |
-| `postTimeUTC` | Posting time. 18:00 UTC = 19:00 Germany (winter), 18:00 UK, 13:00 New York. |
-| `daysAhead` | Days kept scheduled. Buffer Free allows 10 scheduled posts per channel, so keep it at 9 or less. |
-| `weekdayThemes` | Theme for each weekday: hope, sabr, dua, names, dhikr, tawakkul, jumuah, fajr. |
+| `slots` | Posting times (UTC) and their themes. 07:00, 12:00, 18:00 UTC = 08:00, 13:00, 19:00 in Germany in winter. Add or remove a slot to change posts per day. |
+| `maxScheduled` | Posts kept waiting in Buffer. Buffer Free allows 10 scheduled posts per channel, so keep it at 10 or less. |
+| `weekdayThemes` | Theme of the midday slot for each weekday: hope, sabr, dua, names, dhikr, tawakkul, jumuah, fajr. |
 
 Hooks, photo searches and hashtags per theme are in `data/themes.json`.
 

@@ -68,16 +68,17 @@ export async function directDesign(engine, r, { item, photoId, look, layouts }) 
     let d = designFor(r, { item, photoId, look, layout });
     let L = await engine.legibility(d);
     if (L.onPhoto) {
-      for (let i = 0; i < 6 && (L.mean > 0.42 || L.std > 0.2); i++) {
-        if (L.std > 0.2 && d.blur === 0) d = { ...d, blur: 0.18 };
-        else d = { ...d, bright: Math.max(-0.45, Math.round((d.bright - 0.07) * 100) / 100) };
+      for (let i = 0; i < 9 && (L.mean > 0.42 || L.std > 0.2); i++) {
+        if (L.std > 0.2 && d.blur < 0.3) d = { ...d, blur: Math.round((d.blur + 0.15) * 100) / 100 };
+        else if (d.bright > -0.5) d = { ...d, bright: Math.max(-0.5, Math.round((d.bright - 0.07) * 100) / 100) };
+        else break;
         L = await engine.legibility(d);
       }
     }
     const calm = !L.onPhoto || (L.mean <= 0.42 && L.std <= 0.2);
     const bigEnough = L.arFs >= (L.lines >= 4 ? 0.04 : 0.05);
-    const score = (calm ? 2 : 0) + (bigEnough ? 1 : 0) + L.arFs;
-    if (!best || score > best.score) best = { d, L, score };
+    const score = (calm ? 2 : 0) + (bigEnough ? 1 : 0) + L.arFs - (L.onPhoto ? Math.max(0, -d.bright - 0.3) : 0);
+    if (!best || score > best.score) best = { d, L, score, ok: calm && bigEnough };
     if (calm && bigEnough) break;
   }
   const t = await engine.tcheck(best.d);

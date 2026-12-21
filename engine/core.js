@@ -1,4 +1,4 @@
-/* Render code copied from the Fajr Frames Wallpaper Studio (same look, same Arabic layout). Edit with care: the Studio and this file should stay in step. */
+/* Render code from the Fajr Frames Wallpaper Studio (same Arabic layout). Pipeline changes: no watermark, clean sans-serif (Inter) on the hook and last slides. */
 const PAPER = {
  sand:{name:'Sand',bg:'#e6ddcb',ink:'#1f2a30',sub:'#5b5547'},
  bone:{name:'Bone',bg:'#f3efe7',ink:'#22282b',sub:'#62656a'},
@@ -148,21 +148,19 @@ function lockOverlay(ctx,x,y,w,h){
 }
 function slideCanvas(W,H){ const c=document.createElement('canvas'); c.width=W; c.height=H; return c; }
 function phoneShot(d){ const c=slideCanvas(660,1434); render(c.getContext('2d'),660,1434,d,'export'); return c; }
-function drawPhone(ctx,shot,x,y,w,handle){
+function drawPhone(ctx,shot,x,y,w){
  const h=w*1434/660, R=w*0.15, m=w*0.035;
  ctx.save(); ctx.shadowColor='rgba(0,0,0,0.45)'; ctx.shadowBlur=w*0.08; ctx.shadowOffsetY=w*0.03; ctx.fillStyle='#0b0b0c'; rr(ctx,x-m,y-m,w+2*m,h+2*m,R); ctx.fill(); ctx.restore();
  ctx.save(); ctx.strokeStyle='rgba(255,255,255,0.16)'; ctx.lineWidth=Math.max(1,w/260); rr(ctx,x-m,y-m,w+2*m,h+2*m,R); ctx.stroke(); rr(ctx,x,y,w,h,R*0.85); ctx.clip(); ctx.drawImage(shot,x,y,w,h); lockOverlay(ctx,x,y,w,h);
  ctx.fillStyle='#000'; rr(ctx,x+w*0.36,y+h*0.018,w*0.28,h*0.036,h*0.018); ctx.fill();
- ctx.save(); ctx.translate(x+w/2,y+h/2); ctx.rotate(-Math.PI/6); ctx.font=`600 ${w*0.06}px "Inter",system-ui,sans-serif`; ctx.fillStyle='rgba(255,255,255,0.13)'; ctx.textAlign='center'; ctx.direction='ltr'; for(let j=-4;j<=4;j++) for(let i=-2;i<=2;i++) ctx.fillText(handle,i*w*0.7+(j%2)*w*0.35,j*h*0.15); ctx.restore();
  ctx.restore();
 }
 function backdrop(ctx,W,H,d){ render(ctx,W,H,{...d,noText:true,layout:'full',blur:0.75,vig:0.6,zoom:Math.max(d.zoom,1.3)},'export'); ctx.fillStyle='rgba(10,10,10,0.42)'; ctx.fillRect(0,0,W,H); }
-function footer(ctx,W,H){ ctx.save(); ctx.fillStyle='rgba(247,244,238,0.85)'; ctx.font='500 38px "Cormorant Garamond",serif'; ctx.textAlign='center'; ctx.direction='ltr'; ctx.fillText(cfg.handle,W/2,H-70); ctx.restore(); }
-function mockSlide(d,num){ const W=1080,H=1920,c=slideCanvas(W,H),ctx=c.getContext('2d'); backdrop(ctx,W,H,d); const w=640,h=w*1434/660; drawPhone(ctx,phoneShot(d),(W-w)/2,(H-h)/2-10,w,cfg.handle);
- if(num){ ctx.save(); ctx.fillStyle='rgba(247,244,238,0.95)'; ctx.beginPath(); ctx.arc(110,140,56,0,Math.PI*2); ctx.fill(); ctx.fillStyle='#14191d'; ctx.font='600 64px "Cormorant Garamond",serif'; ctx.textAlign='center'; ctx.direction='ltr'; ctx.fillText(String(num),110,162); ctx.restore(); }
- footer(ctx,W,H); return c; }
+function mockSlide(d,num){ const W=1080,H=1920,c=slideCanvas(W,H),ctx=c.getContext('2d'); backdrop(ctx,W,H,d); const w=640,h=w*1434/660; drawPhone(ctx,phoneShot(d),(W-w)/2,(H-h)/2-10,w);
+ if(num){ ctx.save(); ctx.fillStyle='rgba(247,244,238,0.95)'; ctx.beginPath(); ctx.arc(110,140,50,0,Math.PI*2); ctx.fill(); ctx.fillStyle='#14191d'; ctx.font='600 46px "Inter",system-ui,sans-serif'; ctx.textAlign='center'; ctx.textBaseline='middle'; ctx.direction='ltr'; ctx.fillText(String(num),110,142); ctx.restore(); }
+ return c; }
 function wrapLatin(ctx,text,maxW){ ctx.direction='ltr'; return lines(ctx,text,maxW); }
-function bigText(ctx,W,text,y0,max,maxLines){ ctx.save(); ctx.textAlign='center'; ctx.direction='ltr'; ctx.fillStyle='#f7f4ee'; let fs=max; ctx.font=`600 ${fs}px "Cormorant Garamond",serif`; let L=wrapLatin(ctx,text,880); while(L.length>maxLines&&fs>56){ fs-=6; ctx.font=`600 ${fs}px "Cormorant Garamond",serif`; L=wrapLatin(ctx,text,880); } ctx.shadowColor='rgba(0,0,0,0.45)'; ctx.shadowBlur=20; L.forEach((l,i)=>ctx.fillText(l,W/2,y0+i*fs*1.06)); ctx.restore(); return y0+L.length*fs*1.06; }
-function hookSlide(d,hook){ const W=1080,H=1920,c=slideCanvas(W,H),ctx=c.getContext('2d'); backdrop(ctx,W,H,d); const w=560; drawPhone(ctx,phoneShot(d),(W-w)/2,H*0.42,w,cfg.handle); const yb=bigText(ctx,W,hook,250,104,4); ctx.save(); ctx.fillStyle='rgba(247,244,238,0.8)'; ctx.font='500 40px "Cormorant Garamond",serif'; ctx.textAlign='center'; ctx.fillText('swipe →',W/2,yb+30); ctx.restore(); return c; }
-function ctaSlide(d,cta){ const W=1080,H=1920,c=slideCanvas(W,H),ctx=c.getContext('2d'); backdrop(ctx,W,H,d); ctx.fillStyle='rgba(10,10,10,0.25)'; ctx.fillRect(0,0,W,H); const yb=bigText(ctx,W,cta,760,92,4); ctx.save(); ctx.textAlign='center'; ctx.direction='ltr'; ctx.fillStyle='#f0e6cf'; ctx.font='600 50px "Cormorant Garamond",serif'; ctx.fillText(cfg.shopOpen?'Full resolution · no watermark · link in bio':'A new one every day · follow so you don’t miss it',W/2,yb+90); ctx.fillStyle='rgba(247,244,238,0.8)'; ctx.font='500 44px "Cormorant Garamond",serif'; ctx.fillText(cfg.brand,W/2,H-150); ctx.fillText(cfg.handle,W/2,H-90); ctx.restore(); return c; }
-function coverImg(d){ const W=1600,H=1600,c=slideCanvas(W,H),ctx=c.getContext('2d'); backdrop(ctx,W,H,d); const h=1360,w=h*660/1434; drawPhone(ctx,phoneShot(d),(W-w)/2,(H-h)/2,w,cfg.handle); return c; }
+function bigText(ctx,W,text,y0,max,maxLines){ ctx.save(); ctx.textAlign='center'; ctx.direction='ltr'; ctx.fillStyle='#f7f4ee'; let fs=max; const fnt=s=>`600 ${s}px "Inter",system-ui,sans-serif`; ctx.font=fnt(fs); let L=wrapLatin(ctx,text,860); while(L.length>maxLines&&fs>48){ fs-=4; ctx.font=fnt(fs); L=wrapLatin(ctx,text,860); } ctx.shadowColor='rgba(0,0,0,0.4)'; ctx.shadowBlur=18; L.forEach((l,i)=>ctx.fillText(l,W/2,y0+i*fs*1.22)); ctx.restore(); return y0+L.length*fs*1.22; }
+function hookSlide(d,hook){ const W=1080,H=1920,c=slideCanvas(W,H),ctx=c.getContext('2d'); backdrop(ctx,W,H,d); const w=560; drawPhone(ctx,phoneShot(d),(W-w)/2,H*0.42,w); const yb=bigText(ctx,W,hook,260,80,4); ctx.save(); ctx.fillStyle='rgba(247,244,238,0.75)'; ctx.font='500 32px "Inter",system-ui,sans-serif'; ctx.textAlign='center'; ctx.direction='ltr'; ctx.fillText('swipe →',W/2,yb+28); ctx.restore(); return c; }
+function ctaSlide(d,cta){ const W=1080,H=1920,c=slideCanvas(W,H),ctx=c.getContext('2d'); backdrop(ctx,W,H,d); ctx.fillStyle='rgba(10,10,10,0.25)'; ctx.fillRect(0,0,W,H); const yb=bigText(ctx,W,cta,780,72,4); ctx.save(); ctx.textAlign='center'; ctx.direction='ltr'; ctx.fillStyle='#f0e6cf'; ctx.font='500 34px "Inter",system-ui,sans-serif'; ctx.fillText(cfg.shopOpen?'Full resolution · link in bio':'A new one every day · follow so you don’t miss it',W/2,yb+64); ctx.fillStyle='rgba(247,244,238,0.8)'; ctx.font='600 26px "Inter",system-ui,sans-serif'; try{ctx.letterSpacing='6px';}catch(e){} ctx.fillText((cfg.brand||'').toUpperCase(),W/2,H-120); ctx.restore(); return c; }
+function coverImg(d){ const W=1600,H=1600,c=slideCanvas(W,H),ctx=c.getContext('2d'); backdrop(ctx,W,H,d); const h=1360,w=h*660/1434; drawPhone(ctx,phoneShot(d),(W-w)/2,(H-h)/2,w); return c; }
