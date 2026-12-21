@@ -28,7 +28,8 @@ const duaFor = readJson(p('data/dua_for.json')).topics;
 const NAMES = bank.filter(x => x.cat === 'Names' && x.list99 != null).sort((a, b) => a.list99 - b.list99);
 const NAME_POS = new Set(NAMES.map(x => x.list99));
 const nameNum = it => !NAME_POS.has(it.list99 + 1) && it.list99 + 1 <= 98 ? `${it.list99 + 1}–${it.list99 + 2}` : `${it.list99 + 1}`;
-const seriesCount = field => history.posts.filter(x => x.status !== 'deleted' && x[field]).length;
+/* Position in a numbered series: posts of that series due before this one (so remade posts keep their number). */
+const seriesCount = (field, dueAt) => history.posts.filter(x => x.status !== 'deleted' && x.status !== 'preview' && x[field] && x.dueAt < dueAt).length;
 /* Site photos may show birds or distant traffic, but never people. */
 const SITE_ALLOW = ['bird', 'car', 'truck', 'bus', 'motorcycle', 'bicycle', 'traffic light', 'stop sign', 'umbrella'];
 const histFile = env.HISTORY_FILE || p('data/history.json');
@@ -163,7 +164,7 @@ async function makeSite(engine, slot, usedPhotoIds) {
   log(`${slot.day} ${slot.time} site ${site.id} (${site.kind})${ph ? ` on ${ph.photo.provider} ${ph.photo.id}` : ''}`);
   const { name, dir } = postDir(slot);
   const d = plainLook(ph ? ph.photoId : null, 'natural');
-  const no = seriesCount('siteId') % sites.length + 1, quiz = !!ph && no % 2 === 0;
+  const no = seriesCount('siteId', slot.dueAt) % sites.length + 1, quiz = !!ph && no % 2 === 0;
   site = { ...site, series: `${no}/${sites.length}` };
   const slides = [];
   const save = (f, buf) => { const file = path.join(dir, f); fs.writeFileSync(file, buf); slides.push(file); };
@@ -182,7 +183,7 @@ async function makeSite(engine, slot, usedPhotoIds) {
 /* Arabic word post: word, root, Quran count and the languages that still use it, over a calm nature photo. */
 async function makeWord(engine, slot, usedPhotoIds) {
   const r = rngFrom(`${slot.dueAt}:word:${history.posts.length}`);
-  const w = { ...wordOrder(words, history, r)[0], series: `${seriesCount('wordId') % words.length + 1}/${words.length}` };
+  const w = { ...wordOrder(words, history, r)[0], series: `${seriesCount('wordId', slot.dueAt) % words.length + 1}/${words.length}` };
   let ph = null;
   try { ph = await cleanPhoto(engine, themes.themes[pick(r, slot.photoThemes || ['hope'])], usedPhotoIds, r, { tries: 4 }); }
   catch (e) { log(`  no background photo: ${e.message}`); }
@@ -277,7 +278,7 @@ async function textDesign(engine, item, themeKey, usedPhotoIds, r, extra = {}) {
 /* The 99 Names in order: the Name, a free wallpaper of it, where it comes from. */
 async function makeName(engine, slot, usedPhotoIds) {
   const r = rngFrom(`${slot.dueAt}:name:${history.posts.length}`);
-  const it = NAMES[seriesCount('nameId') % NAMES.length], num = nameNum(it);
+  const it = NAMES[seriesCount('nameId', slot.dueAt) % NAMES.length], num = nameNum(it);
   log(`${slot.day} ${slot.time} name ${num} of 99: ${it.title} (${it.id})`);
   const { name, dir } = postDir(slot);
   const { photo, best } = await textDesign(engine, it, 'names', usedPhotoIds, r);
@@ -299,7 +300,7 @@ async function makeName(engine, slot, usedPhotoIds) {
 /* Dua for…: verified Quranic duas for one situation, each as a free wallpaper with its translation. */
 async function makeDua(engine, slot, usedPhotoIds) {
   const r = rngFrom(`${slot.dueAt}:dua:${history.posts.length}`);
-  const topic = duaFor[seriesCount('duaId') % duaFor.length];
+  const topic = duaFor[seriesCount('duaId', slot.dueAt) % duaFor.length];
   const items = topic.items.map(id => bank.find(b => b.id === id)).filter(Boolean);
   log(`${slot.day} ${slot.time} ${topic.title}: ${items.map(i => i.id).join(', ')}`);
   const { name, dir } = postDir(slot);
