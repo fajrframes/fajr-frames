@@ -130,7 +130,7 @@ function wordSlide(d, w, part) {
     arabic(ctx, W, w.ar, 1020, 230);
     let y = para(ctx, W, w.tr, 1250, 70, 600, '#f7f4ee', 900);
     para(ctx, W, `“${w.meaning}”`, y + 10, 42, 500, 'rgba(247,244,238,0.8)', 900);
-    brandFoot(ctx, W, H, '');
+    brandFoot(ctx, W, H, d.swipe ? 'swipe →' : '');
   } else if (part === 'root') {
     label(ctx, W, 'The root', 600);
     arabic(ctx, W, w.root, 860, 180, '#e3c26a');

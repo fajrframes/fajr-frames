@@ -7,7 +7,7 @@
     {
       "time": "07:00",
       "kind": "wallpaper",
-      "format": "slideshow",
+      "format": "carousel",
       "themes": [
         "fajr",
         "dhikr",
@@ -17,30 +17,25 @@
         "sacred",
         "tawakkul",
         "sabr"
-      ],
-      "sounds": [
-        "birds",
-        "stream",
-        "rain",
-        "wind"
       ]
     },
     {
       "time": "12:00",
       "kind": "site",
-      "format": "carousel"
+      "format": "slideshow",
+      "sounds": [
+        "birds",
+        "wind",
+        "stream",
+        "rain",
+        "ocean",
+        "night"
+      ]
     },
     {
       "time": "18:00",
       "kind": "word",
-      "format": "slideshow",
-      "sounds": [
-        "rain",
-        "ocean",
-        "stream",
-        "night",
-        "wind"
-      ],
+      "format": "carousel",
       "photoThemes": [
         "hope",
         "sabr",

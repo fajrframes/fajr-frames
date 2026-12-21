@@ -15,7 +15,7 @@ function line(item, n) {
 export function buildCaption({ hook, items, theme, cfg, year }) {
   const cta = cfg.phase === 'shop'
     ? 'Which one is your lock screen? Comment the number 🤍\nFull resolution, no watermark: link in bio.'
-    : 'Which one is your lock screen? Comment the number 🤍\nFollow for a new lock screen every day.';
+    : 'Free to use: save your favourite and set it as your lock screen 🤍\nWhich one did you pick? Comment the number.\nFollow for new lock screens every day.';
   const tags = [...new Set([...(theme.hashtags || []), ...cfg.baseHashtags])].map(t => t.replace('{year}', year)).slice(0, 7);
   if (!items.some(i => i.cat === 'Quran')) { const k = tags.indexOf('#quran'); if (k >= 0) tags.splice(k, 1); }
   const text = [hook, '', ...items.map((it, i) => line(it, i + 1)).join('\n\n').split('\n'), '', cta, '', tags.join(' ')].join('\n');

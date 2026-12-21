@@ -111,9 +111,12 @@ async function makeWallpaper(engine, slot, usedPhotoIds) {
   const slides = [];
   const save = (name, buf) => { const f = path.join(dir, name); fs.writeFileSync(f, buf); slides.push(f); };
   save('1-hook.jpg', await engine.slide('hook', { ...designs[0], noSwipe: slot.format === 'slideshow' }, hook));
-  for (let i = 0; i < designs.length; i++) save(`${i + 2}-design.jpg`, await engine.slide('mock', designs[i], i + 1));
-  save(`${designs.length + 2}-follow.jpg`, await engine.slide('cta', designs[designs.length - 1], 'Which one is your lock screen? Comment the number'));
-  for (let i = 0; i < designs.length; i++) fs.writeFileSync(path.join(dir, `clean-${i + 1}.jpg`), await engine.slide('wall', designs[i], { w: 1320, h: 2868 }));
+  /* Each phone preview is followed by the free wallpaper itself, full screen and clean, so people can save it. */
+  for (let i = 0; i < designs.length; i++) {
+    save(`${2 * i + 2}-preview-${i + 1}.jpg`, await engine.slide('mock', designs[i], i + 1));
+    save(`${2 * i + 3}-wallpaper-${i + 1}.jpg`, await engine.slide('wall', designs[i], { w: 1080, h: 1920 }));
+  }
+  save(`${2 * designs.length + 2}-follow.jpg`, await engine.slide('cta', designs[designs.length - 1], 'Save your favourite and set it as your lock screen'));
   for (const d of designs) await engine.dropPhoto(d.photoId);
   const caption = buildCaption({ hook, items, theme, cfg, year: day.slice(0, 4) });
   return {
@@ -164,7 +167,7 @@ async function makeWord(engine, slot, usedPhotoIds) {
   const d = plainLook(ph ? ph.photoId : null, pick(r, ['matte', 'dusk', 'mono']));
   const slides = [];
   const save = (f, buf) => { const file = path.join(dir, f); fs.writeFileSync(file, buf); slides.push(file); };
-  for (const [i, part] of ['hook', ...(w.root ? ['root'] : []), 'quran', 'today'].entries()) save(`${i + 1}-${part}.jpg`, await engine.slide('word', d, { w, part }));
+  for (const [i, part] of ['hook', ...(w.root ? ['root'] : []), 'quran', 'today'].entries()) save(`${i + 1}-${part}.jpg`, await engine.slide('word', { ...d, swipe: slot.format !== 'slideshow' }, { w, part }));
   save(`${slides.length + 1}-follow.jpg`, await engine.slide('cta', d, 'Follow for a new Arabic word every day'));
   if (ph) await engine.dropPhoto(ph.photoId);
   const caption = wordCaption(w, cfg);
@@ -203,7 +206,7 @@ async function finish(engine, slot, post) {
     else {
       try {
         const video = path.join(post.dir, 'video.mp4');
-        const words = post.kind === 'word';
+        const words = post.kind === 'word' || post.kind === 'site';
         const v = makeSlideshow({ slides: post.slides, sound: path.join(LIB, sound.file), out: video, hold: words ? 4.2 : 2.8, edge: words ? 3.6 : 3.2 });
         post.video = video; post.format = 'slideshow';
         post.sound = { file: sound.file, kind: sound.kind, title: sound.title, author: sound.author, license: sound.license, page: sound.page };

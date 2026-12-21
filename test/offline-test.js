@@ -105,8 +105,9 @@ const live = h.posts.filter(x => x.status === 'scheduled'), gone = h.posts.filte
 const kinds = new Set(live.map(x => x.kind)), shows = live.filter(x => x.format === 'slideshow');
 const ok = code === 0 && code2 === 0 && code3 === 0 && calls.moved === n && calls.posts.length === 2 * n && calls.deleted === n
   && live.length === n && gone.length === n && live.every(x => x.bufferPostId) && new Set(live.map(x => x.dueAt)).size === n
-  && ['wallpaper', 'site', 'word', 'calendar'].every(k => kinds.has(k)) && shows.length >= 2 && shows.every(x => x.sound && ['wallpaper', 'word'].includes(x.kind))
-  && calls.videos === calls.posts.filter(x => x.assets[0].video).length && calls.videos >= 4;
+  && ['wallpaper', 'site', 'word', 'calendar'].every(k => kinds.has(k)) && shows.length >= 1 && shows.every(x => x.sound && x.kind === 'site')
+  && calls.videos === calls.posts.filter(x => x.assets[0].video).length && calls.videos >= 2
+  && calls.posts.filter(x => !x.assets[0].video && x.assets.length === 10).length >= 2;
 console.log(`\nmoved ${calls.moved}; exit ${code}/${code2}/${code3}, posts ${calls.posts.length}, uploads ${calls.uploads} (videos ${calls.videos}), deleted ${calls.deleted}, scheduled ${live.length}`);
 for (const x of live) console.log(`  ${x.dueAt.slice(5, 16)} ${x.kind} ${x.format} ${x.theme}${x.sound ? ' ' + x.sound.file : ''}`);
 console.log(ok ? 'OFFLINE TEST PASSED' : 'OFFLINE TEST FAILED');
