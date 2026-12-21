@@ -133,8 +133,8 @@ function wordSlide(d, w, part) {
     brandFoot(ctx, W, H, '');
   } else if (part === 'root') {
     label(ctx, W, 'The root', 600);
-    arabic(ctx, W, w.root, 900, 190, '#e3c26a');
-    let y = para(ctx, W, w.rootTr, 1040, 64, 600, '#f7f4ee', 900);
+    arabic(ctx, W, w.root, 860, 180, '#e3c26a');
+    let y = para(ctx, W, w.rootTr, 1100, 64, 600, '#f7f4ee', 900);
     if (w.rootMeaning) y = para(ctx, W, `“${w.rootMeaning}”`, y + 6, 42, 500, 'rgba(247,244,238,0.8)', 900);
     para(ctx, W, `Words from this root appear ${w.rootCount} times in the Quran.`, y + 70, 44, 500, '#f7f4ee', 860, 1.3);
     brandFoot(ctx, W, H, `${w.tr} · ${w.ar}`);

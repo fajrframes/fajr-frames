@@ -17,6 +17,10 @@ on:
         description: 'Move the posts waiting in Buffer forward so posting starts at the next free slot'
         type: boolean
         default: false
+      buffer_schema:
+        description: 'Only print the Buffer API input types (read-only check, posts nothing)'
+        type: boolean
+        default: false
       max_new_posts:
         description: 'Most new posts to schedule in this run (empty = fill the week)'
         type: string
@@ -55,6 +59,7 @@ jobs:
           MAX_NEW_POSTS: ${{ inputs.max_new_posts }}
           REPLACE_SCHEDULED: ${{ inputs.replace_scheduled }}
           MOVE_TO_NOW: ${{ inputs.move_to_now }}
+          BUFFER_SCHEMA: ${{ inputs.buffer_schema }}
         run: node src/run.js
 
       - name: Save the list of scheduled posts and new nature sounds

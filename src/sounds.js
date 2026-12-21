@@ -31,10 +31,10 @@ function blocked(text) {
 async function openverseAudio(query) {
   const u = new URL('https://api.openverse.org/v1/audio/');
   Object.entries({ q: query, license: 'cc0,pdm', source: 'freesound,wikimedia_audio', mature: 'false', page_size: '20' }).forEach(([k, v]) => u.searchParams.set(k, v));
-  const res = await fetch(u, { headers: { 'User-Agent': UA } });
+  const res = await fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) });
   if (!res.ok) throw new Error(`Openverse audio ${res.status}`);
   return ((await res.json()).results || []).map(x => ({
-    provider: 'openverse', id: String(x.id), urls: [x.url, x.preview_url].filter(Boolean), title: x.title || '',
+    provider: 'openverse', id: String(x.id), urls: [x.preview_url, x.url].filter(Boolean), bytes: x.filesize || null, title: x.title || '',
     author: x.creator || 'unknown', license: String(x.license).toUpperCase(), page: x.foreign_landing_url,
     seconds: x.duration ? x.duration / 1000 : null, text: `${x.title || ''} ${(x.tags || []).map(t => t.name).join(' ')} ${(x.genres || []).join(' ')}`
   }));
@@ -45,14 +45,14 @@ async function commonsAudio(query) {
   const u = new URL('https://commons.wikimedia.org/w/api.php');
   Object.entries({ action: 'query', format: 'json', generator: 'search', gsrsearch: `${query} filetype:audio`, gsrnamespace: '6', gsrlimit: '20', prop: 'imageinfo', iiprop: 'url|extmetadata|mediatype|size' })
     .forEach(([k, v]) => u.searchParams.set(k, v));
-  const res = await fetch(u, { headers: { 'User-Agent': UA } });
+  const res = await fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) });
   if (!res.ok) throw new Error(`Commons ${res.status}`);
   const pages = Object.values((await res.json()).query?.pages || {});
   return pages.map(pg => {
     const ii = (pg.imageinfo || [])[0] || {}, m = ii.extmetadata || {};
     const lic = (m.LicenseShortName?.value || '').toUpperCase();
     return {
-      provider: 'commons', id: String(pg.pageid), urls: [ii.url].filter(Boolean), title: pg.title.replace(/^File:/, ''),
+      provider: 'commons', id: String(pg.pageid), urls: [ii.url].filter(Boolean), bytes: ii.size || null, title: pg.title.replace(/^File:/, ''),
       author: (m.Artist?.value || 'unknown').replace(/<[^>]+>/g, '').trim(), license: lic, page: ii.descriptionurl,
       seconds: ii.duration || null, text: `${pg.title} ${(m.Categories?.value || '').replace(/\|/g, ' ')} ${(m.ImageDescription?.value || '').replace(/<[^>]+>/g, ' ')}`,
       publicDomain: /^(CC0|PUBLIC DOMAIN|PD)/.test(lic)
@@ -84,8 +84,9 @@ export async function ensureLibrary({ target = 12, perRun = 4, env = {} } = {}) 
   const have = new Set(lib.map(x => `${x.provider}:${x.id}`));
   const need = Object.keys(KINDS).sort((a, b) => lib.filter(x => x.kind === a).length - lib.filter(x => x.kind === b).length);
   let added = 0;
+  const deadline = Date.now() + 5 * 60 * 1000;
   for (const kind of need) {
-    if (added >= perRun || lib.length >= target) break;
+    if (added >= perRun || lib.length >= target || Date.now() > deadline) break;
     let got = false;
     for (const q of KINDS[kind]) {
       if (got) break;
@@ -97,14 +98,15 @@ export async function ensureLibrary({ target = 12, perRun = 4, env = {} } = {}) 
         }
       }
       for (const c of shuffle(Math.random, list)) {
-        if (have.has(`${c.provider}:${c.id}`) || blocked(c.text) || (c.seconds && (c.seconds < SECONDS + 2 || c.seconds > 1800))) continue;
+        if (Date.now() > deadline) break;
+        if (have.has(`${c.provider}:${c.id}`) || blocked(c.text) || (c.seconds && (c.seconds < SECONDS + 2 || c.seconds > 1800)) || (c.bytes && c.bytes > 40e6)) continue;
         const raw = path.join(tmp, `raw-${c.id.replace(/[^a-zA-Z0-9]/g, '')}`);
         try {
           let ok = false;
           for (const url of c.urls) {
             if (url.startsWith('file://')) { fs.copyFileSync(url.slice(7), raw); ok = true; break; }
-            const res = await fetch(url, { headers: { 'User-Agent': UA }, redirect: 'follow' });
-            if (!res.ok || !/audio|ogg|octet/.test(res.headers.get('content-type') || '')) continue;
+            const res = await fetch(url, { headers: { 'User-Agent': UA }, redirect: 'follow', signal: AbortSignal.timeout(60000) });
+            if (!res.ok || !/audio|ogg|octet/.test(res.headers.get('content-type') || '') || Number(res.headers.get('content-length') || 0) > 40e6) { res.body?.cancel?.(); continue; }
             fs.writeFileSync(raw, Buffer.from(await res.arrayBuffer())); ok = true; break;
           }
           if (!ok) continue;

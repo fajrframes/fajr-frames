@@ -244,6 +244,19 @@ async function main() {
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.mkdirSync(OUT, { recursive: true });
 
+  /* Read-only check of the Buffer API's input types (nothing is created or changed). */
+  if (env.BUFFER_SCHEMA === 'true' && env.BUFFER_API_KEY) {
+    const b = new BufferClient(env.BUFFER_API_KEY, env);
+    for (const t of ['CreatePostInput', 'AssetsInput', 'VideoAssetInput', 'ImageAssetInput', 'AssetInput', 'VideoMetadataInput', 'PostInputMetaData', 'TikTokPostMetadataInput']) {
+      try {
+        const d = await b.gql(`query($n: String!) { __type(name: $n) { name kind inputFields { name type { kind name ofType { kind name ofType { kind name } } } } } }`, { n: t });
+        const f = d.__type ? (d.__type.inputFields || []).map(x => `${x.name}: ${x.type.name || x.type.ofType?.name || x.type.ofType?.ofType?.name}${x.type.kind === 'NON_NULL' ? '!' : ''}`).join(', ') : 'not found';
+        log(`${t}: ${f}`);
+      } catch (e) { log(`${t}: ${e.message}`); }
+    }
+    return;
+  }
+
   let buffer = null, target = null;
   if (live) {
     buffer = new BufferClient(env.BUFFER_API_KEY, env);
