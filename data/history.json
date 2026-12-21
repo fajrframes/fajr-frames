@@ -3057,8 +3057,9 @@
         }
       ],
       "bufferPostId": "6b2938dc2ec477cce8db94e7",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T14:34:04.902Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T14:34:04.902Z",
+      "deletedAt": "2026-12-21T14:38:13.033Z"
     },
     {
       "date": "2026-12-22",
@@ -3095,8 +3096,9 @@
         }
       ],
       "bufferPostId": "6b2938ec6368d570928cbe00",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T14:34:20.584Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T14:34:20.584Z",
+      "deletedAt": "2026-12-21T14:38:13.215Z"
     },
     {
       "date": "2026-12-22",
@@ -3288,6 +3290,136 @@
       "bufferPostId": "6b29392b6368d570928cd5bd",
       "status": "scheduled",
       "createdAt": "2026-12-21T14:35:23.908Z"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "07:00",
+      "dueAt": "2026-12-22T07:00:00.000Z",
+      "name": "2026-12-22_0700",
+      "kind": "wallpaper",
+      "theme": "dua",
+      "hook": "Make dua every time you unlock your phone",
+      "texts": [
+        "q62",
+        "q69",
+        "q51",
+        "q53"
+      ],
+      "title": "Make dua every time you unlock your phone",
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "sand",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "sand",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "sand",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "sand",
+          "font": "Amiri Quran"
+        }
+      ],
+      "format": "carousel",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "2704027",
+          "url": "https://pixabay.com/get/g4865dd7627818cb92aeef3a25dae0839ef2decde022f9113ab92b1e95058e4ba1adc44226265c53b28b97a14320225fafa09320ef868ecb19301c8d1fdecb2c4_1280.jpg",
+          "page": "https://pixabay.com/photos/sea-blue-sunset-moon-light-blue-2704027/",
+          "author": "max025",
+          "license": "Pixabay Content License",
+          "w": 3792,
+          "h": 5056,
+          "query": "crescent moon night"
+        },
+        {
+          "provider": "pixabay",
+          "id": "19872",
+          "url": "https://pixabay.com/get/ge54295e103f8445332806caffd33d328f3f8b0b969aca86c529abc6de1af3b51b920f54919e318624fdad62cae643a01_1280.jpg",
+          "page": "https://pixabay.com/photos/winter-landscape-sky-trees-beauty-19872/",
+          "author": "Larisa-K",
+          "license": "Pixabay Content License",
+          "w": 2454,
+          "h": 2840,
+          "query": "night sky stars"
+        },
+        {
+          "provider": "pixabay",
+          "id": "207050",
+          "url": "https://pixabay.com/get/gf44cd1e37018119d425af452874c8159c2699bbb31f15104b4de2896703b9f9dff4de2431d10ce64fb1b885482d2376b329c35de985f6aba1301b8405af1ef32_1280.jpg",
+          "page": "https://pixabay.com/photos/countryside-fields-landscape-207050/",
+          "author": "nadiacastrod",
+          "license": "Pixabay Content License",
+          "w": 2291,
+          "h": 3450,
+          "query": "crescent moon night"
+        },
+        {
+          "provider": "pixabay",
+          "id": "4508303",
+          "url": "https://pixabay.com/get/g6b128fcbb23e85725b4ff783b51406269dabe4d8d0792fece5b4a32b4560a67c8a0f14a2ade04860a5658f89fa1c014323960cbdec0580d95eb19b3d776ae090_1280.jpg",
+          "page": "https://pixabay.com/photos/moon-blood-moon-grapevine-4508303/",
+          "author": "Quadronet_Webdesign",
+          "license": "Pixabay Content License",
+          "w": 3264,
+          "h": 4896,
+          "query": "moon clouds night"
+        }
+      ],
+      "bufferPostId": "6b2939f39acb5051d9a25571",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T14:38:43.447Z"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "12:00",
+      "dueAt": "2026-12-22T12:00:00.000Z",
+      "name": "2026-12-22_1200",
+      "kind": "site",
+      "siteId": "qutbminar",
+      "quiz": true,
+      "theme": "site:qutbminar",
+      "hook": "Where is this?",
+      "texts": [],
+      "title": "The tallest brick minaret in the world",
+      "format": "slideshow",
+      "sound": {
+        "file": "wind-openverse-dedc667c407c.m4a",
+        "kind": "wind",
+        "title": "Noise of wind in tree foliage.",
+        "author": "urupin",
+        "license": "CC0",
+        "page": "https://freesound.org/people/urupin/sounds/381717"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "3481426",
+          "url": "https://pixabay.com/get/ga7773957e93538575044d0f86b109532128580bd0951a48cfea685474852e969b74ae7a03d6111e9119a4f386a6a07d5e8e129346a88fce33ca0d47e5c4fa9b2_1280.jpg",
+          "page": "https://pixabay.com/photos/qutb-minar-qutab-minar-column-india-3481426/",
+          "author": "ha11ok",
+          "license": "Pixabay Content License",
+          "w": 2592,
+          "h": 3888,
+          "query": "qutb minar delhi"
+        }
+      ],
+      "bufferPostId": "6b293a01654d46b9c4a4baa2",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T14:38:57.934Z"
     }
   ]
 }
