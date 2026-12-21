@@ -1,18 +1,55 @@
 {
   "_about": "Each theme says which verified texts to use (by tag or id), what to search for in photo libraries, the hook lines for slide 1, and extra hashtags. Only texts from data/textbank.json are ever used.",
-
   "seasonalOnly": {
-    "ramadan": ["q33", "q34", "d04", "d05"],
-    "lastten": ["q32", "h02"],
-    "eid": ["d06", "d08"],
-    "friday": ["d07", "q38"],
-    "hajj": ["q39"]
+    "ramadan": [
+      "q33",
+      "q34",
+      "d04",
+      "d05"
+    ],
+    "lastten": [
+      "q32",
+      "h02",
+      "q129",
+      "q130",
+      "q148"
+    ],
+    "eid": [
+      "d06",
+      "d08"
+    ],
+    "friday": [
+      "d07",
+      "q38"
+    ],
+    "hajj": [
+      "q39",
+      "q140",
+      "q141",
+      "q142",
+      "q143",
+      "q144"
+    ],
+    "adha": [
+      "q145"
+    ],
+    "fitr": [
+      "q147"
+    ]
   },
-
   "themes": {
     "hope": {
-      "tags": ["hope", "sabr"],
-      "photos": ["sunrise clouds", "sun rays clouds", "mountain sunrise", "light through forest", "dawn horizon sea"],
+      "tags": [
+        "hope",
+        "sabr"
+      ],
+      "photos": [
+        "sunrise clouds",
+        "sun rays clouds",
+        "mountain sunrise",
+        "light through forest",
+        "dawn horizon sea"
+      ],
       "hooks": [
         "Lock screens for the days that feel heavy",
         "Read this every time you unlock your phone",
@@ -20,22 +57,47 @@
         "4 lock screens to remind you that ease is coming",
         "For the hard week you are having"
       ],
-      "hashtags": ["#hope", "#quran"]
+      "hashtags": [
+        "#hope",
+        "#quran"
+      ]
     },
     "sabr": {
-      "tags": ["sabr", "hope", "tawakkul"],
-      "photos": ["mountain fog", "lone tree mist", "desert dunes", "calm sea horizon", "mountain lake"],
+      "tags": [
+        "sabr",
+        "hope",
+        "tawakkul"
+      ],
+      "photos": [
+        "mountain fog",
+        "lone tree mist",
+        "desert dunes",
+        "calm sea horizon",
+        "mountain lake"
+      ],
       "hooks": [
         "Lock screens about sabr",
         "Patience, one unlock at a time",
         "For when waiting feels too long",
         "Lock screens for a patient heart"
       ],
-      "hashtags": ["#sabr", "#quran"]
+      "hashtags": [
+        "#sabr",
+        "#quran"
+      ]
     },
     "dua": {
-      "tags": ["dua"],
-      "photos": ["night sky stars", "crescent moon night", "starry sky mountains", "window light", "moon clouds night"],
+      "tags": [
+        "dua",
+        "tawbah"
+      ],
+      "photos": [
+        "night sky stars",
+        "crescent moon night",
+        "starry sky mountains",
+        "window light",
+        "moon clouds night"
+      ],
       "hooks": [
         "Lock screens that turn your phone into a dua",
         "Duas from the Quran for your lock screen",
@@ -43,159 +105,517 @@
         "Pick a dua for your lock screen",
         "Short duas to keep on your phone"
       ],
-      "hashtags": ["#dua", "#quran"]
+      "hashtags": [
+        "#dua",
+        "#quran"
+      ]
     },
     "names": {
-      "tags": ["names"],
-      "photos": ["ocean horizon", "starry sky", "clouds above mountains", "desert dunes sunset", "misty valley"],
+      "tags": [
+        "names"
+      ],
+      "photos": [
+        "ocean horizon",
+        "starry sky",
+        "clouds above mountains",
+        "desert dunes sunset",
+        "misty valley"
+      ],
       "hooks": [
         "Names of Allah for your lock screen",
         "Which Name of Allah do you need today?",
         "Get to know Allah, one lock screen at a time",
         "4 Names of Allah, 4 lock screens"
       ],
-      "hashtags": ["#99namesofallah", "#asmaulhusna"]
+      "hashtags": [
+        "#99namesofallah",
+        "#asmaulhusna"
+      ]
     },
     "dhikr": {
-      "tags": ["dhikr", "shukr", "sakinah"],
-      "photos": ["calm lake", "misty forest", "still water reflection", "forest sunbeams", "soft clouds"],
+      "tags": [
+        "dhikr",
+        "shukr",
+        "sakinah"
+      ],
+      "photos": [
+        "calm lake",
+        "misty forest",
+        "still water reflection",
+        "forest sunbeams",
+        "soft clouds"
+      ],
       "hooks": [
         "Lock screens that remind you to say it",
         "Dhikr you can do in 2 seconds",
         "A reminder every time you pick up your phone",
         "Make your screen time count"
       ],
-      "hashtags": ["#dhikr", "#alhamdulillah"]
+      "hashtags": [
+        "#dhikr",
+        "#alhamdulillah"
+      ]
     },
     "tawakkul": {
-      "tags": ["tawakkul", "nearness", "tawhid", "protection"],
-      "photos": ["lone tree field", "mountain peak clouds", "road through mountains", "forest path light", "lighthouse sea"],
+      "tags": [
+        "tawakkul",
+        "nearness",
+        "tawhid",
+        "protection",
+        "rizq"
+      ],
+      "photos": [
+        "lone tree field",
+        "mountain peak clouds",
+        "road through mountains",
+        "forest path light",
+        "lighthouse sea"
+      ],
       "hooks": [
         "Lock screens for when you are worried",
         "Trust Allah: 4 reminders for your phone",
         "He is closer than you think",
         "For the plans you cannot control"
       ],
-      "hashtags": ["#tawakkul", "#quran"]
+      "hashtags": [
+        "#tawakkul",
+        "#quran"
+      ]
     },
     "jumuah": {
-      "tags": ["jumuah", "dua", "salah"],
-      "include": ["d07", "q38"],
-      "photos": ["mosque dome", "minaret sky", "mosque architecture", "islamic architecture arch", "mosque courtyard"],
+      "tags": [
+        "jumuah",
+        "dua",
+        "salah"
+      ],
+      "include": [
+        "d07",
+        "q38"
+      ],
+      "photos": [
+        "mosque dome",
+        "minaret sky",
+        "mosque architecture",
+        "islamic architecture arch",
+        "mosque courtyard"
+      ],
       "hooks": [
         "Jumu'ah lock screens for your Friday",
         "Your Friday lock screen is here",
         "Friday reminders for your phone",
         "Change your lock screen for Jumu'ah"
       ],
-      "hashtags": ["#jummahmubarak", "#friday"]
+      "hashtags": [
+        "#jummahmubarak",
+        "#friday"
+      ]
     },
     "fajr": {
-      "tags": ["fajr", "salah", "noor", "dhikr"],
-      "photos": ["dawn sky", "sunrise mountains", "first light sky", "morning mist", "sunrise sea"],
+      "tags": [
+        "fajr",
+        "salah",
+        "noor",
+        "dhikr"
+      ],
+      "photos": [
+        "dawn sky",
+        "sunrise mountains",
+        "first light sky",
+        "morning mist",
+        "sunrise sea"
+      ],
       "hooks": [
         "Lock screens for the ones who wake up for Fajr",
         "By the dawn: lock screens for early risers",
         "Start your day with these",
         "The first thing you see in the morning"
       ],
-      "hashtags": ["#fajr", "#quran"]
+      "hashtags": [
+        "#fajr",
+        "#quran"
+      ]
     },
     "ramadan_prep": {
-      "tags": ["ramadan", "dua", "tawbah"],
-      "photos": ["crescent moon", "lantern night", "mosque night", "moon sky", "dates fruit"],
+      "tags": [
+        "ramadan",
+        "dua",
+        "tawbah"
+      ],
+      "photos": [
+        "crescent moon",
+        "lantern night",
+        "mosque night",
+        "moon sky",
+        "dates fruit"
+      ],
       "hooks": [
         "Ramadan is coming: get your lock screen ready",
         "Lock screens to prepare your heart for Ramadan",
         "Counting down to Ramadan"
       ],
-      "hashtags": ["#ramadan", "#ramadan{year}"]
+      "hashtags": [
+        "#ramadan",
+        "#ramadan{year}"
+      ]
     },
     "ramadan_start": {
       "cooldown": 6,
-      "tags": ["ramadan"],
-      "include": ["d04", "d05"],
-      "photos": ["crescent moon", "lantern night", "mosque night", "moon sky"],
+      "tags": [
+        "ramadan"
+      ],
+      "include": [
+        "d04",
+        "d05"
+      ],
+      "photos": [
+        "crescent moon",
+        "lantern night",
+        "mosque night",
+        "moon sky"
+      ],
       "hooks": [
         "Ramadan Mubarak: your new lock screens",
         "New month, new lock screen",
         "Ramadan lock screens are here"
       ],
-      "hashtags": ["#ramadan", "#ramadanmubarak"]
+      "hashtags": [
+        "#ramadan",
+        "#ramadanmubarak"
+      ]
     },
     "ramadan": {
       "cooldown": 6,
-      "tags": ["ramadan", "dua", "dhikr", "tawbah"],
-      "photos": ["lantern night", "mosque night", "crescent moon", "dates fruit", "night sky stars"],
+      "tags": [
+        "ramadan",
+        "dua",
+        "dhikr",
+        "tawbah"
+      ],
+      "photos": [
+        "lantern night",
+        "mosque night",
+        "crescent moon",
+        "dates fruit",
+        "night sky stars"
+      ],
       "hooks": [
         "Ramadan lock screens, day by day",
         "Lock screens for your fast",
         "Keep your Ramadan on your lock screen",
         "A reminder for every iftar"
       ],
-      "hashtags": ["#ramadan", "#ramadankareem"]
+      "hashtags": [
+        "#ramadan",
+        "#ramadankareem"
+      ]
     },
     "lastten": {
       "cooldown": 4,
-      "tags": ["ramadan", "tawbah", "dua"],
-      "include": ["q32", "h02"],
-      "photos": ["night sky stars", "moon night", "mosque night", "lantern night"],
+      "tags": [
+        "ramadan",
+        "tawbah",
+        "dua"
+      ],
+      "include": [
+        "q32",
+        "h02",
+        "q129",
+        "q130",
+        "q148"
+      ],
+      "photos": [
+        "night sky stars",
+        "moon night",
+        "mosque night",
+        "lantern night"
+      ],
       "hooks": [
         "The last ten nights: lock screens for Laylat al-Qadr",
         "Do not waste these nights",
         "Lock screens for the last ten nights"
       ],
-      "hashtags": ["#laylatulqadr", "#ramadan"]
+      "hashtags": [
+        "#laylatulqadr",
+        "#ramadan"
+      ]
     },
     "eid": {
       "cooldown": 3,
-      "tags": ["shukr"],
-      "include": ["d06", "d08"],
-      "photos": ["mosque sunrise", "golden light", "lanterns", "flowers light", "mosque dome sky"],
+      "tags": [
+        "shukr"
+      ],
+      "include": [
+        "d06",
+        "d08",
+        "q145",
+        "q147"
+      ],
+      "photos": [
+        "mosque sunrise",
+        "golden light",
+        "lanterns",
+        "flowers light",
+        "mosque dome sky"
+      ],
       "hooks": [
         "Eid Mubarak: lock screens for Eid",
         "Your Eid lock screen is ready",
         "Eid lock screens to share with family"
       ],
-      "hashtags": ["#eidmubarak", "#eid"]
+      "hashtags": [
+        "#eidmubarak",
+        "#eid"
+      ]
     },
     "dhulhijjah": {
       "cooldown": 5,
-      "tags": ["hajj", "dhikr", "dua"],
-      "include": ["q39", "q50"],
-      "photos": ["desert mountains", "desert sunrise", "white clouds sky", "desert road", "sand dunes"],
+      "tags": [
+        "hajj",
+        "dhikr",
+        "dua"
+      ],
+      "include": [
+        "q39",
+        "q50",
+        "q140",
+        "q141",
+        "q142",
+        "q143",
+        "q144"
+      ],
+      "photos": [
+        "desert mountains",
+        "desert sunrise",
+        "white clouds sky",
+        "desert road",
+        "sand dunes"
+      ],
       "hooks": [
         "The best ten days of the year: lock screens",
         "Lock screens for the days of Dhul Hijjah",
         "Fill these ten days with dhikr"
       ],
-      "hashtags": ["#dhulhijjah", "#hajj"]
+      "hashtags": [
+        "#dhulhijjah",
+        "#hajj"
+      ]
     },
     "newyear": {
-      "tags": ["hope", "tawakkul", "tawbah"],
-      "photos": ["new moon sky", "sunrise clouds", "dawn horizon sea", "mountain sunrise"],
+      "tags": [
+        "hope",
+        "tawakkul",
+        "tawbah"
+      ],
+      "photos": [
+        "new moon sky",
+        "sunrise clouds",
+        "dawn horizon sea",
+        "mountain sunrise"
+      ],
       "hooks": [
         "A new Islamic year: start it with these",
         "New Hijri year, new lock screen"
       ],
-      "hashtags": ["#islamicnewyear", "#hijri"]
+      "hashtags": [
+        "#islamicnewyear",
+        "#hijri"
+      ]
     }
   },
-
   "blockedPhotoWords": [
-    "person", "people", "man", "men", "woman", "women", "girl", "boy", "child", "children", "kid", "kids", "baby",
-    "face", "portrait", "model", "human", "selfie", "couple", "family", "crowd", "bride", "groom", "wedding", "lady", "guy", "muslim woman", "hijab",
-    "animal", "animals", "dog", "cat", "bird", "birds", "horse", "pig", "cow", "sheep", "camel", "goat", "fish", "insect", "butterfly", "wildlife",
-    "church", "cross", "christmas", "santa", "jesus", "christ", "bible", "cathedral", "chapel", "crucifix", "easter", "angel",
-    "buddha", "buddhist", "temple", "hindu", "diwali", "pagoda", "shrine", "statue", "sculpture", "idol", "synagogue", "hanukkah", "zodiac", "tarot", "horoscope",
-    "wine", "beer", "alcohol", "cocktail", "champagne", "whiskey", "vodka", "bar", "pub", "cigarette", "smoking", "casino", "pork", "bacon",
-    "sexy", "bikini", "lingerie", "nude", "halloween", "skull", "tattoo", "valentine", "party", "nightclub", "guitar", "piano", "drum",
-    "ai generated", "ai-generated", "generated", "midjourney", "stable diffusion", "dall-e", "artificial intelligence", "digital art", "illustration", "render", "3d", "cgi", "fantasy",
-    "ship", "warship", "military", "navy", "army", "soldier", "weapon", "gun", "war", "tank", "police", "flag",
-    "fishing", "fisherman", "angler", "hiker", "hiking", "traveler", "traveller", "tourist", "backpacker", "silhouette", "walking", "standing",
-    "cemetery", "grave", "tomb", "cannabis", "marijuana", "drugs", "drug", "hemp", "weed", "cbd", "thc", "ganja", "hashish", "joint", "kush", "sativa", "indica", "narcotic", "tobacco", "vape", "smoke",
-    "truck", "lorry", "car", "cars", "vehicle", "motorcycle", "motorbike", "bus", "train", "airplane", "aircraft", "plane", "jet", "helicopter",
-    "money", "cash", "coins", "logo", "brand", "advertising", "text", "letters", "sign", "poster",
-    "planet", "saturn", "jupiter", "alien", "ufo", "sci-fi", "science fiction", "surreal", "composite", "manipulation", "photoshop", "photomontage", "collage", "spaceship"
+    "person",
+    "people",
+    "man",
+    "men",
+    "woman",
+    "women",
+    "girl",
+    "boy",
+    "child",
+    "children",
+    "kid",
+    "kids",
+    "baby",
+    "face",
+    "portrait",
+    "model",
+    "human",
+    "selfie",
+    "couple",
+    "family",
+    "crowd",
+    "bride",
+    "groom",
+    "wedding",
+    "lady",
+    "guy",
+    "muslim woman",
+    "hijab",
+    "animal",
+    "animals",
+    "dog",
+    "cat",
+    "bird",
+    "birds",
+    "horse",
+    "pig",
+    "cow",
+    "sheep",
+    "camel",
+    "goat",
+    "fish",
+    "insect",
+    "butterfly",
+    "wildlife",
+    "church",
+    "cross",
+    "christmas",
+    "santa",
+    "jesus",
+    "christ",
+    "bible",
+    "cathedral",
+    "chapel",
+    "crucifix",
+    "easter",
+    "angel",
+    "buddha",
+    "buddhist",
+    "temple",
+    "hindu",
+    "diwali",
+    "pagoda",
+    "shrine",
+    "statue",
+    "sculpture",
+    "idol",
+    "synagogue",
+    "hanukkah",
+    "zodiac",
+    "tarot",
+    "horoscope",
+    "wine",
+    "beer",
+    "alcohol",
+    "cocktail",
+    "champagne",
+    "whiskey",
+    "vodka",
+    "bar",
+    "pub",
+    "cigarette",
+    "smoking",
+    "casino",
+    "pork",
+    "bacon",
+    "sexy",
+    "bikini",
+    "lingerie",
+    "nude",
+    "halloween",
+    "skull",
+    "tattoo",
+    "valentine",
+    "party",
+    "nightclub",
+    "guitar",
+    "piano",
+    "drum",
+    "ai generated",
+    "ai-generated",
+    "generated",
+    "midjourney",
+    "stable diffusion",
+    "dall-e",
+    "artificial intelligence",
+    "digital art",
+    "illustration",
+    "render",
+    "3d",
+    "cgi",
+    "fantasy",
+    "ship",
+    "warship",
+    "military",
+    "navy",
+    "army",
+    "soldier",
+    "weapon",
+    "gun",
+    "war",
+    "tank",
+    "police",
+    "flag",
+    "fishing",
+    "fisherman",
+    "angler",
+    "hiker",
+    "hiking",
+    "traveler",
+    "traveller",
+    "tourist",
+    "backpacker",
+    "silhouette",
+    "walking",
+    "standing",
+    "cemetery",
+    "grave",
+    "tomb",
+    "cannabis",
+    "marijuana",
+    "drugs",
+    "drug",
+    "hemp",
+    "weed",
+    "cbd",
+    "thc",
+    "ganja",
+    "hashish",
+    "joint",
+    "kush",
+    "sativa",
+    "indica",
+    "narcotic",
+    "tobacco",
+    "vape",
+    "smoke",
+    "truck",
+    "lorry",
+    "car",
+    "cars",
+    "vehicle",
+    "motorcycle",
+    "motorbike",
+    "bus",
+    "train",
+    "airplane",
+    "aircraft",
+    "plane",
+    "jet",
+    "helicopter",
+    "money",
+    "cash",
+    "coins",
+    "logo",
+    "brand",
+    "advertising",
+    "text",
+    "letters",
+    "sign",
+    "poster",
+    "planet",
+    "saturn",
+    "jupiter",
+    "alien",
+    "ufo",
+    "sci-fi",
+    "science fiction",
+    "surreal",
+    "composite",
+    "manipulation",
+    "photoshop",
+    "photomontage",
+    "collage",
+    "spaceship"
   ]
 }

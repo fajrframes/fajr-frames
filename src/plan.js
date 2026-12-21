@@ -41,7 +41,10 @@ export function themeFor(day, slotIndex, cfg) {
 function allowedOn(item, day, themeKey, theme, seasonalOnly) {
   const included = (theme.include || []).includes(item.id);
   if (item.cat === 'Greeting') return included;
+  const month = hijri(day).month;
   if (seasonalOnly.lastten.includes(item.id)) return included || themeKey === 'lastten';
+  if ((seasonalOnly.fitr || []).includes(item.id)) return RAMADAN_THEMES.includes(themeKey) || (themeKey === 'eid' && month === 10);
+  if ((seasonalOnly.adha || []).includes(item.id)) return themeKey === 'dhulhijjah' || (themeKey === 'eid' && month === 12);
   if (seasonalOnly.ramadan.includes(item.id)) return included || RAMADAN_THEMES.includes(themeKey);
   if (seasonalOnly.eid.includes(item.id)) return included || themeKey === 'eid';
   if (seasonalOnly.friday.includes(item.id)) return included || weekday(day) === 'Fri';

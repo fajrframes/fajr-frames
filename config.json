@@ -28,7 +28,7 @@
   ],
   "maxScheduled": 9,
   "designsPerPost": 4,
-  "textCooldownDays": 6,
+  "textCooldownDays": 14,
   "hookCooldownDays": 7,
   "photoProviders": [
     "pixabay",

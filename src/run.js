@@ -84,7 +84,7 @@ async function makePost(engine, slot, usedPhotoIds) {
     let pickd = null;
     for (let attempt = 0; attempt < (plan[i] === 'full' ? 3 : 1); attempt++) {
       const { photo, photoId, size } = await cleanPhoto(engine, theme, usedPhotoIds, r);
-      const best = await directDesign(engine, r, { item: items[i], photoId, look, layouts: [plan[i]] });
+      const best = await directDesign(engine, r, { item: items[i], photoId, look, layouts: plan[i] === 'full' ? ['full'] : [plan[i], 'full'] });
       if (!pickd || best.score > pickd.best.score) pickd = { photo, size, best };
       if (best.ok) break;
       log(`  photo ${photo.provider} ${photo.id} is too busy or bright behind the text; trying another`);
