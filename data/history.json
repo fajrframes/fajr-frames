@@ -3418,8 +3418,47 @@
         }
       ],
       "bufferPostId": "6b293a01654d46b9c4a4baa2",
+      "status": "deleted",
+      "createdAt": "2026-12-21T14:38:57.934Z",
+      "deletedAt": "2026-12-21T14:40:25.709Z"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "12:00",
+      "dueAt": "2026-12-22T12:00:00.000Z",
+      "name": "2026-12-22_1200",
+      "kind": "site",
+      "siteId": "baiturrahman",
+      "quiz": false,
+      "theme": "site:baiturrahman",
+      "hook": "The mosque that withstood the tsunami",
+      "texts": [],
+      "title": "The mosque that withstood the tsunami",
+      "format": "slideshow",
+      "sound": {
+        "file": "birds-openverse-86bcdd337728.m4a",
+        "kind": "birds",
+        "title": "Birds-near home 1.wav",
+        "author": "gurek",
+        "license": "CC0",
+        "page": "https://freesound.org/people/gurek/sounds/433001"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "2538664",
+          "url": "https://pixabay.com/get/gb169307a45f5caeaab5b20e717d8d25c4225b40953df1eb81968d1a6a9f281db3ba5d1d53b22d3dd9834f9b3b2eaf6c87d090896f2fb44df6f659806cc40b813_1280.jpg",
+          "page": "https://pixabay.com/photos/baiturahman-aceh-2538664/",
+          "author": "ZULMAHDI",
+          "license": "Pixabay Content License",
+          "w": 3647,
+          "h": 5108,
+          "query": "baiturrahman mosque aceh"
+        }
+      ],
+      "bufferPostId": "6b293a6840ba2a4b39ef8430",
       "status": "scheduled",
-      "createdAt": "2026-12-21T14:38:57.934Z"
+      "createdAt": "2026-12-21T14:40:40.230Z"
     }
   ]
 }
