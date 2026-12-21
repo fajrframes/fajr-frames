@@ -404,6 +404,8 @@ async function main() {
     const fields = t.__type ? t.__type.fields.map(f => f.name) : [];
     log('Post fields: ' + fields.join(', '));
     const want = ['id', 'status', 'dueAt', 'sentAt', 'externalLink', 'error'].filter(f => fields.includes(f)).map(f => f === 'error' ? 'error { message }' : f).join(' ');
+    const listed = await photoIncidentListed();
+    log(`Status page check: ${listed === true ? 'TikTok photo incident open' : listed === false ? 'no incident listed' : 'could not be read'}`);
     const since = Date.now() - 2 * 864e5;
     for (const post of history.posts.filter(x => x.bufferPostId && x.status === 'scheduled' && Date.parse(x.dueAt) > since && Date.parse(x.dueAt) < Date.now() + 864e5)) {
       try { const d = await b.gql(`query($input: PostInput!) { post(input: $input) { ${want} } }`, { input: { id: post.bufferPostId } }); log(`${post.dueAt} ${post.kind}: ${JSON.stringify(d.post)}`); }
