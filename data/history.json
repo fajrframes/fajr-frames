@@ -2168,9 +2168,10 @@
         }
       ],
       "bufferPostId": "6b29167f5697d6cc921579ad",
-      "status": "scheduled",
+      "status": "deleted",
       "createdAt": "2026-12-21T12:07:27.855Z",
-      "movedFrom": "2026-12-28T07:00:00.000Z"
+      "movedFrom": "2026-12-28T07:00:00.000Z",
+      "deletedAt": "2026-12-21T14:33:02.043Z"
     },
     {
       "date": "2026-12-22",
@@ -2259,9 +2260,10 @@
         }
       ],
       "bufferPostId": "6b29168d47258d916e254237",
-      "status": "scheduled",
+      "status": "deleted",
       "createdAt": "2026-12-21T12:07:42.014Z",
-      "movedFrom": "2026-12-28T12:00:00.000Z"
+      "movedFrom": "2026-12-28T12:00:00.000Z",
+      "deletedAt": "2026-12-21T14:33:02.740Z"
     },
     {
       "date": "2026-12-22",
@@ -2350,9 +2352,10 @@
         }
       ],
       "bufferPostId": "6b29169d757db72e6df89a1b",
-      "status": "scheduled",
+      "status": "deleted",
       "createdAt": "2026-12-21T12:07:57.723Z",
-      "movedFrom": "2026-12-28T18:00:00.000Z"
+      "movedFrom": "2026-12-28T18:00:00.000Z",
+      "deletedAt": "2026-12-21T14:33:03.304Z"
     },
     {
       "date": "2026-12-22",
@@ -2441,9 +2444,10 @@
         }
       ],
       "bufferPostId": "6b2916ab0490cf808162b3cc",
-      "status": "scheduled",
+      "status": "deleted",
       "createdAt": "2026-12-21T12:08:11.982Z",
-      "movedFrom": "2026-12-29T07:00:00.000Z"
+      "movedFrom": "2026-12-29T07:00:00.000Z",
+      "deletedAt": "2026-12-21T14:33:03.625Z"
     },
     {
       "date": "2026-12-23",
@@ -2532,9 +2536,10 @@
         }
       ],
       "bufferPostId": "6b2916ba5697d6cc921593c4",
-      "status": "scheduled",
+      "status": "deleted",
       "createdAt": "2026-12-21T12:08:27.068Z",
-      "movedFrom": "2026-12-29T12:00:00.000Z"
+      "movedFrom": "2026-12-29T12:00:00.000Z",
+      "deletedAt": "2026-12-21T14:33:04.037Z"
     },
     {
       "date": "2026-12-23",
@@ -2623,9 +2628,10 @@
         }
       ],
       "bufferPostId": "6b2916cbef20f70279ad6c51",
-      "status": "scheduled",
+      "status": "deleted",
       "createdAt": "2026-12-21T12:08:43.298Z",
-      "movedFrom": "2026-12-29T18:00:00.000Z"
+      "movedFrom": "2026-12-29T18:00:00.000Z",
+      "deletedAt": "2026-12-21T14:33:04.460Z"
     },
     {
       "date": "2026-12-23",
@@ -2714,9 +2720,10 @@
         }
       ],
       "bufferPostId": "6b2916da757db72e6df8aa64",
-      "status": "scheduled",
+      "status": "deleted",
       "createdAt": "2026-12-21T12:08:58.789Z",
-      "movedFrom": "2026-12-30T07:00:00.000Z"
+      "movedFrom": "2026-12-30T07:00:00.000Z",
+      "deletedAt": "2026-12-21T14:33:05.032Z"
     },
     {
       "date": "2026-12-30",
@@ -2896,9 +2903,391 @@
         }
       ],
       "bufferPostId": "6b2917ad30765c7d27f635d6",
-      "status": "scheduled",
+      "status": "deleted",
       "createdAt": "2026-12-21T12:12:29.710Z",
-      "movedFrom": "2026-12-30T12:00:00.000Z"
+      "movedFrom": "2026-12-30T12:00:00.000Z",
+      "deletedAt": "2026-12-21T14:33:05.340Z"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "18:00",
+      "dueAt": "2026-12-21T18:00:00.000Z",
+      "name": "2026-12-21_1800",
+      "kind": "word",
+      "wordId": "wali",
+      "theme": "word:wali",
+      "hook": "A protecting friend, a parent at school",
+      "texts": [],
+      "title": "A protecting friend, a parent at school",
+      "format": "carousel",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "10596568",
+          "url": "https://pixabay.com/get/gb28000ff2278e5f35723d9e200cdbc29e2ea862cba62289caae9617f779c2e6f3c1ddae28dbe81bce042d6c40037e0477d00f802b66986287033dcc45b3c70f2_1280.jpg",
+          "page": "https://pixabay.com/photos/autumn-fog-forest-lake-reflection-10596568/",
+          "author": "AnNeef",
+          "license": "Pixabay Content License",
+          "w": 3774,
+          "h": 5661,
+          "query": "mountain lake"
+        }
+      ],
+      "bufferPostId": "6b2938b62ec477cce8db8acb",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T14:33:27.132Z"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "20:00",
+      "dueAt": "2026-12-21T20:00:00.000Z",
+      "name": "2026-12-21_2000",
+      "kind": "name",
+      "nameId": "n00",
+      "theme": "names",
+      "hook": "Name 1 of 99",
+      "texts": [
+        "n00"
+      ],
+      "title": "Name 1 of 99: Allah",
+      "format": "carousel",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "9768540",
+          "url": "https://pixabay.com/get/g2b5f5dfd85bf79e22937626def795c165cecd72354c3ce0655cfcdbdf2e0f35c18831d202d5ca62800622edef9536e64372c3d8e90e7b2b4004b741175497273_1280.jpg",
+          "page": "https://pixabay.com/photos/milky-way-galaxy-starry-sky-9768540/",
+          "author": "ChiemSeherin",
+          "license": "Pixabay Content License",
+          "w": 5304,
+          "h": 7952,
+          "query": "starry sky"
+        }
+      ],
+      "bufferPostId": "6b2938c0644a6394c98a5ee3",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T14:33:36.908Z"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "07:00",
+      "dueAt": "2026-12-22T07:00:00.000Z",
+      "name": "2026-12-22_0700",
+      "kind": "wallpaper",
+      "theme": "dua",
+      "hook": "Make dua every time you unlock your phone",
+      "texts": [
+        "q55",
+        "q60",
+        "q57",
+        "q37"
+      ],
+      "title": "Make dua every time you unlock your phone",
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "dusk",
+          "paper": "ink",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "dusk",
+          "paper": "ink",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "dusk",
+          "paper": "ink",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "dusk",
+          "paper": "ink",
+          "font": "Amiri Quran"
+        }
+      ],
+      "format": "carousel",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "6039591",
+          "url": "https://pixabay.com/get/g0058b7526c1700c0611950ed8836d4aa887473976976106cab1da6eb62265edde2105273769635b002e0742ccd00c815a0ea5e861a5880ced49f21fd2545ba64_1280.jpg",
+          "page": "https://pixabay.com/photos/night-sky-lake-rocks-stones-stars-6039591/",
+          "author": "RezaAskarii",
+          "license": "Pixabay Content License",
+          "w": 2429,
+          "h": 3640,
+          "query": "night sky stars"
+        },
+        {
+          "provider": "pixabay",
+          "id": "8539200",
+          "url": "https://pixabay.com/get/g01a6a63ccce8ad9043e021f9571887caf12a0656fd2af2d7e68d7563f8c005b01946c928646d25474a4187ffd8bcb1685f8b31ad2bf5c2ae090194c27636b868_1280.jpg",
+          "page": "https://pixabay.com/photos/house-interior-real-estate-8539200/",
+          "author": "23555986",
+          "license": "Pixabay Content License",
+          "w": 4000,
+          "h": 5999,
+          "query": "window light"
+        },
+        {
+          "provider": "pixabay",
+          "id": "6821289",
+          "url": "https://pixabay.com/get/g495191dd11c4ff0e246c5f62da3dd796c2372e725a722283deac35ce43fd4e51178bb15e67482af01d2f7d82be0a1548b3ea90929aed98a087e3ab3994b90eb8_1280.jpg",
+          "page": "https://pixabay.com/photos/moon-space-phone-universe-sky-6821289/",
+          "author": "NitrogeniumN",
+          "license": "Pixabay Content License",
+          "w": 1700,
+          "h": 3020,
+          "query": "moon clouds night"
+        },
+        {
+          "provider": "pixabay",
+          "id": "17029",
+          "url": "https://pixabay.com/get/g884bdb40abb54ae2e84f810641937d40fc55bd4c9bf5e90e294d34fa2b9ec8d1e1d6ba48850149a7b1e3a99a7d82f036_1280.jpg",
+          "page": "https://pixabay.com/photos/dusk-clouds-sky-horizon-moon-17029/",
+          "author": "PublicDomainPictures",
+          "license": "Pixabay Content License",
+          "w": 2736,
+          "h": 3648,
+          "query": "crescent moon night"
+        }
+      ],
+      "bufferPostId": "6b2938dc2ec477cce8db94e7",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T14:34:04.902Z"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "12:00",
+      "dueAt": "2026-12-22T12:00:00.000Z",
+      "name": "2026-12-22_1200",
+      "kind": "site",
+      "siteId": "nabawi",
+      "quiz": false,
+      "theme": "site:nabawi",
+      "hook": "It began with mud bricks and palm trunks",
+      "texts": [],
+      "title": "It began with mud bricks and palm trunks",
+      "format": "slideshow",
+      "sound": {
+        "file": "rain-openverse-db7935965bbd.m4a",
+        "kind": "rain",
+        "title": "Gentle Rain on leaves, babbling stream & Birds (Loopable)",
+        "author": "thinkingfish",
+        "license": "CC0",
+        "page": "https://freesound.org/people/thinkingfish/sounds/693699"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "3723174",
+          "url": "https://pixabay.com/get/g8e22bfbdda5256409e1ba671a7c62fa8182a4047baa079e500c2b4edfa8b6f137d83b8b98d0db93471738d137504a2c1a3e9e277bff77c8859016531dca00333_1280.jpg",
+          "page": "https://pixabay.com/photos/cuba-quba-cami-masjid-religion-3723174/",
+          "author": "Konevi",
+          "license": "Pixabay Content License",
+          "w": 3902,
+          "h": 3089,
+          "query": "prophet mosque medina"
+        }
+      ],
+      "bufferPostId": "6b2938ec6368d570928cbe00",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T14:34:20.584Z"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "18:00",
+      "dueAt": "2026-12-22T18:00:00.000Z",
+      "name": "2026-12-22_1800",
+      "kind": "word",
+      "wordId": "ahad",
+      "theme": "word:ahad",
+      "hook": "In Indonesian, 'one' became Sunday",
+      "texts": [],
+      "title": "In Indonesian, 'one' became Sunday",
+      "format": "carousel",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "4908460",
+          "url": "https://pixabay.com/get/gac6201cdd5ff1e50379824b85ee011facb3cfff43f90099afe2818152ec050664fd064fd11f6048901e6aaa1333dda8661b55d899691b853349cf2cde3bcd8c5_1280.jpg",
+          "page": "https://pixabay.com/photos/sky-clouds-sunset-crepuscular-4908460/",
+          "author": "harvestmoonindustries",
+          "license": "Pixabay Content License",
+          "w": 3483,
+          "h": 5000,
+          "query": "sun rays clouds"
+        }
+      ],
+      "bufferPostId": "6b2938f7454f2bd7bd61f57f",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T14:34:31.515Z"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "20:00",
+      "dueAt": "2026-12-22T20:00:00.000Z",
+      "name": "2026-12-22_2000",
+      "kind": "reflect",
+      "theme": "sabr",
+      "hook": "Pause and reflect",
+      "texts": [
+        "q159"
+      ],
+      "title": "Pause and reflect 🤍",
+      "format": "slideshow",
+      "sound": {
+        "file": "ocean-openverse-dadcac56077a.m4a",
+        "kind": "ocean",
+        "title": "ocean waves sea beach close stereo.wav",
+        "author": "lavatorius",
+        "license": "CC0",
+        "page": "https://freesound.org/people/lavatorius/sounds/91234"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "6620588",
+          "url": "https://pixabay.com/get/g4be4db2fe842530de1b327fb2b2ee6e1a5ec24ed25b72a0d0dc1725d7edce0813e14ceab358d77ee2059b010d9d2e517d98e5c448ed51e422fc4f6a6bfe7a82e_1280.jpg",
+          "page": "https://pixabay.com/photos/sunset-field-landscape-grass-6620588/",
+          "author": "NiklasErnst",
+          "license": "Pixabay Content License",
+          "w": 4000,
+          "h": 5095,
+          "query": "lone tree mist"
+        }
+      ],
+      "bufferPostId": "6b2939056368d570928cc5d7",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T14:34:46.055Z"
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "07:00",
+      "dueAt": "2026-12-23T07:00:00.000Z",
+      "name": "2026-12-23_0700",
+      "kind": "wallpaper",
+      "variant": "pair",
+      "theme": "names",
+      "hook": "Left or right?",
+      "texts": [
+        "n121",
+        "n67"
+      ],
+      "title": "Left or right? Both are free to save",
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "sand",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "sand",
+          "font": "Scheherazade New"
+        }
+      ],
+      "format": "carousel",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "2740762",
+          "url": "https://pixabay.com/get/g610efd647bfc1632b56863c11bbb963b2218de2d626d7d7a6c75d1d866b1fcffdcaa996020055847470a403f6600c740b7b1fe41e6c3472da7514ba16970b751_1280.jpg",
+          "page": "https://pixabay.com/photos/milky-way-stars-starry-sky-cosmos-2740762/",
+          "author": "torstensimon",
+          "license": "Pixabay Content License",
+          "w": 4982,
+          "h": 7400,
+          "query": "starry sky"
+        },
+        {
+          "provider": "pixabay",
+          "id": "5603351",
+          "url": "https://pixabay.com/get/gfd843cc3280a2a88ad148e04815b8899b043cc1520c6bc2e53a4ecf87879afaa15de34b8bffc6e36cc1be3d58ecd8031e94e2a3627153493204258fc676ccbfe_1280.jpg",
+          "page": "https://pixabay.com/photos/sea-ocean-rocks-flowing-water-5603351/",
+          "author": "RezaAskarii",
+          "license": "Pixabay Content License",
+          "w": 2456,
+          "h": 3680,
+          "query": "ocean horizon"
+        }
+      ],
+      "bufferPostId": "6b29390f9acb5051d9a1fd42",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T14:34:56.069Z"
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "12:00",
+      "dueAt": "2026-12-23T12:00:00.000Z",
+      "name": "2026-12-23_1200",
+      "kind": "site",
+      "siteId": "brunei",
+      "quiz": true,
+      "theme": "site:brunei",
+      "hook": "Where is this?",
+      "texts": [],
+      "title": "A mosque in a lagoon",
+      "format": "slideshow",
+      "sound": {
+        "file": "stream-openverse-23ddfe05a2ae.m4a",
+        "kind": "stream",
+        "title": "2018 07 streaming water 1.flac",
+        "author": "arseniiv",
+        "license": "CC0",
+        "page": "https://freesound.org/people/arseniiv/sounds/459695"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "4528012",
+          "url": "https://pixabay.com/get/gc753c0a12b01726074569f96eb02a35b04af51a72fd61e0d8e97c32956b00a101b550cbd72c21f519d3b9e32e41c82003b40cbd906c60095269753246aee70fc_1280.jpg",
+          "page": "https://pixabay.com/photos/omar-ali-saifuddien-mosque-4528012/",
+          "author": "AdamHillTravel",
+          "license": "Pixabay Content License",
+          "w": 6000,
+          "h": 4000,
+          "query": "brunei mosque"
+        }
+      ],
+      "bufferPostId": "6b293920454f2bd7bd61ff7a",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T14:35:12.800Z"
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "18:00",
+      "dueAt": "2026-12-23T18:00:00.000Z",
+      "name": "2026-12-23_1800",
+      "kind": "word",
+      "wordId": "hadd",
+      "theme": "word:hadd",
+      "hook": "Limits in the Quran, a border in Turkish",
+      "texts": [],
+      "title": "Limits in the Quran, a border in Turkish",
+      "format": "carousel",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "1836420",
+          "url": "https://pixabay.com/get/g11b11467be43c170515d6e36e3f7905b501d56b174263dbef15af1730b4eef883e218b4d34f474b4be5b3e507d769c22eefe579d66229aee4af2ddf21a7d7b6e_1280.jpg",
+          "page": "https://pixabay.com/photos/roses-pink-flowers-pink-roses-1836420/",
+          "author": "Pexels",
+          "license": "Pixabay Content License",
+          "w": 4000,
+          "h": 6000,
+          "query": "soft clouds"
+        }
+      ],
+      "bufferPostId": "6b29392b6368d570928cd5bd",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T14:35:23.908Z"
     }
   ]
 }
