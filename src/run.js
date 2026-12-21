@@ -92,7 +92,7 @@ async function main() {
     buffer = new BufferClient(env.BUFFER_API_KEY, env);
     target = await buffer.target(env.BUFFER_CHANNEL_ID || null);
     const ch = target.channel;
-    log(`Buffer channel: ${ch.name} (${ch.service})`);
+    log(`Buffer channel: ${ch.name} / ${ch.displayName || '-'} / ${ch.descriptor || '-'} (${ch.service})`);
     if (ch.isDisconnected) throw new Error('The TikTok channel is disconnected in Buffer. Reconnect it in Buffer, then run again.');
     if (ch.isLocked) throw new Error('The TikTok channel is locked in Buffer (plan limit?).');
     if (ch.isQueuePaused) log('Note: the Buffer queue is paused, so posts will wait until you unpause it.');

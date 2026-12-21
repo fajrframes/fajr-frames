@@ -28,7 +28,7 @@ export class BufferClient {
     const a = await this.gql('query { account { organizations { id } } }');
     const orgs = a.account.organizations.map(o => o.id);
     for (const organizationId of orgs) {
-      const c = await this.gql(`query($input: ChannelsInput!) { channels(input: $input) { id service name isDisconnected isLocked isQueuePaused } }`, { input: { organizationId } });
+      const c = await this.gql(`query($input: ChannelsInput!) { channels(input: $input) { id service name displayName descriptor isDisconnected isLocked isQueuePaused } }`, { input: { organizationId } });
       const ch = c.channels.find(x => channelId ? x.id === channelId : x.service === 'tiktok');
       if (ch) return { organizationId, channel: ch };
     }
