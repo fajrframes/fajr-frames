@@ -2,7 +2,7 @@
    Without a Buffer key (or with DRY_RUN=true) it only renders previews into out/. */
 import fs from 'node:fs';
 import path from 'node:path';
-import { p, readJson, writeJson, rngFrom, isoDay, addDays, longDate, hijri, log } from './util.js';
+import { p, readJson, writeJson, rngFrom, isoDay, addDays, longDate, hijri, log, weekday } from './util.js';
 import { themeFor, chooseTexts, chooseHook } from './plan.js';
 import { findPhoto } from './photos.js';
 import { carouselLook, layoutPlan } from './art.js';
@@ -14,7 +14,7 @@ import { siteOrder, siteCaption } from './sites.js';
 import { wordOrder, wordCaption } from './words.js';
 import { buildCalendar, calendarCaption, CAL_DAYS } from './calendar.js';
 import { ensureLibrary, pickSound, LIB } from './sounds.js';
-import { makeSlideshow } from './video.js';
+import { makeSlideshow, makeStill } from './video.js';
 import { pick } from './util.js';
 
 const env = process.env;
@@ -23,6 +23,12 @@ const themes = readJson(p('data/themes.json'));
 const bank = readJson(p('data/textbank.json'));
 const sites = readJson(p('data/sites.json')).sites;
 const words = readJson(p('data/words.json')).words;
+const duaFor = readJson(p('data/dua_for.json')).topics;
+/* The 99 Names in list order; a few entries hold an opposite pair (two list positions). */
+const NAMES = bank.filter(x => x.cat === 'Names' && x.list99 != null).sort((a, b) => a.list99 - b.list99);
+const NAME_POS = new Set(NAMES.map(x => x.list99));
+const nameNum = it => !NAME_POS.has(it.list99 + 1) && it.list99 + 1 <= 98 ? `${it.list99 + 1}–${it.list99 + 2}` : `${it.list99 + 1}`;
+const seriesCount = field => history.posts.filter(x => x.status !== 'deleted' && x[field]).length;
 /* Site photos may show birds or distant traffic, but never people. */
 const SITE_ALLOW = ['bird', 'car', 'truck', 'bus', 'motorcycle', 'bicycle', 'traffic light', 'stop sign', 'umbrella'];
 const histFile = env.HISTORY_FILE || p('data/history.json');
@@ -41,8 +47,12 @@ function slotsToFill() {
     const day = addDays(first, k);
     const calDay = CAL_DAYS.includes(hijri(day).day);
     cfg.slots.forEach((slot, index) => {
+      if (slot.from && day < slot.from) return;
       const cal = calDay && index === cfg.calendarSlot;
-      all.push({ day, index, time: slot.time, dueAt: `${day}T${slot.time}:00.000Z`, kind: cal ? 'calendar' : slot.kind || 'wallpaper', format: cal ? 'carousel' : slot.format || 'carousel', sounds: slot.sounds || [], photoThemes: slot.photoThemes });
+      let kind = cal ? 'calendar' : slot.kind || 'wallpaper', format = cal ? 'carousel' : slot.format || 'carousel', variant = null;
+      if (kind === 'evening') { kind = (slot.weekly || {})[weekday(day)] || 'name'; format = kind === 'reflect' ? 'reflect' : 'carousel'; }
+      if (kind === 'wallpaper' && (slot.pairDays || []).includes(weekday(day))) variant = 'pair';
+      all.push({ day, index, time: slot.time, dueAt: `${day}T${slot.time}:00.000Z`, kind, format, variant, sounds: slot.sounds || [], photoThemes: slot.photoThemes });
     });
   }
   const future = all.filter(x => Date.parse(x.dueAt) > soon);
@@ -80,7 +90,7 @@ async function makeWallpaper(engine, slot, usedPhotoIds) {
   const { day, dueAt } = slot;
   const r = rngFrom(`${dueAt}:${history.posts.length}`);
   const themeKey = themeFor(day, slot.index, cfg), theme = themes.themes[themeKey];
-  const items = chooseTexts({ day, dueAt, themeKey, themes, bank, history, cfg, r });
+  const items = chooseTexts({ day, dueAt, themeKey, themes, bank, history, cfg, r }).slice(0, slot.variant === 'pair' ? 2 : undefined);
   const hook = chooseHook({ day, dueAt, themeKey, themes, history, cfg, r });
   const look = carouselLook(r, themeKey);
   const plan = layoutPlan(r, items.length, lastFramed());
@@ -110,6 +120,16 @@ async function makeWallpaper(engine, slot, usedPhotoIds) {
 
   const slides = [];
   const save = (name, buf) => { const f = path.join(dir, name); fs.writeFileSync(f, buf); slides.push(f); };
+  if (slot.variant === 'pair') {
+    save('1-left-or-right.jpg', await engine.slide('pair', designs[0], { d2: designs[1], text: 'Left or right? Pick your lock screen' }));
+    save('2-left.jpg', await engine.slide('wall', designs[0], { w: 1080, h: 1920 }));
+    save('3-right.jpg', await engine.slide('wall', designs[1], { w: 1080, h: 1920 }));
+    save('4-follow.jpg', await engine.slide('cta', designs[1], 'Left or right? Comment L or R'));
+    for (const d of designs) await engine.dropPhoto(d.photoId);
+    const caption = buildCaption({ hook: 'Left or right? Both are free to save', items, theme, cfg, year: day.slice(0, 4) });
+    return { date: day, slot: slot.time, dueAt, name, dir, kind: 'wallpaper', variant: 'pair', theme: themeKey, hook: 'Left or right?',
+      texts: items.map(i => i.id), title: caption.title, photoList: photos, looks: designs.map(d => ({ layout: d.layout, grade: d.grade, paper: d.paper, font: d.font })), caption: caption.text, slides };
+  }
   save('1-hook.jpg', await engine.slide('hook', { ...designs[0], noSwipe: slot.format === 'slideshow' }, hook));
   /* Each phone preview is followed by the free wallpaper itself, full screen and clean, so people can save it. */
   for (let i = 0; i < designs.length; i++) {
@@ -143,22 +163,26 @@ async function makeSite(engine, slot, usedPhotoIds) {
   log(`${slot.day} ${slot.time} site ${site.id} (${site.kind})${ph ? ` on ${ph.photo.provider} ${ph.photo.id}` : ''}`);
   const { name, dir } = postDir(slot);
   const d = plainLook(ph ? ph.photoId : null, 'natural');
+  const no = seriesCount('siteId') % sites.length + 1, quiz = !!ph && no % 2 === 0;
+  site = { ...site, series: `${no}/${sites.length}` };
   const slides = [];
   const save = (f, buf) => { const file = path.join(dir, f); fs.writeFileSync(file, buf); slides.push(file); };
+  if (quiz) save('0-quiz.jpg', await engine.slide('site', d, { s: site, part: 'quiz' }));
   save('1-cover.jpg', await engine.slide('site', { ...d, swipe: slot.format !== 'slideshow' }, { s: site, part: 'cover' }));
   save('2-story.jpg', await engine.slide('site', d, { s: site, part: 'story' }));
   save('3-fact.jpg', await engine.slide('site', d, { s: site, part: 'fact' }));
   save('4-follow.jpg', await engine.slide('cta', d.photoId ? d : { ...d, photoId: null }, 'Which site should we show next? Tell us in the comments'));
   if (ph) await engine.dropPhoto(ph.photoId);
   const caption = siteCaption(site, cfg);
-  return { date: slot.day, slot: slot.time, dueAt: slot.dueAt, name, dir, kind: 'site', siteId: site.id, theme: `site:${site.id}`, hook: site.hook,
+  if (quiz) caption.text = `Where is this? Comment your guess 👇\n\n${caption.text}`;
+  return { date: slot.day, slot: slot.time, dueAt: slot.dueAt, name, dir, kind: 'site', siteId: site.id, quiz, theme: `site:${site.id}`, hook: quiz ? 'Where is this?' : site.hook,
     texts: [], title: caption.title, photoList: ph ? [ph.photo] : [], caption: caption.text, slides };
 }
 
 /* Arabic word post: word, root, Quran count and the languages that still use it, over a calm nature photo. */
 async function makeWord(engine, slot, usedPhotoIds) {
   const r = rngFrom(`${slot.dueAt}:word:${history.posts.length}`);
-  const w = wordOrder(words, history, r)[0];
+  const w = { ...wordOrder(words, history, r)[0], series: `${seriesCount('wordId') % words.length + 1}/${words.length}` };
   let ph = null;
   try { ph = await cleanPhoto(engine, themes.themes[pick(r, slot.photoThemes || ['hope'])], usedPhotoIds, r, { tries: 4 }); }
   catch (e) { log(`  no background photo: ${e.message}`); }
@@ -200,6 +224,20 @@ async function finish(engine, slot, post) {
   fs.writeFileSync(path.join(post.dir, 'caption.txt'), `${post.caption}\n`);
   const credits = post.photoList.map((ph, i) => `${i + 1}. ${ph.provider} ${ph.id} by ${ph.author} (${ph.license}) ${ph.page}`);
   post.format = 'carousel';
+  if (slot.format === 'reflect') {
+    const sound = pickSound(slot.sounds, history);
+    if (sound) {
+      try {
+        const video = path.join(post.dir, 'video.mp4');
+        makeStill({ image: post.slides[0], sound: path.join(LIB, sound.file), out: video, seconds: 12 });
+        post.video = video; post.format = 'slideshow';
+        post.sound = { file: sound.file, kind: sound.kind, title: sound.title, author: sound.author, license: sound.license, page: sound.page };
+        fs.copyFileSync(video, path.join(OUT, 'sheets', `${post.name}.mp4`));
+        credits.push(`Sound: "${sound.title}" by ${sound.author} (${sound.license}) ${sound.page}`);
+        log(`  reflect video 12 s with ${sound.kind} sound ${sound.file}`);
+      } catch (e) { log(`  could not make the video (${e.message}); posting the image instead`); }
+    }
+  }
   if (slot.format === 'slideshow') {
     const sound = pickSound(slot.sounds, history);
     if (!sound) log('  no nature sound available yet, so this one goes out as a photo carousel');
@@ -221,7 +259,80 @@ async function finish(engine, slot, post) {
   return post;
 }
 
-const MAKERS = { wallpaper: makeWallpaper, site: makeSite, word: makeWord, calendar: makeCalendar };
+/* One verse or Name designed over a fresh photo, like a wallpaper (up to 3 photos tried for legibility). */
+async function textDesign(engine, item, themeKey, usedPhotoIds, r, extra = {}) {
+  const theme = themes.themes[themeKey] || themes.themes.hope, look = carouselLook(r, themeKey);
+  let pickd = null;
+  for (let attempt = 0; attempt < 3; attempt++) {
+    const { photo, photoId } = await cleanPhoto(engine, theme, usedPhotoIds, r);
+    const best = await directDesign(engine, r, { item, photoId, look, layouts: ['full'] });
+    best.d = { ...best.d, ...extra };
+    if (!pickd || best.score > pickd.best.score) { if (pickd) await engine.dropPhoto(pickd.best.d.photoId); pickd = { photo, best }; }
+    else await engine.dropPhoto(photoId);
+    if (best.ok) break;
+  }
+  return pickd;
+}
+
+/* The 99 Names in order: the Name, a free wallpaper of it, where it comes from. */
+async function makeName(engine, slot, usedPhotoIds) {
+  const r = rngFrom(`${slot.dueAt}:name:${history.posts.length}`);
+  const it = NAMES[seriesCount('nameId') % NAMES.length], num = nameNum(it);
+  log(`${slot.day} ${slot.time} name ${num} of 99: ${it.title} (${it.id})`);
+  const { name, dir } = postDir(slot);
+  const { photo, best } = await textDesign(engine, it, 'names', usedPhotoIds, r);
+  const d = best.d, slides = [];
+  const save = (f, buf) => { const file = path.join(dir, f); fs.writeFileSync(file, buf); slides.push(file); };
+  save('1-name.jpg', await engine.slide('name', { ...d, swipe: true }, { it, part: 'hook', num }));
+  save('2-wallpaper.jpg', await engine.slide('wall', d, { w: 1080, h: 1920 }));
+  save('3-source.jpg', await engine.slide('name', d, { it, part: 'source', num }));
+  save('4-follow.jpg', await engine.slide('cta', d, 'Save the wallpaper and follow for the next Name'));
+  await engine.dropPhoto(d.photoId);
+  const text = [`Name ${num} of 99: ${it.title} ✨`, '', `${it.ar} · ${it.title} · ${it.tr}`,
+    /^Jami/.test(it.src) ? `Listed among the 99 Names in the hadith of ${it.src}.` : `It appears in the Quran in ${it.src}.`, '',
+    'Free to use: save the wallpaper and set it as your lock screen 🤍', 'Follow so you don’t miss the next Name.', '',
+    '#99namesofallah #asmaulhusna #namesofallah #allah #islam #muslim #islamicreminder'].join('\n');
+  return { date: slot.day, slot: slot.time, dueAt: slot.dueAt, name, dir, kind: 'name', nameId: it.id, theme: 'names', hook: `Name ${num} of 99`,
+    texts: [it.id], title: `Name ${num} of 99: ${it.title}`.slice(0, 90), photoList: [photo], caption: text, slides };
+}
+
+/* Dua for…: verified Quranic duas for one situation, each as a free wallpaper with its translation. */
+async function makeDua(engine, slot, usedPhotoIds) {
+  const r = rngFrom(`${slot.dueAt}:dua:${history.posts.length}`);
+  const topic = duaFor[seriesCount('duaId') % duaFor.length];
+  const items = topic.items.map(id => bank.find(b => b.id === id)).filter(Boolean);
+  log(`${slot.day} ${slot.time} ${topic.title}: ${items.map(i => i.id).join(', ')}`);
+  const { name, dir } = postDir(slot);
+  const slides = [], photos = [], designs = [];
+  const save = (f, buf) => { const file = path.join(dir, f); fs.writeFileSync(file, buf); slides.push(file); };
+  for (const it of items) { const { photo, best } = await textDesign(engine, it, 'dua', usedPhotoIds, r, { showTr: it.cat === 'Quran' }); photos.push(photo); designs.push(best.d); }
+  save('1-hook.jpg', await engine.slide('hook', designs[0], topic.hook));
+  for (let i = 0; i < designs.length; i++) save(`${i + 2}-dua-${i + 1}.jpg`, await engine.slide('wall', designs[i], { w: 1080, h: 1920 }));
+  save(`${designs.length + 2}-follow.jpg`, await engine.slide('cta', designs[designs.length - 1], 'Save this dua and share it with someone who needs it'));
+  for (const d of designs) await engine.dropPhoto(d.photoId);
+  const caption = buildCaption({ hook: `${topic.hook} 🤲`, items, theme: themes.themes.dua, cfg, year: slot.day.slice(0, 4) });
+  return { date: slot.day, slot: slot.time, dueAt: slot.dueAt, name, dir, kind: 'dua', duaId: topic.id, theme: 'dua', hook: topic.hook,
+    texts: items.map(i => i.id), title: caption.title, photoList: photos, caption: caption.text, slides };
+}
+
+/* Pause and reflect: one verse, slowly zoomed, with a nature sound. */
+async function makeReflect(engine, slot, usedPhotoIds) {
+  const r = rngFrom(`${slot.dueAt}:reflect:${history.posts.length}`);
+  const themeKey = ['hope', 'sabr', 'tawakkul', 'dhikr'][Math.floor(Date.parse(slot.dueAt) / 864e5) % 4];
+  const item = chooseTexts({ day: slot.day, dueAt: slot.dueAt, themeKey, themes, bank, history, cfg, r }).find(x => x.cat === 'Quran')
+    || chooseTexts({ day: slot.day, dueAt: slot.dueAt, themeKey, themes, bank, history, cfg, r })[0];
+  log(`${slot.day} ${slot.time} reflect (${themeKey}): ${item.id}`);
+  const { name, dir } = postDir(slot);
+  const { photo, best } = await textDesign(engine, item, themeKey, usedPhotoIds, r, { showTr: item.cat === 'Quran' });
+  const file = path.join(dir, '1-verse.jpg');
+  fs.writeFileSync(file, await engine.slide('wall', best.d, { w: 1080, h: 1920 }));
+  await engine.dropPhoto(best.d.photoId);
+  const caption = buildCaption({ hook: 'Pause and reflect 🤍', items: [item], theme: themes.themes[themeKey], cfg, year: slot.day.slice(0, 4) });
+  return { date: slot.day, slot: slot.time, dueAt: slot.dueAt, name, dir, kind: 'reflect', theme: themeKey, hook: 'Pause and reflect',
+    texts: [item.id], title: caption.title, photoList: [photo], caption: caption.text, slides: [file] };
+}
+
+const MAKERS = { wallpaper: makeWallpaper, site: makeSite, word: makeWord, calendar: makeCalendar, name: makeName, dua: makeDua, reflect: makeReflect };
 async function makePost(engine, slot, usedPhotoIds) {
   return finish(engine, slot, await MAKERS[slot.kind](engine, slot, usedPhotoIds));
 }

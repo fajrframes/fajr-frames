@@ -17,6 +17,10 @@
         "sacred",
         "tawakkul",
         "sabr"
+      ],
+      "pairDays": [
+        "Wed",
+        "Sat"
       ]
     },
     {
@@ -42,6 +46,27 @@
         "tawakkul",
         "dhikr"
       ]
+    },
+    {
+      "time": "20:00",
+      "kind": "evening",
+      "weekly": {
+        "Mon": "name",
+        "Tue": "reflect",
+        "Wed": "name",
+        "Thu": "reflect",
+        "Fri": "name",
+        "Sat": "dua",
+        "Sun": "name"
+      },
+      "sounds": [
+        "night",
+        "rain",
+        "stream",
+        "ocean",
+        "wind"
+      ],
+      "from": "2026-12-24"
     }
   ],
   "maxScheduled": 9,

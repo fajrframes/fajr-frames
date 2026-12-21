@@ -1,0 +1,19 @@
+{
+  "_about": "Dua for… posts. Every dua is a Quran passage from the verified text bank (Tanzil text, Pickthall translation). Add topics only with items from data/textbank.json.",
+  "topics": [
+    {"id": "study", "title": "Dua for studying", "hook": "Duas for when you study or have an exam", "items": ["q15", "q16"]},
+    {"id": "parents", "title": "Dua for your parents", "hook": "A dua for your parents", "items": ["q14"]},
+    {"id": "family", "title": "Dua for your family", "hook": "Duas for your spouse and children", "items": ["q44", "q180"]},
+    {"id": "overwhelmed", "title": "Dua when you feel overwhelmed", "hook": "Duas for when everything feels too much", "items": ["q07", "q17"]},
+    {"id": "need", "title": "Dua when you need provision", "hook": "A dua for when you're in need", "items": ["q19"]},
+    {"id": "forgiveness", "title": "Dua for forgiveness", "hook": "Duas for forgiveness", "items": ["q08", "q65"]},
+    {"id": "prayer", "title": "Dua for steadfast prayer", "hook": "A dua to stay steady in prayer", "items": ["q45"]},
+    {"id": "patience", "title": "Dua for patience", "hook": "A dua for patience", "items": ["q46"]},
+    {"id": "goodness", "title": "Dua for good in both worlds", "hook": "The dua for good in this life and the next", "items": ["q04"]},
+    {"id": "heart", "title": "Dua for a firm heart", "hook": "A dua to keep your heart guided", "items": ["q06"]},
+    {"id": "trust", "title": "Dua of trust", "hook": "Duas for handing your worries to Allah", "items": ["q70", "q68"]},
+    {"id": "believers", "title": "Dua for the believers", "hook": "A dua for those who came before us", "items": ["q69"]},
+    {"id": "mercy", "title": "Dua for mercy", "hook": "A dua for mercy and right guidance", "items": ["q37"]},
+    {"id": "goodend", "title": "Dua for a good end", "hook": "Duas for a good ending", "items": ["q59", "q56"]}
+  ]
+}

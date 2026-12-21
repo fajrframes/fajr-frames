@@ -20,3 +20,13 @@ export function makeSlideshow({ slides, sound, out, hold = 2.8, edge = 3.2, fade
   execFileSync('ffmpeg', args);
   return { seconds: Math.round(total * 10) / 10 };
 }
+
+/* One still image, slowly zoomed in (6%), with a nature sound: the "Pause and reflect" video. */
+export function makeStill({ image, sound, out, seconds = 12 }) {
+  const n = seconds * 30;
+  execFileSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-loop', '1', '-framerate', '30', '-t', String(seconds), '-i', image, '-i', sound,
+    '-filter_complex', `[0:v]scale=2160:3840,zoompan=z='1+0.06*on/${n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30,format=yuv420p[v];` +
+      `[1:a]atrim=0:${seconds},asetpts=N/SR/TB,afade=t=in:st=0:d=1,afade=t=out:st=${seconds - 1.5}:d=1.5[a]`,
+    '-map', '[v]', '-map', '[a]', '-t', String(seconds), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-r', '30', '-pix_fmt', 'yuv420p',
+    '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', out]);
+}

@@ -94,8 +94,20 @@ function siteSlide(d, s, part) {
   const img = d.photoId && photos.get(d.photoId);
   bg(ctx, W, H, d, part === 'cover' ? 0.2 : 0.38);
   const kindLabel = s.kind === 'historic' ? 'Historic site' : 'Modern mosque';
+  if (part === 'quiz') {
+    const q = slideCanvas(W, H);
+    render(q.getContext('2d'), W, H, { ...d, noText: true, layout: 'full', zoom: 1.1, blur: 0, vig: 0.45, bright: Math.min(d.bright, -0.12), px: 0, py: 0 }, 'export');
+    ctx.drawImage(q, 0, 0);
+    const g = ctx.createLinearGradient(0, 0, 0, H * 0.45); g.addColorStop(0, 'rgba(8,10,12,0.75)'); g.addColorStop(1, 'rgba(8,10,12,0)');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H * 0.45);
+    label(ctx, W, s.series ? `Guess the place · ${s.series}` : 'Guess the place', 200);
+    const yb = bigText(ctx, W, 'Where is this?', 330, 96, 2);
+    para(ctx, W, 'Comment your guess before the answer appears', yb + 10, 36, 500, '#f0e6cf', 860);
+    brandFoot(ctx, W, H, '');
+    return c;
+  }
   if (part === 'cover') {
-    label(ctx, W, kindLabel, 170);
+    label(ctx, W, s.series ? `${kindLabel} · ${s.series}` : kindLabel, 170);
     let y = bigText(ctx, W, s.hook, 270, 70, 3) + 10;
     if (img) {
       const cw = 960, ch = Math.max(560, Math.min(900, Math.round(cw * img.naturalHeight / img.naturalWidth)));
@@ -125,7 +137,7 @@ function wordSlide(d, w, part) {
   const W = 1080, H = 1920, c = slideCanvas(W, H), ctx = c.getContext('2d');
   bg(ctx, W, H, d, 0.42);
   if (part === 'hook') {
-    label(ctx, W, 'Arabic word', 260);
+    label(ctx, W, w.series ? `Arabic word · ${w.series}` : 'Arabic word', 260);
     bigText(ctx, W, w.hook, 380, 64, 3);
     arabic(ctx, W, w.ar, 1020, 230);
     let y = para(ctx, W, w.tr, 1250, 70, 600, '#f7f4ee', 900);
@@ -156,6 +168,43 @@ function wordSlide(d, w, part) {
     }
     brandFoot(ctx, W, H, `from Arabic ${w.tr} · ${w.ar}`);
   }
+  return c;
+}
+
+
+/* 99 Names: 'hook' (number, Arabic, transliteration, meaning) and 'source'. The Arabic comes from the verified text bank. */
+function nameSlide(d, it, part, num) {
+  const W = 1080, H = 1920, c = slideCanvas(W, H), ctx = c.getContext('2d');
+  bg(ctx, W, H, d, 0.45);
+  if (part === 'hook') {
+    label(ctx, W, `Name ${num} of 99`, 300);
+    ctx.save(); ctx.textAlign = 'center'; ctx.direction = 'rtl'; ctx.fillStyle = '#f3ead6';
+    let fs = 200; ctx.font = `${fs}px "Amiri Quran"`; while (ctx.measureText(it.ar).width > 940 && fs > 70) { fs -= 8; ctx.font = `${fs}px "Amiri Quran"`; }
+    ctx.shadowColor = 'rgba(0,0,0,0.4)'; ctx.shadowBlur = 20; ctx.fillText(it.ar, W / 2, 860); ctx.restore();
+    let y = para(ctx, W, it.title, 1080, 64, 600, '#f7f4ee', 940, 1.15);
+    para(ctx, W, it.tr, y + 10, 42, 500, 'rgba(247,244,238,0.82)', 900);
+    brandFoot(ctx, W, H, d.swipe ? 'swipe →' : '');
+  } else {
+    label(ctx, W, 'Where it comes from', 700);
+    const t = /^Jami/.test(it.src) ? `It is listed among the 99 Names in the hadith of ${it.src}.` : `It appears in the Quran, in ${it.src}.`;
+    para(ctx, W, t, 800, 48, 500, '#f7f4ee', 860, 1.32);
+    brandFoot(ctx, W, H, `${it.title} · ${num} of 99`);
+  }
+  return c;
+}
+
+/* "Left or right?": two designs side by side. */
+function pairSlide(d1, d2, text) {
+  const W = 1080, H = 1920, c = slideCanvas(W, H), ctx = c.getContext('2d');
+  backdrop(ctx, W, H, d1);
+  const w = 470, h = w * 1434 / 660, y = 560;
+  [[d1, 40], [d2, W - 40 - w]].forEach(([d, x], i) => {
+    drawPhone(ctx, phoneShot({ ...DEF, ...d }), x, y, w);
+    ctx.save(); ctx.fillStyle = 'rgba(247,244,238,0.95)'; ctx.beginPath(); ctx.arc(x + w / 2, y + h + 70, 44, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#14191d'; ctx.font = `600 40px ${SANS2}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(i ? 'R' : 'L', x + w / 2, y + h + 72); ctx.restore();
+  });
+  bigText(ctx, W, text, 250, 84, 3);
+  brandFoot(ctx, W, H, 'swipe → both are free to save');
   return c;
 }
 
@@ -234,6 +283,8 @@ window.FF = {
     else if (kind === 'calendar') c = calendarSlide(D, arg);
     else if (kind === 'site') c = siteSlide(D, arg.s, arg.part);
     else if (kind === 'word') c = wordSlide(D, arg.w, arg.part);
+    else if (kind === 'name') c = nameSlide(D, arg.it, arg.part, arg.num);
+    else if (kind === 'pair') c = pairSlide(D, { ...DEF, ...arg.d2 }, arg.text);
     else { c = slideCanvas((arg && arg.w) || 1320, (arg && arg.h) || 2868); render(c.getContext('2d'), c.width, c.height, D, 'export'); }
     return c.toDataURL('image/jpeg', q || 0.92);
   }
