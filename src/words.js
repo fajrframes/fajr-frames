@@ -17,7 +17,7 @@ export function wordCaption(w, cfg) {
       : `In the Quran: ${w.count} times${w.rootCount ? `. Words from its root: ${w.rootCount} times` : ''}. First: ${w.first}.`,
     ...(w.fact ? [w.fact] : []), '',
     'Still used today:',
-    ...w.langs.map(l => `• ${l.lang}: ${l.word} (${l.meaning})`), '',
+    ...w.langs.map(l => `• ${l.lang}: ${l.word} – ${l.meaning}`), '',
     'Counts: Quranic Arabic Corpus. Other counting methods can differ slightly.',
     'Which language do you speak? Comment below 👇',
     cfg.phase === 'shop' ? 'Islamic lock screens: link in bio.' : 'Follow for a new Arabic word every day.', '',
