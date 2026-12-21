@@ -194,7 +194,7 @@ function nameSlide(d, it, part, num) {
 }
 
 /* "Left or right?": two designs side by side. */
-function pairSlide(d1, d2, text) {
+function pairSlide(d1, d2, text, video) {
   const W = 1080, H = 1920, c = slideCanvas(W, H), ctx = c.getContext('2d');
   backdrop(ctx, W, H, d1);
   const w = 470, h = w * 1434 / 660, y = 560;
@@ -204,7 +204,7 @@ function pairSlide(d1, d2, text) {
     ctx.fillStyle = '#14191d'; ctx.font = `600 40px ${SANS2}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(i ? 'R' : 'L', x + w / 2, y + h + 72); ctx.restore();
   });
   bigText(ctx, W, text, 250, 84, 3);
-  brandFoot(ctx, W, H, 'swipe → both are free to save');
+  brandFoot(ctx, W, H, video ? 'both are free · pause and screenshot' : 'swipe → both are free to save');
   return c;
 }
 
@@ -284,7 +284,7 @@ window.FF = {
     else if (kind === 'site') c = siteSlide(D, arg.s, arg.part);
     else if (kind === 'word') c = wordSlide(D, arg.w, arg.part);
     else if (kind === 'name') c = nameSlide(D, arg.it, arg.part, arg.num);
-    else if (kind === 'pair') c = pairSlide(D, { ...DEF, ...arg.d2 }, arg.text);
+    else if (kind === 'pair') c = pairSlide(D, { ...DEF, ...arg.d2 }, arg.text, arg.video);
     else { c = slideCanvas((arg && arg.w) || 1320, (arg && arg.h) || 2868); render(c.getContext('2d'), c.width, c.height, D, 'export'); }
     return c.toDataURL('image/jpeg', q || 0.92);
   }

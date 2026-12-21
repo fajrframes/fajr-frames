@@ -4,7 +4,7 @@ import { shuffle } from './util.js';
 export function siteOrder(sites, history, r) {
   const last = {}; let lastKind = null;
   for (const post of history.posts || []) {
-    if (post.status === 'deleted' || !post.siteId) continue;
+    if (['deleted', 'failed', 'missing'].includes(post.status) || !post.siteId) continue;
     last[post.siteId] = post.dueAt;
     const s = sites.find(x => x.id === post.siteId); if (s) lastKind = s.kind;
   }

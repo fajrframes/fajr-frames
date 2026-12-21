@@ -3,7 +3,7 @@ import { shuffle } from './util.js';
 
 export function wordOrder(words, history, r) {
   const last = {};
-  for (const post of history.posts || []) if (post.status !== 'deleted' && post.wordId) last[post.wordId] = post.dueAt;
+  for (const post of history.posts || []) if (!['deleted', 'failed', 'missing'].includes(post.status) && post.wordId) last[post.wordId] = post.dueAt;
   return shuffle(r, words).sort((a, b) => (last[a.id] || '').localeCompare(last[b.id] || ''));
 }
 

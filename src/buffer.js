@@ -67,6 +67,12 @@ export class BufferClient {
     }
   }
 
+  /* What happened to a post: scheduled, sent or error (with Buffer's message). */
+  async postStatus(id) {
+    const d = await this.gql(`query($input: PostInput!) { post(input: $input) { id status sentAt externalLink error { message } } }`, { input: { id } });
+    return d.post;
+  }
+
   /* Videos are processed by Buffer after the upload; a post can only use them once they are ready. */
   async waitReady(organizationId, id, maxWait = 8 * 60 * 1000) {
     const t0 = Date.now();

@@ -40,7 +40,7 @@ function allowedOn(item, day, themeKey, theme, dated) {
 function usageIndex(history, day, field, dueAt) {
   const near = {};
   for (const post of history.posts || []) {
-    if (post.dueAt === dueAt || post.status === 'deleted') continue;
+    if (post.dueAt === dueAt || ['deleted', 'failed', 'missing'].includes(post.status)) continue;
     for (const id of [].concat(post[field] || [])) {
       const gap = Math.abs(daysBetween(post.date, day));
       if (near[id] === undefined || gap < near[id]) near[id] = gap;

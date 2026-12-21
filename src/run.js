@@ -29,7 +29,8 @@ const NAMES = bank.filter(x => x.cat === 'Names' && x.list99 != null).sort((a, b
 const NAME_POS = new Set(NAMES.map(x => x.list99));
 const nameNum = it => !NAME_POS.has(it.list99 + 1) && it.list99 + 1 <= 98 ? `${it.list99 + 1}–${it.list99 + 2}` : `${it.list99 + 1}`;
 /* Position in a numbered series: posts of that series due before this one (so remade posts keep their number). */
-const seriesCount = (field, dueAt) => history.posts.filter(x => x.status !== 'deleted' && x.status !== 'preview' && x[field] && x.dueAt < dueAt).length;
+const seriesCount = (field, dueAt) => history.posts.filter(x => !['deleted', 'failed', 'missing', 'preview'].includes(x.status) && x[field] && x.dueAt < dueAt).length;
+const DEFAULT_SOUNDS = ['rain', 'stream', 'birds', 'wind', 'ocean', 'night'];
 /* Site photos may show birds or distant traffic, but never people. */
 const SITE_ALLOW = ['bird', 'car', 'truck', 'bus', 'motorcycle', 'bicycle', 'traffic light', 'stop sign', 'umbrella'];
 const histFile = env.HISTORY_FILE || p('data/history.json');
@@ -40,7 +41,7 @@ const live = !!env.BUFFER_API_KEY && env.DRY_RUN !== 'true';
 
 /* The post slots to fill: the next free slots, until maxScheduled posts are waiting in Buffer. */
 function slotsToFill() {
-  const now = Date.now(), soon = now + 90 * 60 * 1000;
+  const now = Date.now(), soon = now + 30 * 60 * 1000;
   const today = isoDay(new Date());
   const first = today > startDate ? today : startDate;
   const all = [];
@@ -66,7 +67,7 @@ function slotsToFill() {
 
 const lastFramed = () => {
   for (const post of history.posts.slice().reverse()) {
-    if (post.status === 'deleted') continue;
+    if (['deleted', 'failed', 'missing'].includes(post.status)) continue;
     const f = (post.looks || []).find(l => l.layout !== 'full');
     if (f) return f.layout;
   }
@@ -122,7 +123,7 @@ async function makeWallpaper(engine, slot, usedPhotoIds) {
   const slides = [];
   const save = (name, buf) => { const f = path.join(dir, name); fs.writeFileSync(f, buf); slides.push(f); };
   if (slot.variant === 'pair') {
-    save('1-left-or-right.jpg', await engine.slide('pair', designs[0], { d2: designs[1], text: 'Left or right? Pick your lock screen' }));
+    save('1-left-or-right.jpg', await engine.slide('pair', designs[0], { d2: designs[1], text: 'Left or right? Pick your lock screen', video: slot.format === 'slideshow' }));
     save('2-left.jpg', await engine.slide('wall', designs[0], { w: 1080, h: 1920 }));
     save('3-right.jpg', await engine.slide('wall', designs[1], { w: 1080, h: 1920 }));
     save('4-follow.jpg', await engine.slide('cta', designs[1], 'Left or right? Comment L or R'));
@@ -220,11 +221,13 @@ async function makeCalendar(engine, slot, usedPhotoIds) {
 
 /* Preview sheet, caption, credits and (for slideshows) the video with a nature sound. */
 async function finish(engine, slot, post) {
+  slot = { ...slot };
   fs.mkdirSync(path.join(OUT, 'sheets'), { recursive: true });
   fs.writeFileSync(path.join(OUT, 'sheets', `${post.name}.jpg`), await engine.sheet(post.slides));
   fs.writeFileSync(path.join(post.dir, 'caption.txt'), `${post.caption}\n`);
   const credits = post.photoList.map((ph, i) => `${i + 1}. ${ph.provider} ${ph.id} by ${ph.author} (${ph.license}) ${ph.page}`);
   post.format = 'carousel';
+  if (slot.format === 'slideshow' && post.slides.length === 1) slot = { ...slot, format: 'reflect', sounds: slot.sounds.length ? slot.sounds : DEFAULT_SOUNDS };
   if (slot.format === 'reflect') {
     const sound = pickSound(slot.sounds, history);
     if (sound) {
@@ -245,8 +248,9 @@ async function finish(engine, slot, post) {
     else {
       try {
         const video = path.join(post.dir, 'video.mp4');
-        const words = post.kind === 'word' || post.kind === 'site';
-        const v = makeSlideshow({ slides: post.slides, sound: path.join(LIB, sound.file), out: video, hold: words ? 4.2 : 2.8, edge: words ? 3.6 : 3.2 });
+        const words = ['word', 'site', 'name', 'dua'].includes(post.kind);
+        const v = makeSlideshow({ slides: post.slides, sound: path.join(LIB, sound.file), out: video, hold: words ? 4.2 : post.slides.length > 6 ? 2.6 : 2.8, edge: words ? 3.6 : 3.2 });
+        post.caption = post.caption.replace(/save your favourite and set it as your lock screen/i, 'pause on your favourite and screenshot it for your lock screen').replace(/save the wallpaper and set it as your lock screen/i, 'pause on the wallpaper and screenshot it for your lock screen');
         post.video = video; post.format = 'slideshow';
         post.sound = { file: sound.file, kind: sound.kind, title: sound.title, author: sound.author, license: sound.license, page: sound.page };
         fs.copyFileSync(video, path.join(OUT, 'sheets', `${post.name}.mp4`));
@@ -284,7 +288,7 @@ async function makeName(engine, slot, usedPhotoIds) {
   const { photo, best } = await textDesign(engine, it, 'names', usedPhotoIds, r);
   const d = best.d, slides = [];
   const save = (f, buf) => { const file = path.join(dir, f); fs.writeFileSync(file, buf); slides.push(file); };
-  save('1-name.jpg', await engine.slide('name', { ...d, swipe: true }, { it, part: 'hook', num }));
+  save('1-name.jpg', await engine.slide('name', { ...d, swipe: slot.format !== 'slideshow' }, { it, part: 'hook', num }));
   save('2-wallpaper.jpg', await engine.slide('wall', d, { w: 1080, h: 1920 }));
   save('3-source.jpg', await engine.slide('name', d, { it, part: 'source', num }));
   save('4-follow.jpg', await engine.slide('cta', d, 'Save the wallpaper and follow for the next Name'));
@@ -307,7 +311,7 @@ async function makeDua(engine, slot, usedPhotoIds) {
   const slides = [], photos = [], designs = [];
   const save = (f, buf) => { const file = path.join(dir, f); fs.writeFileSync(file, buf); slides.push(file); };
   for (const it of items) { const { photo, best } = await textDesign(engine, it, 'dua', usedPhotoIds, r, { showTr: it.cat === 'Quran' }); photos.push(photo); designs.push(best.d); }
-  save('1-hook.jpg', await engine.slide('hook', designs[0], topic.hook));
+  save('1-hook.jpg', await engine.slide('hook', { ...designs[0], noSwipe: slot.format === 'slideshow' }, topic.hook));
   for (let i = 0; i < designs.length; i++) save(`${i + 2}-dua-${i + 1}.jpg`, await engine.slide('wall', designs[i], { w: 1080, h: 1920 }));
   save(`${designs.length + 2}-follow.jpg`, await engine.slide('cta', designs[designs.length - 1], 'Save this dua and share it with someone who needs it'));
   for (const d of designs) await engine.dropPhoto(d.photoId);
@@ -331,6 +335,18 @@ async function makeReflect(engine, slot, usedPhotoIds) {
   const caption = buildCaption({ hook: 'Pause and reflect 🤍', items: [item], theme: themes.themes[themeKey], cfg, year: slot.day.slice(0, 4) });
   return { date: slot.day, slot: slot.time, dueAt: slot.dueAt, name, dir, kind: 'reflect', theme: themeKey, hook: 'Pause and reflect',
     texts: [item.id], title: caption.title, photoList: [photo], caption: caption.text, slides: [file] };
+}
+
+/* TikTok photo posts break from time to time (Buffer then reports an error that mentions photo posts).
+   While the last photo post failed that way, new photo posts are made as videos. Every 2 days one photo post is tried again. */
+function photoPostsBroken() {
+  if (env.PHOTO_AS_VIDEO === 'true') return 'video';
+  if (env.PHOTO_AS_VIDEO === 'false') return false;
+  const tried = history.posts.filter(x => x.format === 'carousel' && ['sent', 'failed'].includes(x.status)).sort((a, b) => a.dueAt.localeCompare(b.dueAt));
+  const last = tried[tried.length - 1];
+  if (!last || last.status === 'sent' || !/photo/i.test(last.error || '')) return false;
+  const pending = history.posts.some(x => x.format === 'carousel' && x.status === 'scheduled' && x.dueAt > last.dueAt && Date.parse(x.dueAt) > Date.now());
+  return !pending && Date.now() - Date.parse(last.dueAt) > 48 * 3600 * 1000 ? 'probe' : 'video';
 }
 
 const MAKERS = { wallpaper: makeWallpaper, site: makeSite, word: makeWord, calendar: makeCalendar, name: makeName, dua: makeDua, reflect: makeReflect };
@@ -441,7 +457,25 @@ async function main() {
     }
   }
 
-  const slots = slotsToFill();
+  /* What happened to posts that were due: sent, or failed with Buffer's reason. */
+  if (live) {
+    for (const post of history.posts.filter(x => x.status === 'scheduled' && x.bufferPostId && Date.parse(x.dueAt) < Date.now() - 5 * 60 * 1000)) {
+      try {
+        const st = await buffer.postStatus(post.bufferPostId);
+        if (st.status === 'sent') { post.status = 'sent'; post.sentAt = st.sentAt; post.link = st.externalLink; }
+        else if (st.status === 'error') { post.status = 'failed'; post.error = st.error?.message || 'unknown'; log(`Post ${post.dueAt} (${post.kind}) failed in Buffer: ${post.error}`); }
+      } catch (e) { if (/not found/i.test(e.message)) post.status = 'missing'; }
+    }
+  }
+  const photoMode = photoPostsBroken();
+  if (photoMode) log(`TikTok photo posts are failing in Buffer, so photo posts go out as videos${photoMode === 'probe' ? ' (one photo post is tried again to see if it works)' : ''}`);
+  const slots = slotsToFill().map(x => ({ ...x }));
+  let probe = photoMode === 'probe';
+  for (const x of slots) {
+    if (!photoMode || x.format !== 'carousel') continue;
+    if (probe && x.kind !== 'calendar') { probe = false; continue; }
+    x.format = 'slideshow'; x.sounds = x.sounds && x.sounds.length ? x.sounds : DEFAULT_SOUNDS;
+  }
   log(`${live ? 'LIVE' : 'PREVIEW (nothing is posted)'}: ${slots.length ? slots.map(x => `${x.day} ${x.time}`).join(', ') : 'queue is already full'}`);
   if (!slots.length) return summary([], []);
 
