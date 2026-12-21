@@ -72,7 +72,9 @@ export class BufferClient {
     const t0 = Date.now();
     for (let wait = 5000; ; wait = Math.min(wait * 2, 60000)) {
       await sleep(wait);
-      const d = await this.gql(`query Assets($input: AssetsInput!) { assets(input: $input) { edges { node { id status type } } } }`, { input: { organizationId, ids: [id] } });
+      let d;
+      try { d = await this.gql(`query Assets($input: AssetsInput!) { assets(input: $input) { edges { node { id status type } } } }`, { input: { organizationId, ids: [id] } }); }
+      catch (e) { log(`  could not read the video status (${e.message}); waiting a minute and trying the post anyway`); await sleep(60000); return; }
       const node = d.assets?.edges?.[0]?.node;
       if (node?.status === 'ready') return;
       if (node?.status === 'failed') throw new Error('Buffer could not process the video');
