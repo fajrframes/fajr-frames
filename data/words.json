@@ -1,0 +1,759 @@
+{
+ "_about": "Arabic word posts. Arabic spelling, root, counts and first occurrence are computed from the Quranic Arabic Corpus (furqan.co edition, github.com/mustafa0x/quran-morphology) by work/words/stats.py, not typed by hand. Turkish forms are from the Turkish Language Association dictionary (sozluk.gov.tr), Indonesian from Wikipedia's list of Indonesian loanwords, English from Merriam-Webster. Counts are lemma counts; other counting methods can differ slightly.",
+ "words": [
+  {
+   "id": "kitab",
+   "ar": "كِتاب",
+   "tr": "kitāb",
+   "meaning": "book",
+   "root": "ك ت ب",
+   "rootTr": "k-t-b",
+   "rootMeaning": "to write",
+   "count": 260,
+   "countAs": "word",
+   "rootCount": 319,
+   "first": "Al-Baqarah 2:2",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "kitab",
+     "meaning": "religious book"
+    },
+    {
+     "lang": "Turkish",
+     "word": "kitap",
+     "meaning": "book"
+    }
+   ],
+   "fact": "In the Quran, al-Kitāb often refers to the Quran itself or to earlier revealed scriptures.",
+   "hook": "From Arabic kitāb to Turkish kitap",
+   "sources": [
+    "https://furqan.co/quran-roots/كتب",
+    "https://sozluk.gov.tr/?ara=kitap",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "sabr",
+   "ar": "صَبْر",
+   "tr": "ṣabr",
+   "meaning": "patience",
+   "root": "ص ب ر",
+   "rootTr": "ṣ-b-r",
+   "rootMeaning": "to endure, to be patient",
+   "count": 15,
+   "countAs": "word",
+   "rootCount": 103,
+   "first": "Al-Baqarah 2:45",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "sabar",
+     "meaning": "patient"
+    },
+    {
+     "lang": "Turkish",
+     "word": "sabır",
+     "meaning": "patience"
+    }
+   ],
+   "fact": "The noun appears 15 times, but words from its root appear 103 times.",
+   "hook": "The word for patience travelled far",
+   "sources": [
+    "https://furqan.co/quran-roots/صبر",
+    "https://sozluk.gov.tr/?ara=sabır",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "rahma",
+   "ar": "رَحْمَة",
+   "tr": "raḥma",
+   "meaning": "mercy",
+   "root": "ر ح م",
+   "rootTr": "r-ḥ-m",
+   "rootMeaning": "mercy, compassion",
+   "count": 114,
+   "countAs": "word",
+   "rootCount": 339,
+   "first": "Al-Baqarah 2:64",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "rahmat",
+     "meaning": "blessing"
+    },
+    {
+     "lang": "Turkish",
+     "word": "rahmet",
+     "meaning": "mercy"
+    }
+   ],
+   "fact": "Ar-Raḥmān and ar-Raḥīm, both in the Bismillah, come from the same root.",
+   "hook": "Two words in the Bismillah share this root",
+   "sources": [
+    "https://furqan.co/quran-roots/رحم",
+    "https://sozluk.gov.tr/?ara=rahmet",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "dua",
+   "ar": "دُعاء",
+   "tr": "duʿāʾ",
+   "meaning": "supplication",
+   "root": "د ع و",
+   "rootTr": "d-ʿ-w",
+   "rootMeaning": "to call",
+   "count": 22,
+   "countAs": "word",
+   "rootCount": 212,
+   "first": "Al-Baqarah 2:171",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "doa",
+     "meaning": "prayer"
+    },
+    {
+     "lang": "Turkish",
+     "word": "dua",
+     "meaning": "supplication"
+    }
+   ],
+   "fact": "Its root means 'to call'. The verb from it appears 170 times in the Quran.",
+   "hook": "Dua literally means calling",
+   "sources": [
+    "https://furqan.co/quran-roots/دعو",
+    "https://sozluk.gov.tr/?ara=dua",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "ilm",
+   "ar": "عِلْم",
+   "tr": "ʿilm",
+   "meaning": "knowledge",
+   "root": "ع ل م",
+   "rootTr": "ʿ-l-m",
+   "rootMeaning": "to know",
+   "count": 105,
+   "countAs": "word",
+   "rootCount": 854,
+   "first": "Al-Baqarah 2:32",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "ilmu",
+     "meaning": "knowledge, science"
+    },
+    {
+     "lang": "Turkish",
+     "word": "ilim",
+     "meaning": "knowledge, science"
+    }
+   ],
+   "fact": "Words from this root appear 854 times. By that count it is the 6th most frequent root in the Quran.",
+   "hook": "The Quran's word for knowledge",
+   "sources": [
+    "https://furqan.co/quran-roots/علم",
+    "https://sozluk.gov.tr/?ara=ilim",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "haqq",
+   "ar": "حَقّ",
+   "tr": "ḥaqq",
+   "meaning": "truth, right",
+   "root": "ح ق ق",
+   "rootTr": "ḥ-q-q",
+   "rootMeaning": "to be true, to be due",
+   "count": 247,
+   "countAs": "word",
+   "rootCount": 287,
+   "first": "Al-Baqarah 2:26",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "hak",
+     "meaning": "right"
+    },
+    {
+     "lang": "Turkish",
+     "word": "hak",
+     "meaning": "right; true"
+    }
+   ],
+   "fact": "Al-Ḥaqq, the Truth, is also one of the Names of Allah.",
+   "hook": "The word for truth and for rights",
+   "sources": [
+    "https://furqan.co/quran-roots/حقق",
+    "https://sozluk.gov.tr/?ara=hak",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "waqt",
+   "ar": "وَقْت",
+   "tr": "waqt",
+   "meaning": "time",
+   "root": "و ق ت",
+   "rootTr": "w-q-t",
+   "rootMeaning": "to set a time",
+   "count": 3,
+   "countAs": "word",
+   "rootCount": 13,
+   "first": "Al-A'raf 7:187",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "waktu",
+     "meaning": "time"
+    },
+    {
+     "lang": "Turkish",
+     "word": "vakit",
+     "meaning": "time"
+    }
+   ],
+   "fact": "Waqt itself appears only 3 times. Mīqāt, an appointed time, appears 8 times.",
+   "hook": "An everyday word that appears only 3 times in the Quran",
+   "sources": [
+    "https://furqan.co/quran-roots/وقت",
+    "https://sozluk.gov.tr/?ara=vakit",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "dunya",
+   "ar": "دُنْيا",
+   "tr": "dunyā",
+   "meaning": "this world",
+   "root": "د ن و",
+   "rootTr": "d-n-w",
+   "rootMeaning": "to be near",
+   "count": 115,
+   "countAs": "word",
+   "rootCount": 133,
+   "first": "Al-Baqarah 2:85",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "dunia",
+     "meaning": "world"
+    },
+    {
+     "lang": "Turkish",
+     "word": "dünya",
+     "meaning": "world"
+    }
+   ],
+   "fact": "It comes from a root meaning 'to be near': the nearer life, before the Hereafter.",
+   "hook": "Why this world is called dunya",
+   "sources": [
+    "https://furqan.co/quran-roots/دنو",
+    "https://sozluk.gov.tr/?ara=dünya",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "khabar",
+   "ar": "خَبَر",
+   "tr": "khabar",
+   "meaning": "news",
+   "root": "خ ب ر",
+   "rootTr": "kh-b-r",
+   "rootMeaning": "to know, to be informed",
+   "count": 2,
+   "countAs": "word",
+   "rootCount": 52,
+   "first": "An-Naml 27:7",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "kabar",
+     "meaning": "news"
+    },
+    {
+     "lang": "Turkish",
+     "word": "haber",
+     "meaning": "news"
+    }
+   ],
+   "fact": "Khabar appears only twice. Al-Khabīr, the All-Aware, appears 45 times.",
+   "hook": "Your word for news may be Arabic",
+   "sources": [
+    "https://furqan.co/quran-roots/خبر",
+    "https://sozluk.gov.tr/?ara=haber",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "nafs",
+   "ar": "نَفْس",
+   "tr": "nafs",
+   "meaning": "soul, self",
+   "root": "ن ف س",
+   "rootTr": "n-f-s",
+   "rootMeaning": "soul, self",
+   "count": 295,
+   "countAs": "word",
+   "rootCount": 298,
+   "first": "Al-Baqarah 2:9",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "nafsu",
+     "meaning": "desire"
+    },
+    {
+     "lang": "Turkish",
+     "word": "nefis",
+     "meaning": "self"
+    }
+   ],
+   "fact": "It appears 295 times. In Indonesian, nafsu came to mean 'desire'.",
+   "hook": "One word, 295 times in the Quran",
+   "sources": [
+    "https://furqan.co/quran-roots/نفس",
+    "https://sozluk.gov.tr/?ara=nefis",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "saa",
+   "ar": "ساعَة",
+   "tr": "sāʿa",
+   "meaning": "hour",
+   "root": "س و ع",
+   "rootTr": "s-w-ʿ",
+   "rootMeaning": null,
+   "count": 48,
+   "countAs": "word",
+   "rootCount": 49,
+   "first": "Al-An'am 6:31",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "saat",
+     "meaning": "moment"
+    },
+    {
+     "lang": "Turkish",
+     "word": "saat",
+     "meaning": "hour; clock"
+    }
+   ],
+   "fact": "In the Quran, as-Sāʿa, the Hour, often means the Day of Judgement.",
+   "hook": "The word for 'hour' in many languages",
+   "sources": [
+    "https://furqan.co/quran-roots/سوع",
+    "https://sozluk.gov.tr/?ara=saat",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "masjid",
+   "ar": "مَسْجِد",
+   "tr": "masjid",
+   "meaning": "mosque",
+   "root": "س ج د",
+   "rootTr": "s-j-d",
+   "rootMeaning": "to prostrate",
+   "count": 28,
+   "countAs": "word",
+   "rootCount": 92,
+   "first": "Al-Baqarah 2:114",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "masjid",
+     "meaning": "mosque"
+    },
+    {
+     "lang": "Turkish",
+     "word": "mescit",
+     "meaning": "small mosque"
+    },
+    {
+     "lang": "English",
+     "word": "mosque",
+     "meaning": "via French, Italian and Spanish"
+    }
+   ],
+   "fact": "Masjid means 'a place of prostration'.",
+   "hook": "Where the word 'mosque' comes from",
+   "sources": [
+    "https://furqan.co/quran-roots/سجد",
+    "https://sozluk.gov.tr/?ara=mescit",
+    "https://www.merriam-webster.com/dictionary/mosque",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "sultan",
+   "ar": "سُلْطان",
+   "tr": "sulṭān",
+   "meaning": "authority",
+   "root": "س ل ط",
+   "rootTr": "s-l-ṭ",
+   "rootMeaning": "to have power over",
+   "count": 37,
+   "countAs": "word",
+   "rootCount": 39,
+   "first": "Al 'Imran 3:151",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "sultan",
+     "meaning": "king"
+    },
+    {
+     "lang": "Turkish",
+     "word": "sultan",
+     "meaning": "ruler"
+    },
+    {
+     "lang": "English",
+     "word": "sultan",
+     "meaning": "ruler"
+    }
+   ],
+   "fact": "In the Quran, sulṭān means authority or clear proof, not a king.",
+   "hook": "In the Quran, sultan isn't a king",
+   "sources": [
+    "https://furqan.co/quran-roots/سلط",
+    "https://sozluk.gov.tr/?ara=sultan",
+    "https://www.merriam-webster.com/dictionary/sultan",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "halal",
+   "ar": "حَلال",
+   "tr": "ḥalāl",
+   "meaning": "permitted",
+   "root": "ح ل ل",
+   "rootTr": "ḥ-l-l",
+   "rootMeaning": "to untie, to be allowed",
+   "count": 6,
+   "countAs": "word",
+   "rootCount": 51,
+   "first": "Al-Baqarah 2:168",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "halal",
+     "meaning": "lawful"
+    },
+    {
+     "lang": "Turkish",
+     "word": "helal",
+     "meaning": "permissible"
+    },
+    {
+     "lang": "English",
+     "word": "halal",
+     "meaning": "permissible"
+    }
+   ],
+   "fact": "The word ḥalāl itself appears only 6 times in the Quran.",
+   "hook": "Halal appears only 6 times in the Quran",
+   "sources": [
+    "https://furqan.co/quran-roots/حلل",
+    "https://sozluk.gov.tr/?ara=helal",
+    "https://www.merriam-webster.com/dictionary/halal",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "shukr",
+   "ar": "شُكْر",
+   "tr": "shukr",
+   "meaning": "gratitude",
+   "root": "ش ك ر",
+   "rootTr": "sh-k-r",
+   "rootMeaning": "to thank",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 75,
+   "first": "Saba' 34:13",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "syukur",
+     "meaning": "gratitude"
+    },
+    {
+     "lang": "Turkish",
+     "word": "şükür",
+     "meaning": "thanks to God"
+    }
+   ],
+   "fact": "The noun shukr appears only once. Its verb, 'to give thanks', appears 46 times.",
+   "hook": "In the Quran, gratitude is mostly a verb",
+   "sources": [
+    "https://furqan.co/quran-roots/شكر",
+    "https://sozluk.gov.tr/?ara=şükür",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "hikma",
+   "ar": "حِكْمَة",
+   "tr": "ḥikma",
+   "meaning": "wisdom",
+   "root": "ح ك م",
+   "rootTr": "ḥ-k-m",
+   "rootMeaning": "to judge, to be wise",
+   "count": 20,
+   "countAs": "word",
+   "rootCount": 210,
+   "first": "Al-Baqarah 2:129",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "hikmah",
+     "meaning": "wisdom"
+    },
+    {
+     "lang": "Turkish",
+     "word": "hikmet",
+     "meaning": "wisdom; divine purpose"
+    }
+   ],
+   "fact": "Al-Ḥakīm, the All-Wise, from the same root, appears 97 times.",
+   "hook": "Wisdom in Arabic, Turkish and Indonesian",
+   "sources": [
+    "https://furqan.co/quran-roots/حكم",
+    "https://sozluk.gov.tr/?ara=hikmet",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "alam",
+   "ar": "عالَم",
+   "tr": "ʿālam",
+   "meaning": "world",
+   "root": "ع ل م",
+   "rootTr": "ʿ-l-m",
+   "rootMeaning": "to know",
+   "count": 73,
+   "countAs": "word",
+   "rootCount": 854,
+   "first": "Al-Fatihah 1:2",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "alam",
+     "meaning": "nature, realm"
+    },
+    {
+     "lang": "Turkish",
+     "word": "âlem",
+     "meaning": "universe"
+    }
+   ],
+   "fact": "Its first appearance is in Al-Fatihah: Lord of all the worlds.",
+   "hook": "The word from 'Lord of the worlds'",
+   "sources": [
+    "https://furqan.co/quran-roots/علم",
+    "https://sozluk.gov.tr/?ara=alem",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "taqdir",
+   "ar": "تَقْدِير",
+   "tr": "taqdīr",
+   "meaning": "measuring, decree",
+   "root": "ق د ر",
+   "rootTr": "q-d-r",
+   "rootMeaning": "to measure, to have power",
+   "count": 5,
+   "countAs": "word",
+   "rootCount": 132,
+   "first": "Al-An'am 6:96",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "takdir",
+     "meaning": "destiny"
+    },
+    {
+     "lang": "Turkish",
+     "word": "takdir",
+     "meaning": "appreciation"
+    }
+   ],
+   "fact": "The same Arabic word means 'destiny' in Indonesian but 'appreciation' in Turkish.",
+   "hook": "One word, two very different meanings",
+   "sources": [
+    "https://furqan.co/quran-roots/قدر",
+    "https://sozluk.gov.tr/?ara=takdir",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "khalq",
+   "ar": "خَلْق",
+   "tr": "khalq",
+   "meaning": "creation",
+   "root": "خ ل ق",
+   "rootTr": "kh-l-q",
+   "rootMeaning": "to create",
+   "count": 52,
+   "countAs": "word",
+   "rootCount": 261,
+   "first": "Al-Baqarah 2:164",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "halk",
+     "meaning": "the people"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "makhluk",
+     "meaning": "creature (same root)"
+    }
+   ],
+   "fact": "In Turkish, khalq came to mean 'the people'.",
+   "hook": "Why Turks say halk for 'people'",
+   "sources": [
+    "https://furqan.co/quran-roots/خلق",
+    "https://sozluk.gov.tr/?ara=halk",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "aql",
+   "ar": "عَقَلُ",
+   "tr": "ʿaql",
+   "meaning": "reason",
+   "root": "ع ق ل",
+   "rootTr": "ʿ-q-l",
+   "rootMeaning": "to reason, to understand",
+   "count": 49,
+   "countAs": "verb",
+   "rootCount": 49,
+   "first": "Al-Baqarah 2:44",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "akal",
+     "meaning": "reason"
+    },
+    {
+     "lang": "Turkish",
+     "word": "akıl",
+     "meaning": "reason"
+    }
+   ],
+   "fact": "The noun ʿaql never appears in the Quran. The verb 'to reason' appears 49 times.",
+   "hook": "This word never appears in the Quran, but its verb does",
+   "sources": [
+    "https://furqan.co/quran-roots/عقل",
+    "https://sozluk.gov.tr/?ara=akıl",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "kursi",
+   "ar": "كُرْسِيّ",
+   "tr": "kursī",
+   "meaning": "seat",
+   "root": "ك ر س",
+   "rootTr": "k-r-s",
+   "rootMeaning": null,
+   "count": 2,
+   "countAs": "word",
+   "rootCount": 2,
+   "first": "Al-Baqarah 2:255",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "kursi",
+     "meaning": "chair"
+    },
+    {
+     "lang": "Turkish",
+     "word": "kürsü",
+     "meaning": "speaker's platform"
+    }
+   ],
+   "fact": "It appears only twice. The first is Ayat al-Kursi, Al-Baqarah 2:255.",
+   "hook": "The word behind Ayat al-Kursi",
+   "sources": [
+    "https://furqan.co/quran-roots/كرس",
+    "https://sozluk.gov.tr/?ara=kürsü",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "salam",
+   "ar": "سَلام",
+   "tr": "salām",
+   "meaning": "peace",
+   "root": "س ل م",
+   "rootTr": "s-l-m",
+   "rootMeaning": "peace, safety",
+   "count": 42,
+   "countAs": "word",
+   "rootCount": 140,
+   "first": "An-Nisa' 4:94",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "selam",
+     "meaning": "greeting"
+    },
+    {
+     "lang": "English",
+     "word": "salaam",
+     "meaning": "a low bow of greeting"
+    }
+   ],
+   "fact": "Islām and muslim come from the same root.",
+   "hook": "Salam, Islam and Muslim share one root",
+   "sources": [
+    "https://furqan.co/quran-roots/سلم",
+    "https://sozluk.gov.tr/?ara=selam",
+    "https://www.merriam-webster.com/dictionary/salaam"
+   ]
+  },
+  {
+   "id": "imam",
+   "ar": "إِمام",
+   "tr": "imām",
+   "meaning": "leader",
+   "root": "أ م م",
+   "rootTr": "ʾ-m-m",
+   "rootMeaning": "to lead, to go before",
+   "count": 12,
+   "countAs": "word",
+   "rootCount": 119,
+   "first": "Al-Baqarah 2:124",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "imam",
+     "meaning": "prayer leader"
+    },
+    {
+     "lang": "English",
+     "word": "imam",
+     "meaning": "prayer leader"
+    }
+   ],
+   "fact": "Umm (mother) and umma (community) come from the same root.",
+   "hook": "Imam, umm and umma share one root",
+   "sources": [
+    "https://furqan.co/quran-roots/أمم",
+    "https://sozluk.gov.tr/?ara=imam",
+    "https://www.merriam-webster.com/dictionary/imam"
+   ]
+  }
+ ]
+}

@@ -6,24 +6,46 @@
   "slots": [
     {
       "time": "07:00",
+      "kind": "wallpaper",
+      "format": "slideshow",
       "themes": [
         "fajr",
         "dhikr",
         "hope",
-        "sacred"
+        "dua",
+        "names",
+        "sacred",
+        "tawakkul",
+        "sabr"
+      ],
+      "sounds": [
+        "birds",
+        "stream",
+        "rain",
+        "wind"
       ]
     },
     {
       "time": "12:00",
-      "themes": "weekday"
+      "kind": "site",
+      "format": "carousel"
     },
     {
       "time": "18:00",
-      "themes": [
-        "dua",
-        "names",
+      "kind": "word",
+      "format": "slideshow",
+      "sounds": [
+        "rain",
+        "ocean",
+        "stream",
+        "night",
+        "wind"
+      ],
+      "photoThemes": [
+        "hope",
+        "sabr",
         "tawakkul",
-        "sabr"
+        "dhikr"
       ]
     }
   ],
@@ -35,15 +57,6 @@
     "pixabay",
     "openverse"
   ],
-  "weekdayThemes": {
-    "Mon": "hope",
-    "Tue": "dua",
-    "Wed": "names",
-    "Thu": "dhikr",
-    "Fri": "jumuah",
-    "Sat": "tawakkul",
-    "Sun": "fajr"
-  },
   "baseHashtags": [
     "#islamicwallpaper",
     "#lockscreen",
@@ -56,5 +69,6 @@
     "maxScheduled": "How many posts are kept scheduled in Buffer. Buffer Free allows 10 scheduled posts per channel, so keep this at 10 or less.",
     "textCooldownDays": "A text is not used again within this many days (if enough texts are left).",
     "startDate": "No post is scheduled before this date."
-  }
+  },
+  "calendarSlot": 1
 }

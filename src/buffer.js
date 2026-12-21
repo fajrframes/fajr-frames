@@ -67,6 +67,19 @@ export class BufferClient {
     }
   }
 
+  /* Videos are processed by Buffer after the upload; a post can only use them once they are ready. */
+  async waitReady(organizationId, id, maxWait = 8 * 60 * 1000) {
+    const t0 = Date.now();
+    for (let wait = 5000; ; wait = Math.min(wait * 2, 60000)) {
+      await sleep(wait);
+      const d = await this.gql(`query Assets($input: AssetsInput!) { assets(input: $input) { edges { node { id status type } } } }`, { input: { organizationId, ids: [id] } });
+      const node = d.assets?.edges?.[0]?.node;
+      if (node?.status === 'ready') return;
+      if (node?.status === 'failed') throw new Error('Buffer could not process the video');
+      if (Date.now() - t0 > maxWait) throw new Error(`Buffer video still ${node?.status || 'unknown'} after ${Math.round(maxWait / 60000)} minutes`);
+    }
+  }
+
   /* Deletes a post that is still waiting in Buffer. */
   async deletePost(id) {
     const d = await this.gql(`mutation DeletePost($input: DeletePostInput!) {
@@ -88,8 +101,8 @@ export class BufferClient {
     if (!r?.post?.id) throw new Error(`Buffer did not move it (${r?.__typename}): ${r?.message || 'no reason given'}`);
   }
 
-  /* Schedules a TikTok photo post (carousel) at an exact time. */
-  async schedule({ channelId, text, title, dueAt, assetIds }) {
+  /* Schedules a TikTok photo post (carousel), or a video post (slideshow), at an exact time. */
+  async schedule({ channelId, text, title, dueAt, assetIds, video = false }) {
     const q = `mutation CreatePost($input: CreatePostInput!) {
       createPost(input: $input) {
         __typename
@@ -100,8 +113,8 @@ export class BufferClient {
     const input = {
       channelId, text, dueAt,
       schedulingType: 'automatic', mode: 'customScheduled',
-      assets: assetIds.map(id => ({ image: { id } })),
-      metadata: { tiktok: { title } },
+      assets: video ? [{ video: { id: assetIds[0], metadata: { thumbnailOffset: 0 } } }] : assetIds.map(id => ({ image: { id } })),
+      ...(video ? {} : { metadata: { tiktok: { title } } }),
       source: 'fajr-frames'
     };
     const d = await this.gql(q, { input });

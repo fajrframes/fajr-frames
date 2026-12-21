@@ -21,7 +21,8 @@ async function model() {
 }
 
 /* rgb: Uint8Array of INPUT*INPUT*3 (letterboxed, padding 114), as made by the renderer. */
-export async function detect(rgb) {
+/* allow: classes that do not block (site photos may show birds or distant traffic, never people). */
+export async function detect(rgb, allow = []) {
   const s = await model();
   const n = INPUT * INPUT, data = new Float32Array(3 * n);
   for (let i = 0; i < n; i++) { data[i] = rgb[i * 3 + 2]; data[n + i] = rgb[i * 3 + 1]; data[2 * n + i] = rgb[i * 3]; }
@@ -37,7 +38,7 @@ export async function detect(rgb) {
       for (let c = 0; c < 80; c++) {
         const score = obj * o[row * C + 5 + c];
         const name = COCO[c];
-        if (BLOCK[name] !== undefined && score >= BLOCK[name] && score > (found[name] || 0)) found[name] = score;
+        if (BLOCK[name] !== undefined && !allow.includes(name) && score >= BLOCK[name] && score > (found[name] || 0)) found[name] = score;
       }
     }
   }

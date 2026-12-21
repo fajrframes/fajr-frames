@@ -3,7 +3,7 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
-import { spawn } from 'node:child_process';
+import { spawn, execFileSync } from 'node:child_process';
 import { chromium } from 'playwright-core';
 import { p } from '../src/util.js';
 
@@ -30,8 +30,13 @@ const shots = await page.evaluate(() => {
 shots.forEach((d, i) => fs.writeFileSync(path.join(TMP, 'photos', `test${i + 1}.jpg`), Buffer.from(d.split(',')[1], 'base64')));
 await browser.close();
 
+/* Test sounds: generated noise in place of field recordings. */
+fs.mkdirSync(path.join(TMP, 'sounds'), { recursive: true });
+for (const [kind, color] of [['rain', 'pink'], ['stream', 'white'], ['birds', 'brown'], ['ocean', 'brown'], ['wind', 'pink'], ['night', 'white']])
+  execFileSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-f', 'lavfi', '-i', `anoisesrc=color=${color}:amplitude=0.3:duration=40`, path.join(TMP, 'sounds', `${kind}-test.wav`)]);
+
 /* 2. Fake Buffer API. */
-const calls = { uploads: 0, posts: [] };
+const calls = { uploads: 0, videos: 0, posts: [] };
 const server = http.createServer((req, res) => {
   const chunks = [];
   req.on('data', c => chunks.push(c));
@@ -42,14 +47,16 @@ const server = http.createServer((req, res) => {
     if (req.url === '/uploads') {
       const meta = Object.fromEntries((req.headers['upload-metadata'] || '').split(',').map(kv => { const [k, v] = kv.trim().split(' '); return [k, Buffer.from(v || '', 'base64').toString()]; }));
       const okHeaders = req.headers['tus-resumable'] === '1.0.0' && req.headers['content-type'] === 'application/offset+octet-stream' && Number(req.headers['upload-length']) === body.length && meta.filename && meta.organizationId === 'org1';
-      const jpeg = body[0] === 0xff && body[1] === 0xd8;
-      if (!okHeaders || !jpeg) return send(400, { error: 'bad upload', meta });
-      calls.uploads++;
-      return send(201, { id: `asset${calls.uploads}`, type: 'image', status: 'ready', mimeType: 'image/jpeg', size: body.length });
+      const jpeg = body[0] === 0xff && body[1] === 0xd8, mp4 = body.slice(4, 8).toString() === 'ftyp';
+      if (!okHeaders || !(jpeg || mp4)) return send(400, { error: 'bad upload', meta });
+      calls.uploads++; if (mp4) calls.videos++;
+      return send(201, mp4 ? { id: `asset${calls.uploads}`, type: 'video', status: 'processing', mimeType: 'video/mp4', size: body.length }
+        : { id: `asset${calls.uploads}`, type: 'image', status: 'ready', mimeType: 'image/jpeg', size: body.length });
     }
     const { query, variables } = JSON.parse(body.toString());
     if (query.includes('organizations')) return send(200, { data: { account: { organizations: [{ id: 'org1' }] } } });
     if (query.includes('channels(')) return send(200, { data: { channels: [{ id: 'chIG', service: 'instagram', name: 'x', isDisconnected: false, isLocked: false, isQueuePaused: false }, { id: 'chTT', service: 'tiktok', name: 'fajrframes', isDisconnected: false, isLocked: false, isQueuePaused: false }] } });
+    if (query.includes('assets(')) return send(200, { data: { assets: { edges: variables.input.ids.map(id => ({ node: { id, status: 'ready', type: 'video' } })) } } });
     if (query.includes('editPost')) {
       calls.moved = (calls.moved || 0) + 1;
       return send(200, { data: { editPost: { __typename: 'PostActionSuccess', post: { id: variables.input.id } } } });
@@ -64,8 +71,9 @@ const server = http.createServer((req, res) => {
       if (i.channelId !== 'chTT') problems.push('wrong channel');
       if (i.mode !== 'customScheduled' || i.schedulingType !== 'automatic') problems.push('mode');
       if (!/^\d{4}-\d\d-\d\dT\d\d:\d\d:00\.000Z$/.test(i.dueAt)) problems.push('dueAt');
-      if (i.assets.length !== 6 || !i.assets.every(a => /^asset\d+$/.test(a.image.id))) problems.push('assets');
-      if (!i.metadata.tiktok.title || i.metadata.tiktok.title.length > 90) problems.push('title');
+      const video = i.assets[0] && i.assets[0].video;
+      if (video ? i.assets.length !== 1 || !/^asset\d+$/.test(video.id) : !i.assets.length || !i.assets.every(a => /^asset\d+$/.test(a.image.id))) problems.push('assets');
+      if (!video && (!i.metadata.tiktok.title || i.metadata.tiktok.title.length > 90)) problems.push('title');
       if (!i.text || i.text.length > 2200) problems.push('text');
       if (problems.length) return send(200, { data: { createPost: { __typename: 'InvalidInputError', message: problems.join(', ') } } });
       calls.posts.push(i);
@@ -81,12 +89,12 @@ const port = server.address().port;
 const hist = path.join(TMP, 'history.json');
 const run = (extra = {}) => new Promise(resolve => {
     const c = spawn(process.execPath, [p('src/run.js')], {
-      env: { ...process.env, BUFFER_API_KEY: 'test-key', BUFFER_API_URL: `http://127.0.0.1:${port}/graphql`, BUFFER_UPLOAD_URL: `http://127.0.0.1:${port}/uploads`, PHOTO_DIR: path.join(TMP, 'photos'), HISTORY_FILE: hist, OUT_DIR: path.join(TMP, 'out'), START_DATE: process.env.TEST_START || '2027-02-06', MAX_NEW_POSTS: process.env.TEST_POSTS || '3', ...extra },
+      env: { ...process.env, BUFFER_API_KEY: 'test-key', BUFFER_API_URL: `http://127.0.0.1:${port}/graphql`, BUFFER_UPLOAD_URL: `http://127.0.0.1:${port}/uploads`, PHOTO_DIR: path.join(TMP, 'photos'), PHOTO_ANY: '1', SOUND_DIR: path.join(TMP, 'sounds'), SOUND_LIB: path.join(TMP, 'soundlib'), HISTORY_FILE: hist, OUT_DIR: path.join(TMP, 'out'), START_DATE: process.env.TEST_START || '2027-02-07', MAX_NEW_POSTS: process.env.TEST_POSTS || '6', ...extra },
       stdio: 'inherit'
     });
     c.on('exit', code => resolve(code));
 });
-const n = Number(process.env.TEST_POSTS || 3);
+const n = Number(process.env.TEST_POSTS || 6);
 const code = await run();
 const code2 = await run({ REPLACE_SCHEDULED: 'all' });
 const code3 = await run({ MOVE_TO_NOW: 'true', MAX_NEW_POSTS: '0' });
@@ -94,9 +102,13 @@ server.close();
 
 const h = JSON.parse(fs.readFileSync(hist, 'utf8'));
 const live = h.posts.filter(x => x.status === 'scheduled'), gone = h.posts.filter(x => x.status === 'deleted');
-const ok = code === 0 && code2 === 0 && code3 === 0 && calls.moved === n && calls.posts.length === 2 * n && calls.uploads === calls.posts.length * 6 && calls.deleted === n
-  && live.length === n && gone.length === n && live.every(x => x.bufferPostId) && new Set(live.map(x => x.dueAt)).size === n;
-console.log(`\nmoved ${calls.moved}; exit ${code}/${code2}/${code3}, posts ${calls.posts.length}, uploads ${calls.uploads}, deleted ${calls.deleted}, scheduled ${live.length}, slots ${live.map(x => x.dueAt.slice(5, 16)).join(' ')}`);
+const kinds = new Set(live.map(x => x.kind)), shows = live.filter(x => x.format === 'slideshow');
+const ok = code === 0 && code2 === 0 && code3 === 0 && calls.moved === n && calls.posts.length === 2 * n && calls.deleted === n
+  && live.length === n && gone.length === n && live.every(x => x.bufferPostId) && new Set(live.map(x => x.dueAt)).size === n
+  && ['wallpaper', 'site', 'word', 'calendar'].every(k => kinds.has(k)) && shows.length >= 2 && shows.every(x => x.sound && ['wallpaper', 'word'].includes(x.kind))
+  && calls.videos === calls.posts.filter(x => x.assets[0].video).length && calls.videos >= 4;
+console.log(`\nmoved ${calls.moved}; exit ${code}/${code2}/${code3}, posts ${calls.posts.length}, uploads ${calls.uploads} (videos ${calls.videos}), deleted ${calls.deleted}, scheduled ${live.length}`);
+for (const x of live) console.log(`  ${x.dueAt.slice(5, 16)} ${x.kind} ${x.format} ${x.theme}${x.sound ? ' ' + x.sound.file : ''}`);
 console.log(ok ? 'OFFLINE TEST PASSED' : 'OFFLINE TEST FAILED');
 if (calls.posts[0]) console.log('\nFirst caption:\n' + calls.posts[0].text);
 process.exitCode = ok ? 0 : 1;

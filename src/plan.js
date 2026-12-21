@@ -13,27 +13,14 @@ export function seasonFor(day) {
   return null;
 }
 
-/* Theme of one post slot (config.json "slots"). Seasons take over every slot but the morning one;
-   on Eid every slot is Eid. Ordinary slots rotate through their list, never two equal themes in a day. */
+/* Theme of the daily wallpaper post: the Islamic season if there is one, Jumu'ah on Fridays,
+   otherwise the slot's list in turn. */
 export function themeFor(day, slotIndex, cfg) {
   const season = seasonFor(day);
-  if (season && (slotIndex > 0 || season === 'eid')) return season;
-  const dayNo = daysBetween('2026-01-01', day);
-  const taken = new Set();
-  let theme = null;
-  cfg.slots.forEach((slot, i) => {
-    if (i > slotIndex) return;
-    let t;
-    if (slot.themes === 'weekday') t = cfg.weekdayThemes[weekday(day)];
-    else {
-      const list = slot.themes;
-      for (let k = 0; k < list.length; k++) { t = list[(dayNo + k) % list.length]; if (!taken.has(t)) break; }
-    }
-    if (taken.has(t)) t = ['hope', 'dua', 'names', 'dhikr', 'tawakkul', 'sabr', 'fajr', 'sacred'].find(x => !taken.has(x));
-    taken.add(t);
-    if (i === slotIndex) theme = t;
-  });
-  return theme || 'hope';
+  if (season) return season;
+  if (weekday(day) === 'Fri') return 'jumuah';
+  const list = cfg.slots[slotIndex].themes || ['hope', 'dua', 'names', 'dhikr', 'tawakkul', 'sabr', 'fajr', 'sacred'];
+  return list[daysBetween('2026-01-01', day) % list.length];
 }
 
 /* Greetings (Ramadan Mubarak, Eid Mubarak, Jumu'ah Mubarakah) only appear on their own dates.

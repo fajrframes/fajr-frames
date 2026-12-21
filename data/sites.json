@@ -1,0 +1,221 @@
+{
+  "_about": "Islamic sites for the midday post. Every date and fact was checked against the listed sources (December 2026). Wording is kept conservative; edit only with a source. 'names' are words a photo's tags or title must contain, so the photo really shows this site.",
+  "sites": [
+    {
+      "id": "quba", "kind": "historic", "name": "Quba Mosque", "place": "Madinah, Saudi Arabia",
+      "date": "622 CE (1 AH)",
+      "happened": "The Prophet Muhammad (peace be upon him) laid its foundation when he arrived at Quba on the Hijrah from Makkah. His companions completed it.",
+      "fact": "It is regarded as the first mosque built in Islam.",
+      "hook": "The first mosque in Islam",
+      "photos": ["quba mosque", "masjid quba"], "names": ["quba"],
+      "sources": ["https://en.wikipedia.org/wiki/Quba_Mosque", "https://awqaf.gov.sa/en/endowment-models/quba-mosque", "https://www.arabnews.com/saudi-arabia/key-facts-about-quba-mosque-1107851"]
+    },
+    {
+      "id": "nabawi", "kind": "historic", "name": "The Prophet's Mosque", "place": "Madinah, Saudi Arabia",
+      "date": "622 CE (1 AH)",
+      "happened": "The Prophet Muhammad (peace be upon him) built it after he arrived in Madinah, next to his home.",
+      "fact": "The first building was an open courtyard of about 30 by 35 metres, with mud-brick walls and a roof of palm trunks and palm leaves.",
+      "hook": "It began with mud bricks and palm trunks",
+      "photos": ["masjid nabawi", "prophet mosque medina", "medina mosque"], "names": ["nabawi", "nabawai", "prophet's mosque", "prophets mosque", "medina", "madinah"],
+      "sources": ["https://en.wikipedia.org/wiki/Prophet%27s_Mosque", "https://archnet.org/sites/3789", "https://www.ancient-history-sites.com/sites/prophet-s-mosque/"]
+    },
+    {
+      "id": "qiblatayn", "kind": "historic", "name": "Masjid al-Qiblatayn", "place": "Madinah, Saudi Arabia",
+      "date": "2 AH (about 624 CE)",
+      "happened": "According to Islamic tradition, the congregation here turned in the middle of prayer from Jerusalem to the Ka'bah in Makkah, after the command to change the qibla.",
+      "fact": "Its name means 'the Mosque of the Two Qiblas'. It once had two prayer niches facing different directions.",
+      "hook": "The mosque of the two qiblas",
+      "photos": ["qiblatain mosque", "qiblatayn mosque"], "names": ["qiblatain", "qiblatayn", "qiblateyn"],
+      "sources": ["https://en.wikipedia.org/wiki/Masjid_al-Qiblatayn", "https://yaqeeninstitute.org/watch/series/al-aqsa-past-present-and-promise/switch-of-the-qiblah-story-of-masjid-qiblatayn-al-aqsa"]
+    },
+    {
+      "id": "hira", "kind": "historic", "name": "Cave of Hira, Jabal an-Nour", "place": "Makkah, Saudi Arabia",
+      "date": "610 CE",
+      "happened": "The Prophet Muhammad (peace be upon him) received the first revelation of the Quran here: the opening verses of Surah Al-'Alaq.",
+      "fact": "Jabal an-Nour means 'the Mountain of Light'. About 1,750 steps lead up towards the cave.",
+      "hook": "Where the first verses were revealed",
+      "photos": ["jabal al nour", "cave of hira", "jabal nur mecca"], "names": ["hira", "nour", "noor", "jabal al-nour", "jabal nur"],
+      "sources": ["https://en.wikipedia.org/wiki/Jabal_al-Nour", "https://www.worldhistory.org/image/11469/entrance-to-the-cave-of-hira/"]
+    },
+    {
+      "id": "arafat", "kind": "historic", "name": "Mount Arafat (Jabal ar-Rahmah)", "place": "near Makkah, Saudi Arabia",
+      "date": "9 Dhul Hijjah 10 AH (632 CE)",
+      "happened": "During his only Hajj, the Prophet Muhammad (peace be upon him) gave the Farewell Sermon at Arafat.",
+      "fact": "The 9th of Dhul Hijjah is called the Day of Arafah, when pilgrims gather on this plain.",
+      "hook": "Where the Farewell Sermon was given",
+      "photos": ["mount arafat", "jabal rahmah", "arafat mecca"], "names": ["arafat", "arafah", "rahmah", "rahma"],
+      "sources": ["https://en.wikipedia.org/wiki/Farewell_Sermon", "https://en.wikipedia.org/wiki/Farewell_Pilgrimage", "https://artsandculture.google.com/entity/m04cdq9"]
+    },
+    {
+      "id": "kairouan", "kind": "historic", "name": "Great Mosque of Kairouan", "place": "Kairouan, Tunisia",
+      "date": "670 CE (50 AH)",
+      "happened": "The general Uqba ibn Nafi founded it when he founded the city of Kairouan.",
+      "fact": "UNESCO describes it as the first place of worship founded in the Maghreb, 38 years after the death of the Prophet (peace be upon him).",
+      "hook": "North Africa's first great mosque",
+      "photos": ["kairouan mosque", "great mosque kairouan"], "names": ["kairouan", "uqba", "okba"],
+      "sources": ["https://whc.unesco.org/en/list/499/", "https://en.wikipedia.org/wiki/Great_Mosque_of_Kairouan", "https://archnet.org/authorities/6580"]
+    },
+    {
+      "id": "umayyad", "kind": "historic", "name": "Umayyad Mosque", "place": "Damascus, Syria",
+      "date": "705–715 CE",
+      "happened": "It was built on the orders of the Umayyad caliph al-Walid I.",
+      "fact": "It is famous for its marble and its mosaic decoration.",
+      "hook": "One of the oldest great mosques",
+      "photos": ["umayyad mosque", "damascus mosque"], "names": ["umayyad", "omayyad", "umayyad mosque"],
+      "sources": ["https://artsandculture.google.com/story/owUhDrQL2PCxIQ", "https://archeologie.culture.gouv.fr/en/umayyad-mosque-damascus", "https://en.wikipedia.org/wiki/Umayyad_Mosque"]
+    },
+    {
+      "id": "qarawiyyin", "kind": "historic", "name": "Al-Qarawiyyin", "place": "Fez, Morocco",
+      "date": "857–859 CE",
+      "happened": "Fatima al-Fihri, a woman whose family came from Kairouan, founded it as a mosque with her inheritance.",
+      "fact": "UNESCO and Guinness World Records cite it as the oldest continuously operating degree-granting institution in the world.",
+      "hook": "Founded by a woman in 859",
+      "photos": ["qarawiyyin", "karaouine mosque fes"], "names": ["qarawiyyin", "karaouine", "quaraouiyine", "qaraouiyine", "karaouiyine"],
+      "sources": ["https://www.worldhistory.org/article/2662/fatima-al-fihri-and-al-qarawiyyin-university/", "https://www.ebsco.com/research-starters/history/university-al-quaraouiyine", "https://en.wikipedia.org/wiki/University_of_al-Qarawiyyin"]
+    },
+    {
+      "id": "azhar", "kind": "historic", "name": "Al-Azhar Mosque", "place": "Cairo, Egypt",
+      "date": "970–972 CE",
+      "happened": "Its foundation was laid in 970 as the first mosque of the newly founded city of Cairo. The first Friday prayer was held there in 972.",
+      "fact": "Organised teaching began there in 988, and Al-Azhar became one of the best-known centres of Islamic learning.",
+      "hook": "More than a thousand years of learning",
+      "photos": ["al azhar mosque", "azhar cairo"], "names": ["azhar"],
+      "sources": ["https://ocw.mit.edu/courses/4-615-the-architecture-of-cairo-spring-2002/pages/lecture-notes/lec5", "https://archnet.org/sites/2311", "https://en.wikipedia.org/wiki/Al-Azhar_Mosque"]
+    },
+    {
+      "id": "samarra", "kind": "historic", "name": "Great Mosque of Samarra", "place": "Samarra, Iraq",
+      "date": "848–851 CE",
+      "happened": "It was built by the Abbasid caliph al-Mutawakkil.",
+      "fact": "Its spiral minaret, al-Malwiya, is 52 metres tall. For a time it was the largest mosque in the world.",
+      "hook": "The minaret that spirals to the sky",
+      "photos": ["samarra minaret", "malwiya"], "names": ["samarra", "malwiya", "malwiyya"],
+      "sources": ["https://en.wikipedia.org/wiki/Great_Mosque_of_Samarra", "https://al-monitor.com/originals/2018/02/samarra-mosque-reconstruction-unesco-world-heritage.html"]
+    },
+    {
+      "id": "suleymaniye", "kind": "historic", "name": "Süleymaniye Mosque", "place": "Istanbul, Türkiye",
+      "date": "1550–1557",
+      "happened": "The architect Mimar Sinan built it for Sultan Suleiman the Magnificent. It opened for worship in 1557.",
+      "fact": "When it was completed, it was the largest structure Mimar Sinan had built.",
+      "hook": "Mimar Sinan's mosque on the hill",
+      "photos": ["suleymaniye mosque", "suleymaniye istanbul"], "names": ["suleymaniye", "süleymaniye", "suleiman mosque", "süleymaniye camii"],
+      "sources": ["https://libapps.luc.edu/digitalexhibits/s/honr212spring01/page/jackson-d2", "https://www.hmdb.org/m.asp?m=84862", "https://en.wikipedia.org/wiki/S%C3%BCleymaniye_Mosque"]
+    },
+    {
+      "id": "badshahi", "kind": "historic", "name": "Badshahi Mosque", "place": "Lahore, Pakistan",
+      "date": "1671–1673",
+      "happened": "The Mughal emperor Aurangzeb built it, directly opposite the Lahore Fort.",
+      "fact": "It is built of red sandstone decorated with white marble inlay.",
+      "hook": "Red sandstone and marble in Lahore",
+      "photos": ["badshahi mosque", "lahore mosque"], "names": ["badshahi"],
+      "sources": ["https://en.wikipedia.org/wiki/Badshahi_Mosque", "https://www.newworldencyclopedia.org/entry/Badshahi_Mosque"]
+    },
+    {
+      "id": "zayed", "kind": "contemporary", "name": "Sheikh Zayed Grand Mosque", "place": "Abu Dhabi, UAE",
+      "date": "Opened 2007",
+      "happened": "Built over eleven years, it opened to worshippers in 2007.",
+      "fact": "Its main prayer hall holds the world's largest hand-knotted carpet, recognised by Guinness World Records in 2007.",
+      "hook": "Home of the world's largest hand-knotted carpet",
+      "photos": ["sheikh zayed mosque", "sheikh zayed grand mosque"], "names": ["zayed", "sheikh zayed"],
+      "sources": ["https://gulfnews.com/uae/a-look-inside-the-sheikh-zayed-grand-mosque-before-donald-trumps-visit-to-the-uae-1.500127048", "https://visitabudhabi.ae/en/plan-your-trip/article-hub/facts-about-szgm"]
+    },
+    {
+      "id": "hassan2", "kind": "contemporary", "name": "Hassan II Mosque", "place": "Casablanca, Morocco",
+      "date": "Completed 1993",
+      "happened": "Built between 1986 and 1993, partly on land and partly over the Atlantic Ocean.",
+      "fact": "Its minaret is 210 metres tall, one of the tallest in the world.",
+      "hook": "A mosque built over the ocean",
+      "photos": ["hassan ii mosque", "casablanca mosque"], "names": ["hassan ii", "hassan 2", "hassan"],
+      "sources": ["https://en.wikipedia.org/wiki/Hassan_II_Mosque", "https://atlasobscura.com/places/hassan-ii-mosque"]
+    },
+    {
+      "id": "faisal", "kind": "contemporary", "name": "Faisal Mosque", "place": "Islamabad, Pakistan",
+      "date": "Completed 1986",
+      "happened": "The Turkish architect Vedat Dalokay designed it after winning an international competition in 1969.",
+      "fact": "Instead of a dome, its shape is inspired by a Bedouin tent.",
+      "hook": "A mosque shaped like a tent",
+      "photos": ["faisal mosque", "faisal mosque islamabad"], "names": ["faisal"],
+      "sources": ["https://arabnews.com/node/1453571", "https://sacred-destinations.com/pakistan/islamabad-faisal-mosque", "https://en.wikipedia.org/wiki/Faisal_Mosque"]
+    },
+    {
+      "id": "istiqlal", "kind": "contemporary", "name": "Istiqlal Mosque", "place": "Jakarta, Indonesia",
+      "date": "Opened 1978",
+      "happened": "It was built to commemorate Indonesia's independence. Istiqlal is the Arabic word for independence.",
+      "fact": "It is the largest mosque in Southeast Asia.",
+      "hook": "The largest mosque in Southeast Asia",
+      "photos": ["istiqlal mosque", "istiqlal jakarta"], "names": ["istiqlal"],
+      "sources": ["https://www.indonesia.travel/jp/en/destinations/java/dki-jakarta/the-grand-istiqlal-mosque", "https://en.wikipedia.org/wiki/Istiqlal_Mosque,_Jakarta"]
+    },
+    {
+      "id": "algiers", "kind": "contemporary", "name": "Djamaa El Djazaïr", "place": "Algiers, Algeria",
+      "date": "Inaugurated 2024",
+      "happened": "It first opened for prayers in 2020 and was officially inaugurated in February 2024.",
+      "fact": "Its minaret is 265 metres tall, the tallest in the world.",
+      "hook": "The world's tallest minaret",
+      "photos": ["great mosque of algiers", "djamaa el djazair"], "names": ["djazair", "djazaïr", "algiers mosque", "great mosque of algiers"],
+      "sources": ["https://www.aljazeera.com/news/2024/2/26/algeria-inaugurates-worlds-third-largest-mosque-ahead-of-ramadan", "https://en.wikipedia.org/wiki/Djamaa_el_Djaza%C3%AFr"]
+    },
+    {
+      "id": "brunei", "kind": "contemporary", "name": "Omar Ali Saifuddien Mosque", "place": "Bandar Seri Begawan, Brunei",
+      "date": "Opened 1958",
+      "happened": "It opened on 26 September 1958 and is named after Sultan Omar Ali Saifuddien III.",
+      "fact": "It stands in a man-made lagoon, beside a stone replica of a 16th-century royal barge.",
+      "hook": "A mosque in a lagoon",
+      "photos": ["omar ali saifuddien mosque", "brunei mosque"], "names": ["saifuddien", "saifuddin", "omar ali"],
+      "sources": ["https://en.wikipedia.org/wiki/Omar_Ali_Saifuddien_Mosque", "https://www.lonelyplanet.com/pois/441468"]
+    },
+    {
+      "id": "crystal", "kind": "contemporary", "name": "Crystal Mosque", "place": "Kuala Terengganu, Malaysia",
+      "date": "Opened 2008",
+      "happened": "It was built between 2006 and 2008 on Wan Man Island and opened in February 2008.",
+      "fact": "It is made of steel, glass and crystal, which is where its name comes from.",
+      "hook": "A mosque made of steel and glass",
+      "photos": ["crystal mosque terengganu", "masjid kristal"], "names": ["crystal mosque", "kristal"],
+      "sources": ["https://malaysia.travel/explore/taman-tamadun-islam", "https://www.thestar.com.my/news/nation/2024/02/24/terengganus-shining-star-an-architectural-marvel"]
+    },
+    {
+      "id": "putra", "kind": "contemporary", "name": "Putra Mosque", "place": "Putrajaya, Malaysia",
+      "date": "Completed 1999",
+      "happened": "Construction began in 1997 and was completed two years later, beside Putrajaya Lake.",
+      "fact": "Its dome is clad in rose-tinted granite, and it can hold 15,000 worshippers.",
+      "hook": "The pink mosque on the lake",
+      "photos": ["putra mosque", "putrajaya mosque"], "names": ["putra", "putrajaya"],
+      "sources": ["https://en.wikipedia.org/wiki/Putra_Mosque", "https://www.lonelyplanet.com/pois/1143529"]
+    },
+    {
+      "id": "qaboos", "kind": "contemporary", "name": "Sultan Qaboos Grand Mosque", "place": "Muscat, Oman",
+      "date": "Inaugurated 2001",
+      "happened": "Sultan Qaboos inaugurated it on 4 May 2001.",
+      "fact": "The carpet in its main prayer hall took four years to make.",
+      "hook": "A carpet that took four years",
+      "photos": ["sultan qaboos grand mosque", "grand mosque muscat"], "names": ["qaboos", "muscat"],
+      "sources": ["https://www.cia.gov/the-world-factbook/about/archives/2024/countries/oman/images", "https://theculturetrip.com/asia/oman/muscat/articles/7-things-you-might-not-know-about-sultan-qaboos-grand-mosque"]
+    },
+    {
+      "id": "camlica", "kind": "contemporary", "name": "Grand Çamlıca Mosque", "place": "Istanbul, Türkiye",
+      "date": "Opened 2019",
+      "happened": "It opened in 2019 on Çamlıca Hill, on Istanbul's Asian side.",
+      "fact": "It is the largest mosque in Türkiye, with room for about 63,000 worshippers.",
+      "hook": "Türkiye's largest mosque",
+      "photos": ["camlica mosque", "camlica istanbul"], "names": ["camlica", "çamlıca"],
+      "sources": ["https://en.yenisafak.com/turkiye/istanbuls-new-landmark-camlica-mosque-becomes-largest-in-turkey-3480397", "https://www.lonelyplanet.com/points-of-interest/camlica-mosque/1096058"]
+    },
+    {
+      "id": "kulsharif", "kind": "contemporary", "name": "Kul Sharif Mosque", "place": "Kazan, Russia",
+      "date": "Opened 2005",
+      "happened": "It opened in 2005 inside the Kazan Kremlin, on the site where a 16th-century mosque once stood.",
+      "fact": "It is named after Kul Sharif, an imam and scholar who served at the original mosque.",
+      "hook": "A mosque inside a Kremlin",
+      "photos": ["kul sharif mosque", "kazan mosque"], "names": ["kul sharif", "qolsharif", "kul-sharif", "qol sharif"],
+      "sources": ["https://en.wikipedia.org/wiki/Kul_Sharif_Mosque", "https://kazan-kremlin.ru/en/architectural-objects/mechet-kul-sharif"]
+    },
+    {
+      "id": "fateh", "kind": "contemporary", "name": "Al-Fateh Grand Mosque", "place": "Manama, Bahrain",
+      "date": "Built 1987",
+      "happened": "It was built in 1987 under the patronage of Sheikh Isa bin Salman Al Khalifa.",
+      "fact": "Its dome is made of fibreglass and is described as the largest fibreglass dome in the world.",
+      "hook": "A dome made of fibreglass",
+      "photos": ["al fateh mosque", "fateh mosque bahrain"], "names": ["fateh", "al-fateh", "fatih"],
+      "sources": ["https://culture.gov.bh:443/en/visitingbahrain/CulturalTourism/Destinations/Name,10534,en.php", "https://en.wikipedia.org/wiki/Al_Fateh_Grand_Mosque"]
+    }
+  ]
+}

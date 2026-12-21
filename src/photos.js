@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { log, shuffle } from './util.js';
 
+const norm = t => String(t || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ');
 const UA = 'fajr-frames/1.0 (+https://github.com/fajrframes/fajr-frames)';
 
 function blockedBy(words, text) {
@@ -10,12 +11,12 @@ function blockedBy(words, text) {
 }
 
 /* Pixabay API: modest automated use is allowed. Photos are downloaded (no hotlinking) and credited in the log. */
-async function pixabay(query, { key, r }) {
-  const page = 1 + Math.floor(r() * 2);
+async function pixabay(query, { key, r, any }) {
+  const page = any ? 1 : 1 + Math.floor(r() * 2);
   const u = new URL('https://pixabay.com/api/');
-  const category = /mosque|minaret|islamic|architecture|courtyard|dome/i.test(query) ? 'buildings'
-    : /lantern|dates|candle|window/i.test(query) ? '' : 'nature';
-  Object.entries({ key, q: query, image_type: 'photo', orientation: 'vertical', safesearch: 'true', per_page: '60', order: 'popular', page: String(page), min_width: '900', category })
+  const category = /mosque|minaret|masjid|islamic|architecture|courtyard|dome/i.test(query) ? 'buildings'
+    : any || /lantern|dates|candle|window/i.test(query) ? '' : 'nature';
+  Object.entries({ key, q: query, image_type: 'photo', orientation: any ? 'all' : 'vertical', safesearch: 'true', per_page: '60', order: 'popular', page: String(page), min_width: '900', category })
     .forEach(([k, v]) => { if (v) u.searchParams.set(k, v); });
   const res = await fetch(u, { headers: { 'User-Agent': UA } });
   if (!res.ok) throw new Error(`Pixabay ${res.status}: ${(await res.text()).slice(0, 200)}`);
@@ -27,10 +28,10 @@ async function pixabay(query, { key, r }) {
 }
 
 /* Openverse API: only public-domain (CC0 / Public Domain Mark) photographs are requested. */
-async function openverse(query) {
+async function openverse(query, any) {
   const u = new URL('https://api.openverse.org/v1/images/');
-  Object.entries({ q: query, license: 'cc0,pdm', category: 'photograph', aspect_ratio: 'tall', size: 'large', mature: 'false', page_size: '20' })
-    .forEach(([k, v]) => u.searchParams.set(k, v));
+  Object.entries({ q: query, license: 'cc0,pdm', category: 'photograph', aspect_ratio: any ? '' : 'tall', size: 'large', mature: 'false', page_size: '20' })
+    .forEach(([k, v]) => { if (v) u.searchParams.set(k, v); });
   const res = await fetch(u, { headers: { 'User-Agent': UA } });
   if (!res.ok) throw new Error(`Openverse ${res.status}: ${(await res.text()).slice(0, 200)}`);
   const j = await res.json();
@@ -63,30 +64,32 @@ async function download(c, dir) {
 
 /* Each search is made once per run and reused, to stay well inside the free rate limits. */
 const cache = new Map();
-async function search(pv, query, env, r) {
-  const k = `${pv}:${query}`;
+async function search(pv, query, env, r, any) {
+  const k = `${pv}:${any ? 'any:' : ''}${query}`;
   if (!cache.has(k)) {
     cache.set(k, (pv === 'local' ? Promise.resolve(localDir(env.PHOTO_DIR))
-      : pv === 'pixabay' ? pixabay(query, { key: env.PIXABAY_KEY, r })
-      : openverse(query)).catch(e => { cache.set(k, Promise.resolve([])); throw e; }));
+      : pv === 'pixabay' ? pixabay(query, { key: env.PIXABAY_KEY, r, any })
+      : openverse(query, any)).catch(e => { cache.set(k, Promise.resolve([])); throw e; }));
   }
   return cache.get(k);
 }
 
 /* Finds one new photo for a theme. usedIds holds every photo already posted or picked this run. */
-export async function findPhoto({ queries, blocked, usedIds, env, cfg, r, dir }) {
+/* mustMatch: words the photo's tags or title must contain (for photos of one named place). anyShape: landscape photos too. */
+export async function findPhoto({ queries, blocked, usedIds, env, cfg, r, dir, mustMatch = null, anyShape = false }) {
   const providers = env.PHOTO_DIR ? ['local'] : cfg.photoProviders.filter(pv => pv !== 'pixabay' || env.PIXABAY_KEY);
   for (const query of shuffle(r, queries)) {
     for (const pv of providers) {
       let list;
       try {
-        list = await search(pv, query, env, r);
+        list = await search(pv, query, env, r, anyShape);
       } catch (e) { log(`  ${pv} search "${query}" failed: ${e.message}`); continue; }
       const ok = list.filter(c => {
         if (c.provider !== 'local' && usedIds.has(`${c.provider}:${c.id}`)) return false;
         const hit = blockedBy(blocked, c.text);
         if (hit) return false;
-        if (c.w && c.h && (c.h < c.w * 1.15 || Math.min(c.w, c.h) < 700)) return false;
+        if (mustMatch && !(c.provider === 'local' && env.PHOTO_ANY) && !mustMatch.some(m => norm(c.text).includes(norm(m)))) return false;
+        if (c.w && c.h && (anyShape ? Math.min(c.w, c.h) < 700 : (c.h < c.w * 1.15 || Math.min(c.w, c.h) < 700))) return false;
         return true;
       });
       for (const c of shuffle(r, ok).slice(0, 4)) {

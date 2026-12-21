@@ -10,11 +10,21 @@ import { openEngine, directDesign } from './render.js';
 import { buildCaption } from './captions.js';
 import { BufferClient } from './buffer.js';
 import { detect, INPUT } from './detect.js';
+import { siteOrder, siteCaption } from './sites.js';
+import { wordOrder, wordCaption } from './words.js';
+import { buildCalendar, calendarCaption, CAL_DAYS } from './calendar.js';
+import { ensureLibrary, pickSound, LIB } from './sounds.js';
+import { makeSlideshow } from './video.js';
+import { pick } from './util.js';
 
 const env = process.env;
 const cfg = readJson(p('config.json'));
 const themes = readJson(p('data/themes.json'));
 const bank = readJson(p('data/textbank.json'));
+const sites = readJson(p('data/sites.json')).sites;
+const words = readJson(p('data/words.json')).words;
+/* Site photos may show birds or distant traffic, but never people. */
+const SITE_ALLOW = ['bird', 'car', 'truck', 'bus', 'motorcycle', 'bicycle', 'traffic light', 'stop sign', 'umbrella'];
 const histFile = env.HISTORY_FILE || p('data/history.json');
 const history = readJson(histFile, { posts: [] });
 const OUT = env.OUT_DIR || p('out');
@@ -29,7 +39,11 @@ function slotsToFill() {
   const all = [];
   for (let k = 0; k < 40; k++) {
     const day = addDays(first, k);
-    cfg.slots.forEach((slot, index) => all.push({ day, index, time: slot.time, dueAt: `${day}T${slot.time}:00.000Z` }));
+    const calDay = CAL_DAYS.includes(hijri(day).day);
+    cfg.slots.forEach((slot, index) => {
+      const cal = calDay && index === cfg.calendarSlot;
+      all.push({ day, index, time: slot.time, dueAt: `${day}T${slot.time}:00.000Z`, kind: cal ? 'calendar' : slot.kind || 'wallpaper', format: cal ? 'carousel' : slot.format || 'carousel', sounds: slot.sounds || [], photoThemes: slot.photoThemes });
+    });
   }
   const future = all.filter(x => Date.parse(x.dueAt) > soon);
   if (!live) return future.slice(0, Number(env.PREVIEW_POSTS || 3));
@@ -49,12 +63,12 @@ const lastFramed = () => {
 };
 
 /* A new photo with no person, animal or vehicle in it (checked by the object detector, not only by tags). */
-async function cleanPhoto(engine, theme, usedPhotoIds, r) {
-  for (let k = 0; k < 10; k++) {
-    const photo = await findPhoto({ queries: theme.photos, blocked: themes.blockedPhotoWords, usedIds: usedPhotoIds, env, cfg, r, dir: path.join(OUT, 'photos') });
+async function cleanPhoto(engine, theme, usedPhotoIds, r, opts = {}) {
+  for (let k = 0; k < (opts.tries || 10); k++) {
+    const photo = await findPhoto({ queries: theme.photos, blocked: themes.blockedPhotoWords, usedIds: usedPhotoIds, env, cfg, r, dir: path.join(OUT, 'photos'), mustMatch: opts.mustMatch, anyShape: opts.anyShape });
     const photoId = `${photo.provider}-${photo.id}`;
     const size = await engine.addPhoto(photoId, photo.file);
-    const found = await detect(await engine.pixels(photoId, INPUT));
+    const found = await detect(await engine.pixels(photoId, INPUT), opts.allow || []);
     if (!found.length) return { photo, photoId, size };
     log(`  rejected ${photo.provider} ${photo.id}: ${found.map(f => `${f.label} ${f.score}`).join(', ')}`);
     await engine.dropPhoto(photoId);
@@ -62,7 +76,7 @@ async function cleanPhoto(engine, theme, usedPhotoIds, r) {
   throw new Error('No photo without people, animals or vehicles found for this theme');
 }
 
-async function makePost(engine, slot, usedPhotoIds) {
+async function makeWallpaper(engine, slot, usedPhotoIds) {
   const { day, dueAt } = slot;
   const r = rngFrom(`${dueAt}:${history.posts.length}`);
   const themeKey = themeFor(day, slot.index, cfg), theme = themes.themes[themeKey];
@@ -96,24 +110,134 @@ async function makePost(engine, slot, usedPhotoIds) {
 
   const slides = [];
   const save = (name, buf) => { const f = path.join(dir, name); fs.writeFileSync(f, buf); slides.push(f); };
-  save('1-hook.jpg', await engine.slide('hook', designs[0], hook));
+  save('1-hook.jpg', await engine.slide('hook', { ...designs[0], noSwipe: slot.format === 'slideshow' }, hook));
   for (let i = 0; i < designs.length; i++) save(`${i + 2}-design.jpg`, await engine.slide('mock', designs[i], i + 1));
   save(`${designs.length + 2}-follow.jpg`, await engine.slide('cta', designs[designs.length - 1], 'Which one is your lock screen? Comment the number'));
   for (let i = 0; i < designs.length; i++) fs.writeFileSync(path.join(dir, `clean-${i + 1}.jpg`), await engine.slide('wall', designs[i], { w: 1320, h: 2868 }));
   for (const d of designs) await engine.dropPhoto(d.photoId);
-
-  fs.mkdirSync(path.join(OUT, 'sheets'), { recursive: true });
-  fs.writeFileSync(path.join(OUT, 'sheets', `${name}.jpg`), await engine.sheet(slides));
   const caption = buildCaption({ hook, items, theme, cfg, year: day.slice(0, 4) });
-  const credits = photos.map((ph, i) => `${i + 1}. ${ph.provider} ${ph.id} by ${ph.author} (${ph.license}) ${ph.page}`).join('\n');
-  fs.writeFileSync(path.join(dir, 'caption.txt'), `${caption.text}\n`);
-  fs.writeFileSync(path.join(dir, 'credits.txt'), `${credits}\n`);
   return {
-    date: day, slot: slot.time, dueAt, name, theme: themeKey, hook,
-    texts: items.map(i => i.id), title: caption.title,
-    photos: photos.map(({ file, ...m }) => m), looks: designs.map(d => ({ layout: d.layout, grade: d.grade, paper: d.paper, font: d.font })),
+    date: day, slot: slot.time, dueAt, name, dir, kind: 'wallpaper', theme: themeKey, hook,
+    texts: items.map(i => i.id), title: caption.title, photoList: photos,
+    looks: designs.map(d => ({ layout: d.layout, grade: d.grade, paper: d.paper, font: d.font })),
     caption: caption.text, slides
   };
+}
+
+const postDir = slot => { const name = `${slot.day}_${slot.time.replace(':', '')}`, dir = path.join(OUT, name); fs.mkdirSync(dir, { recursive: true }); return { name, dir }; };
+const plainLook = (photoId, grade) => ({ photoId, grade, gs: 0.55, bright: -0.08, grain: 0.15, vig: 0.3, zoom: 1.35 });
+
+/* Islamic site carousel: a photo that really shows the site (its name is in the photo's tags), or a plain background. */
+async function makeSite(engine, slot, usedPhotoIds) {
+  const r = rngFrom(`${slot.dueAt}:site:${history.posts.length}`);
+  const order = siteOrder(sites, history, r);
+  let site = null, ph = null;
+  for (const s of order.slice(0, 6)) {
+    try { ph = await cleanPhoto(engine, { photos: s.photos }, usedPhotoIds, r, { mustMatch: s.names, anyShape: true, allow: SITE_ALLOW, tries: 4 }); site = s; break; }
+    catch (e) { log(`  no clean photo of ${s.name}: ${e.message}`); }
+  }
+  if (!site) { site = order[0]; log(`  ${site.name}: no photo found, using a plain background`); }
+  log(`${slot.day} ${slot.time} site ${site.id} (${site.kind})${ph ? ` on ${ph.photo.provider} ${ph.photo.id}` : ''}`);
+  const { name, dir } = postDir(slot);
+  const d = plainLook(ph ? ph.photoId : null, 'natural');
+  const slides = [];
+  const save = (f, buf) => { const file = path.join(dir, f); fs.writeFileSync(file, buf); slides.push(file); };
+  save('1-cover.jpg', await engine.slide('site', { ...d, swipe: slot.format !== 'slideshow' }, { s: site, part: 'cover' }));
+  save('2-story.jpg', await engine.slide('site', d, { s: site, part: 'story' }));
+  save('3-fact.jpg', await engine.slide('site', d, { s: site, part: 'fact' }));
+  save('4-follow.jpg', await engine.slide('cta', d.photoId ? d : { ...d, photoId: null }, 'Which site should we show next? Tell us in the comments'));
+  if (ph) await engine.dropPhoto(ph.photoId);
+  const caption = siteCaption(site, cfg);
+  return { date: slot.day, slot: slot.time, dueAt: slot.dueAt, name, dir, kind: 'site', siteId: site.id, theme: `site:${site.id}`, hook: site.hook,
+    texts: [], title: caption.title, photoList: ph ? [ph.photo] : [], caption: caption.text, slides };
+}
+
+/* Arabic word post: word, root, Quran count and the languages that still use it, over a calm nature photo. */
+async function makeWord(engine, slot, usedPhotoIds) {
+  const r = rngFrom(`${slot.dueAt}:word:${history.posts.length}`);
+  const w = wordOrder(words, history, r)[0];
+  let ph = null;
+  try { ph = await cleanPhoto(engine, themes.themes[pick(r, slot.photoThemes || ['hope'])], usedPhotoIds, r, { tries: 4 }); }
+  catch (e) { log(`  no background photo: ${e.message}`); }
+  log(`${slot.day} ${slot.time} word ${w.id} (${w.tr})`);
+  const { name, dir } = postDir(slot);
+  const d = plainLook(ph ? ph.photoId : null, pick(r, ['matte', 'dusk', 'mono']));
+  const slides = [];
+  const save = (f, buf) => { const file = path.join(dir, f); fs.writeFileSync(file, buf); slides.push(file); };
+  for (const [i, part] of ['hook', 'root', 'quran', 'today'].entries()) save(`${i + 1}-${part}.jpg`, await engine.slide('word', d, { w, part }));
+  save('5-follow.jpg', await engine.slide('cta', d, 'Follow for a new Arabic word every day'));
+  if (ph) await engine.dropPhoto(ph.photoId);
+  const caption = wordCaption(w, cfg);
+  return { date: slot.day, slot: slot.time, dueAt: slot.dueAt, name, dir, kind: 'word', wordId: w.id, theme: `word:${w.id}`, hook: w.hook,
+    texts: [], title: caption.title, photoList: ph ? [ph.photo] : [], caption: caption.text, slides };
+}
+
+/* Hijri calendar: on the 1st (the whole month) and the 12th (what is coming up) of each Islamic month. */
+async function makeCalendar(engine, slot, usedPhotoIds) {
+  const r = rngFrom(`${slot.dueAt}:cal`);
+  const kind = hijri(slot.day).day === 1 ? 'month' : 'mid';
+  const cal = buildCalendar(slot.day, kind);
+  let ph = null;
+  try { ph = await cleanPhoto(engine, themes.themes.sacred, usedPhotoIds, r, { tries: 4 }); }
+  catch (e) { log(`  no background photo: ${e.message}`); }
+  log(`${slot.day} ${slot.time} calendar (${kind}): ${cal.title}`);
+  const { name, dir } = postDir(slot);
+  const file = path.join(dir, '1-calendar.jpg');
+  fs.writeFileSync(file, await engine.slide('calendar', plainLook(ph ? ph.photoId : null, 'dusk'), cal));
+  if (ph) await engine.dropPhoto(ph.photoId);
+  const caption = calendarCaption(cal, cfg, slot.day.slice(0, 4));
+  return { date: slot.day, slot: slot.time, dueAt: slot.dueAt, name, dir, kind: 'calendar', calendar: kind, theme: `calendar:${kind}`, hook: cal.hook,
+    texts: [], title: caption.title, photoList: ph ? [ph.photo] : [], caption: caption.text, slides: [file] };
+}
+
+/* Preview sheet, caption, credits and (for slideshows) the video with a nature sound. */
+async function finish(engine, slot, post) {
+  fs.mkdirSync(path.join(OUT, 'sheets'), { recursive: true });
+  fs.writeFileSync(path.join(OUT, 'sheets', `${post.name}.jpg`), await engine.sheet(post.slides));
+  fs.writeFileSync(path.join(post.dir, 'caption.txt'), `${post.caption}\n`);
+  const credits = post.photoList.map((ph, i) => `${i + 1}. ${ph.provider} ${ph.id} by ${ph.author} (${ph.license}) ${ph.page}`);
+  post.format = 'carousel';
+  if (slot.format === 'slideshow') {
+    const sound = pickSound(slot.sounds, history);
+    if (!sound) log('  no nature sound available yet, so this one goes out as a photo carousel');
+    else {
+      try {
+        const video = path.join(post.dir, 'video.mp4');
+        const words = post.kind === 'word';
+        const v = makeSlideshow({ slides: post.slides, sound: path.join(LIB, sound.file), out: video, hold: words ? 4.2 : 2.8, edge: words ? 3.6 : 3.2 });
+        post.video = video; post.format = 'slideshow';
+        post.sound = { file: sound.file, kind: sound.kind, title: sound.title, author: sound.author, license: sound.license, page: sound.page };
+        fs.copyFileSync(video, path.join(OUT, 'sheets', `${post.name}.mp4`));
+        credits.push(`Sound: "${sound.title}" by ${sound.author} (${sound.license}) ${sound.page}`);
+        log(`  slideshow ${v.seconds} s with ${sound.kind} sound ${sound.file}`);
+      } catch (e) { log(`  could not make the slideshow (${e.message}); posting a photo carousel instead`); }
+    }
+  }
+  fs.writeFileSync(path.join(post.dir, 'credits.txt'), `${credits.join('\n')}\n`);
+  post.photos = post.photoList.map(({ file, ...m }) => m);
+  return post;
+}
+
+const MAKERS = { wallpaper: makeWallpaper, site: makeSite, word: makeWord, calendar: makeCalendar };
+async function makePost(engine, slot, usedPhotoIds) {
+  return finish(engine, slot, await MAKERS[slot.kind](engine, slot, usedPhotoIds));
+}
+
+/* Uploads and schedules one post. A slideshow that Buffer will not take goes out as a photo carousel instead. */
+async function publish(buffer, target, post) {
+  if (post.format === 'slideshow') {
+    try {
+      const id = await buffer.upload(post.video, target.organizationId);
+      await buffer.waitReady(target.organizationId, id);
+      return await buffer.schedule({ channelId: target.channel.id, text: post.caption, title: post.title, dueAt: post.dueAt, assetIds: [id], video: true });
+    } catch (e) {
+      log(`  video post failed (${e.message}); scheduling the slides as a photo carousel instead`);
+      post.videoError = e.message.slice(0, 300); post.format = 'carousel';
+    }
+  }
+  const assetIds = [];
+  for (const f of post.slides) assetIds.push(await buffer.upload(f, target.organizationId));
+  return buffer.schedule({ channelId: target.channel.id, text: post.caption, title: post.title, dueAt: post.dueAt, assetIds });
 }
 
 async function main() {
@@ -150,11 +274,13 @@ async function main() {
   if (live && env.MOVE_TO_NOW === 'true') {
     const now = Date.now(), soon = now + 15 * 60 * 1000, today = isoDay(new Date());
     const waiting = history.posts.filter(x => x.status === 'scheduled' && Date.parse(x.dueAt) > now).sort((a, b) => a.dueAt.localeCompare(b.dueAt));
-    const free = [];
-    for (let k = 0; free.length < waiting.length && k < 40; k++) {
-      const day = addDays(today, k);
-      cfg.slots.forEach(slot => { const dueAt = `${day}T${slot.time}:00.000Z`; if (Date.parse(dueAt) > soon && free.length < waiting.length) free.push({ day, time: slot.time, dueAt }); });
+    /* Every post moves by the same number of whole days, so it keeps its time of day (each time has its own post type). */
+    let shift = 0;
+    if (waiting.length) {
+      const first = waiting[0];
+      while (shift < 60 && Date.parse(first.dueAt) - (shift + 1) * 864e5 > soon) shift++;
     }
+    const free = waiting.map(post => { const day = addDays(post.dueAt.slice(0, 10), -shift); const time = post.dueAt.slice(11, 16); return { day, time, dueAt: `${day}T${time}:00.000Z` }; });
     for (let i = 0; i < waiting.length; i++) {
       const post = waiting[i], to = free[i];
       if (post.dueAt === to.dueAt) continue;
@@ -174,6 +300,10 @@ async function main() {
   log(`${live ? 'LIVE' : 'PREVIEW (nothing is posted)'}: ${slots.length ? slots.map(x => `${x.day} ${x.time}`).join(', ') : 'queue is already full'}`);
   if (!slots.length) return summary([], []);
 
+  if (slots.some(x => x.format === 'slideshow')) {
+    try { const lib = await ensureLibrary({ target: 12, perRun: 6, env }); log(`Nature sounds in the library: ${lib.length}`); }
+    catch (e) { log(`Could not update the sound library: ${e.message}`); }
+  }
   const usedPhotoIds = new Set(history.posts.flatMap(x => (x.photos || []).map(ph => `${ph.provider}:${ph.id}`)));
   const engine = await openEngine({ bank, cfg, env });
   const done = [], failed = [];
@@ -182,16 +312,14 @@ async function main() {
       try {
         const post = await makePost(engine, slot, usedPhotoIds);
         if (live) {
-          const assetIds = [];
-          for (const f of post.slides) assetIds.push(await buffer.upload(f, target.organizationId));
-          post.bufferPostId = await buffer.schedule({ channelId: target.channel.id, text: post.caption, title: post.title, dueAt: post.dueAt, assetIds });
+          post.bufferPostId = await publish(buffer, target, post);
           post.status = 'scheduled';
           post.createdAt = new Date().toISOString();
-          const { slides, caption, ...rec } = post;
+          const { slides, caption, dir, photoList, video, ...rec } = post;
           history.posts.push(rec);
           writeJson(histFile, history);
         } else {
-          const { slides, caption, ...rec } = post;
+          const { slides, caption, dir, photoList, video, ...rec } = post;
           history.posts.push({ ...rec, status: 'preview' });
         }
         done.push(post);
@@ -208,7 +336,7 @@ async function main() {
 
 function summary(done, failed) {
   const lines = [`## Fajr Frames: ${live ? 'scheduled' : 'preview only'}`, ''];
-  for (const x of done) lines.push(`- **${x.date} ${x.slot} UTC** (${x.theme}): ${x.hook} · texts ${x.texts.join(', ')}`);
+  for (const x of done) lines.push(`- **${x.date} ${x.slot} UTC** ${x.kind} ${x.format} (${x.theme}): ${x.hook}${x.texts.length ? ` · texts ${x.texts.join(', ')}` : ''}${x.sound ? ` · sound ${x.sound.file}` : ''}`);
   for (const f of failed) lines.push(`- ❌ **${f.day}**: ${f.error}`);
   if (!done.length && !failed.length) lines.push('Nothing to do: the next days are already scheduled.');
   lines.push('', 'See the slides on the **previews** branch of this repository, or download the **preview** artifact from this run.');
@@ -216,7 +344,7 @@ function summary(done, failed) {
   /* A page with every post as a strip of slides, published to the "previews" branch so it can be viewed on GitHub. */
   if (done.length) {
     const page = [`# Fajr Frames previews`, '', `Made ${new Date().toISOString().slice(0, 16).replace('T', ' ')} UTC · ${live ? 'these posts are scheduled in Buffer' : 'preview only, nothing was posted'}`, ''];
-    for (const x of done) page.push(`## ${x.date} · ${x.slot} UTC · ${x.theme}`, '', `![${x.name}](${x.name}.jpg)`, '', '```', x.caption, '```', '');
+    for (const x of done) page.push(`## ${x.date} · ${x.slot} UTC · ${x.kind} ${x.format} · ${x.theme}`, '', `![${x.name}](${x.name}.jpg)`, '', ...(x.format === 'slideshow' ? [`[Watch the slideshow (${x.sound.kind} sound)](${x.name}.mp4)`, ''] : []), '```', x.caption, '```', '');
     for (const f of failed) page.push(`## ❌ ${f.day}`, '', f.error, '');
     fs.mkdirSync(path.join(OUT, 'sheets'), { recursive: true });
     fs.writeFileSync(path.join(OUT, 'sheets', 'README.md'), page.join('\n'));
