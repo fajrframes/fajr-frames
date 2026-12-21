@@ -50,6 +50,19 @@ jobs:
             git push
           fi
 
+      - name: Publish the previews page (branch "previews")
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          [ -f out/sheets/README.md ] || exit 0
+          rm -rf /tmp/pv && cp -r out/sheets /tmp/pv && cd /tmp/pv
+          git init -q -b previews
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "Previews $(date -u +%F)"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" previews
+
       - uses: actions/upload-artifact@v6
         if: always()
         with:

@@ -21,7 +21,9 @@ Add two secrets: **Settings → Secrets and variables → Actions → New reposi
 | `PIXABAY_KEY` | Log in at pixabay.com, open pixabay.com/api/docs and copy the key shown under "Parameters". |
 | `BUFFER_API_KEY` | In Buffer: Settings → API (publish.buffer.com/settings/api) → create a key. Tick these scopes: posts:read, posts:write, account:read, assets:read, assets:write. |
 
-Then do a test run: **Actions → Daily posts → Run workflow** (leave "Preview only" ticked). When it finishes, open the run and download the **preview** file at the bottom: it has the slides and captions for the next 2 days. Nothing is posted in preview mode.
+Then do a test run: **Actions → Daily posts → Run workflow** (leave "Preview only" ticked). Nothing is posted in preview mode. When it finishes, switch this repository to the **previews** branch: its page shows the slides and captions of the next 2 days (the run page also has a **preview** download with full-size files).
+
+Every run updates the **previews** branch, so it always shows the posts that were scheduled last.
 
 After that it runs by itself every day at 05:23 UTC. Scheduled runs always post (preview only applies to manual runs).
 

@@ -66,6 +66,8 @@ async function makePost(engine, day, usedPhotoIds) {
   for (let i = 0; i < designs.length; i++) fs.writeFileSync(path.join(dir, `clean-${i + 1}.jpg`), await engine.slide('wall', designs[i], { w: 1320, h: 2868 }));
   for (const d of designs) await engine.dropPhoto(d.photoId);
 
+  fs.mkdirSync(path.join(OUT, 'sheets'), { recursive: true });
+  fs.writeFileSync(path.join(OUT, 'sheets', `${day}.jpg`), await engine.sheet(slides));
   const caption = buildCaption({ hook, items, theme, cfg, year: day.slice(0, 4) });
   const credits = photos.map((ph, i) => `${i + 1}. ${ph.provider} ${ph.id} by ${ph.author} (${ph.license}) ${ph.page}`).join('\n');
   fs.writeFileSync(path.join(dir, 'caption.txt'), `${caption.text}\n`);
@@ -133,8 +135,16 @@ function summary(done, failed) {
   for (const x of done) lines.push(`- **${x.date}** (${x.theme}): ${x.hook} · texts ${x.texts.join(', ')}`);
   for (const f of failed) lines.push(`- ❌ **${f.day}**: ${f.error}`);
   if (!done.length && !failed.length) lines.push('Nothing to do: the next days are already scheduled.');
-  if (!live) lines.push('', 'Preview images are in the run artifact **preview** (download it from the run page).');
+  lines.push('', 'See the slides on the **previews** branch of this repository, or download the **preview** artifact from this run.');
   const md = lines.join('\n') + '\n';
+  /* A page with every post as a strip of slides, published to the "previews" branch so it can be viewed on GitHub. */
+  if (done.length) {
+    const page = [`# Fajr Frames previews`, '', `Made ${new Date().toISOString().slice(0, 16).replace('T', ' ')} UTC · ${live ? 'these posts are scheduled in Buffer' : 'preview only, nothing was posted'}`, ''];
+    for (const x of done) page.push(`## ${x.date} · ${x.theme}`, '', `![${x.date}](${x.date}.jpg)`, '', '```', x.caption, '```', '');
+    for (const f of failed) page.push(`## ❌ ${f.day}`, '', f.error, '');
+    fs.mkdirSync(path.join(OUT, 'sheets'), { recursive: true });
+    fs.writeFileSync(path.join(OUT, 'sheets', 'README.md'), page.join('\n'));
+  }
   fs.writeFileSync(path.join(OUT, 'summary.md'), md);
   if (env.GITHUB_STEP_SUMMARY) fs.appendFileSync(env.GITHUB_STEP_SUMMARY, md);
   console.log('\n' + md);

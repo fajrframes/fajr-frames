@@ -52,6 +52,16 @@ window.FF = {
     return { onPhoto: !!A.onPhoto, mean: band.mean, std: band.std, arFs: Lo.blocks[0].fs / W, lines: Lo.blocks[0].lines.length };
   },
 
+  /* A strip of small slides side by side, for the previews page. */
+  async sheet(urls, h) {
+    const imgs = await Promise.all(urls.map(u => { const i = new Image(); i.src = u; return i.decode().then(() => i); }));
+    const w = Math.round(h * 1080 / 1920), gap = 12;
+    const c = slideCanvas(imgs.length * w + (imgs.length - 1) * gap, h), g = c.getContext('2d');
+    g.fillStyle = '#ffffff'; g.fillRect(0, 0, c.width, c.height);
+    imgs.forEach((im, i) => { g.imageSmoothingQuality = 'high'; g.drawImage(im, i * (w + gap), 0, w, h); });
+    return c.toDataURL('image/jpeg', 0.82);
+  },
+
   /* kind: wall | mock | hook | cta | cover. Returns a JPEG data URL. */
   slide(kind, d, arg, q) {
     const D = { ...DEF, ...d };
