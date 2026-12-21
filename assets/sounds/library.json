@@ -146,5 +146,19 @@
     "file": "birds-openverse-f09b3b23ba72.m4a",
     "meanDb": -27.8,
     "added": "2026-12-21"
+  },
+  {
+    "provider": "openverse",
+    "id": "3fa3d002-c335-4514-8c20-a556dddcc863",
+    "bytes": 3053232,
+    "title": "crickets night heavy backyard2.flac",
+    "author": "kyles",
+    "license": "CC0",
+    "page": "https://freesound.org/people/kyles/sounds/451557",
+    "seconds": 24,
+    "kind": "night",
+    "file": "night-openverse-3fa3d002c335.m4a",
+    "meanDb": -29.8,
+    "added": "2026-12-21"
   }
 ]
