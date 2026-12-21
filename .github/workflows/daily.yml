@@ -21,6 +21,10 @@ on:
         description: 'Only print the Buffer API input types (read-only check, posts nothing)'
         type: boolean
         default: false
+      buffer_status:
+        description: 'Only print what happened to recent posts in Buffer (read-only)'
+        type: boolean
+        default: false
       max_new_posts:
         description: 'Most new posts to schedule in this run (empty = fill the week)'
         type: string
@@ -60,6 +64,7 @@ jobs:
           REPLACE_SCHEDULED: ${{ inputs.replace_scheduled }}
           MOVE_TO_NOW: ${{ inputs.move_to_now }}
           BUFFER_SCHEMA: ${{ inputs.buffer_schema }}
+          BUFFER_STATUS: ${{ inputs.buffer_status }}
         run: node src/run.js
 
       - name: Save the list of scheduled posts and new nature sounds

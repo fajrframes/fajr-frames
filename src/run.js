@@ -359,6 +359,23 @@ async function main() {
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.mkdirSync(OUT, { recursive: true });
 
+  /* Read-only: what happened to posts due in the last 2 days (nothing is created or changed). */
+  if (env.BUFFER_STATUS === 'true' && env.BUFFER_API_KEY) {
+    const b = new BufferClient(env.BUFFER_API_KEY, env);
+    const q = await b.gql(`{ __type(name: "Query") { fields { name args { name type { name kind ofType { name } } } } } }`);
+    log('Query fields: ' + q.__type.fields.map(f => `${f.name}(${f.args.map(a => `${a.name}: ${a.type.name || a.type.ofType?.name}`).join(', ')})`).join('; '));
+    const t = await b.gql(`{ __type(name: "Post") { fields { name type { name kind ofType { name } } } } }`);
+    const fields = t.__type ? t.__type.fields.map(f => f.name) : [];
+    log('Post fields: ' + fields.join(', '));
+    const want = ['id', 'status', 'dueAt', 'sentAt', 'externalLink', 'error'].filter(f => fields.includes(f)).map(f => f === 'error' ? 'error { message }' : f).join(' ');
+    const since = Date.now() - 2 * 864e5;
+    for (const post of history.posts.filter(x => x.bufferPostId && x.status === 'scheduled' && Date.parse(x.dueAt) > since && Date.parse(x.dueAt) < Date.now() + 864e5)) {
+      try { const d = await b.gql(`query($input: PostInput!) { post(input: $input) { ${want} } }`, { input: { id: post.bufferPostId } }); log(`${post.dueAt} ${post.kind}: ${JSON.stringify(d.post)}`); }
+      catch (e) { log(`${post.dueAt} ${post.kind}: ${e.message}`); }
+    }
+    return;
+  }
+
   /* Read-only check of the Buffer API's input types (nothing is created or changed). */
   if (env.BUFFER_SCHEMA === 'true' && env.BUFFER_API_KEY) {
     const b = new BufferClient(env.BUFFER_API_KEY, env);
