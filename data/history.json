@@ -2797,8 +2797,99 @@
         }
       ],
       "bufferPostId": "6b2916e80490cf808162c502",
+      "status": "deleted",
+      "createdAt": "2026-12-21T12:09:12.900Z",
+      "deletedAt": "2026-12-21T12:12:03.343Z"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "12:00",
+      "dueAt": "2026-12-30T12:00:00.000Z",
+      "name": "2026-12-30_1200",
+      "theme": "names",
+      "hook": "4 Names of Allah, 4 lock screens",
+      "texts": [
+        "n10",
+        "n11",
+        "n13",
+        "n15"
+      ],
+      "title": "4 Names of Allah, 4 lock screens",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "5222269",
+          "url": "https://pixabay.com/get/g29e421545e754d84924d55cd334dbd7efd25ac663df77133e23cedaa5a956f037357f28bf8f9202a2e4898c4d786ae6f52b738d8bffe9b75c2575e713fb3fefb_1280.jpg",
+          "page": "https://pixabay.com/photos/night-milky-way-road-light-traces-5222269/",
+          "author": "EvgeniT",
+          "license": "Pixabay Content License",
+          "w": 2003,
+          "h": 3000,
+          "query": "starry sky"
+        },
+        {
+          "provider": "pixabay",
+          "id": "5645295",
+          "url": "https://pixabay.com/get/g3e4067105d44db3361356a43d79d6ef579de9c2dfcc2a530ca56eb015dd0438b1e423e620c9dd036bd4c3ce9d8d734818f3ca0e6677a8832d42efa9195fd795e_1280.jpg",
+          "page": "https://pixabay.com/photos/summit-snow-mountain-peak-clouds-5645295/",
+          "author": "saraelison01",
+          "license": "Pixabay Content License",
+          "w": 2250,
+          "h": 4000,
+          "query": "clouds above mountains"
+        },
+        {
+          "provider": "pixabay",
+          "id": "2895077",
+          "url": "https://pixabay.com/get/gd7b49bc76bd0987ab82ba1e54c71d28d4171d60ea3e6f3652eb384cc4cd3e892a97056c9c2a0f265296071ccd92e6680b4f590ab155307c5feafc02ae86e360e_1280.jpg",
+          "page": "https://pixabay.com/photos/hoarfrost-cold-winter-frozen-frost-2895077/",
+          "author": "6617564",
+          "license": "Pixabay Content License",
+          "w": 4016,
+          "h": 6016,
+          "query": "misty valley"
+        },
+        {
+          "provider": "pixabay",
+          "id": "6724514",
+          "url": "https://pixabay.com/get/gf6886248ab4e8ab99fd61e992f9eb3ed5e0263af8adae698ee4e8341758f58e01166f40d23dbd581025dd2e165ffa7ede0184779519d9838fcd529352f630f30_1280.jpg",
+          "page": "https://pixabay.com/photos/waterfall-foggy-mountain-romania-6724514/",
+          "author": "alexman89",
+          "license": "Pixabay Content License",
+          "w": 4000,
+          "h": 6000,
+          "query": "misty valley"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "dusk",
+          "paper": "black",
+          "font": "Aref Ruqaa"
+        },
+        {
+          "layout": "full",
+          "grade": "dusk",
+          "paper": "black",
+          "font": "Amiri"
+        },
+        {
+          "layout": "split",
+          "grade": "dusk",
+          "paper": "black",
+          "font": "Amiri"
+        },
+        {
+          "layout": "full",
+          "grade": "dusk",
+          "paper": "black",
+          "font": "Aref Ruqaa"
+        }
+      ],
+      "bufferPostId": "6b2917ad30765c7d27f635d6",
       "status": "scheduled",
-      "createdAt": "2026-12-21T12:09:12.900Z"
+      "createdAt": "2026-12-21T12:12:29.710Z"
     }
   ]
 }
