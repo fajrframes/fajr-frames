@@ -87,6 +87,446 @@
       "bufferPostId": "6b290f72ef20f70279aa7639",
       "status": "scheduled",
       "createdAt": "2026-12-21T11:37:22.331Z"
+    },
+    {
+      "date": "2026-12-29",
+      "dueAt": "2026-12-29T18:00:00.000Z",
+      "theme": "dua",
+      "hook": "Short duas to keep on your phone",
+      "texts": [
+        "q37",
+        "q16",
+        "q47",
+        "q21"
+      ],
+      "title": "Short duas to keep on your phone",
+      "photos": [
+        {
+          "provider": "openverse",
+          "id": "a3febf51-5844-405a-a80d-158e95610759",
+          "url": "https://cdn.stocksnap.io/img-thumbs/960w/QE8YWIIKCW.jpg",
+          "page": "https://stocksnap.io/photo/nature-sky-QE8YWIIKCW",
+          "author": "Mink Mingle",
+          "license": "CC0 (stocksnap)",
+          "w": 3264,
+          "h": 4896,
+          "query": "night sky stars"
+        },
+        {
+          "provider": "openverse",
+          "id": "cc33899e-e612-4637-938d-611239c58763",
+          "url": "https://pd.w.org/2022/07/4062dedd25793221.82479662-1536x2048.jpg",
+          "page": "https://wordpress.org/photos/photo/4062dedd25/",
+          "author": "zareentasnim",
+          "license": "CC0 (wordpress)",
+          "w": 1536,
+          "h": 2048,
+          "query": "moon clouds night"
+        },
+        {
+          "provider": "openverse",
+          "id": "1f31fa65-8c29-4995-880d-3281fd19e8dd",
+          "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvd2s3MTQ2NDkyNS1pbWFnZS1rcHFuaDFzbC5qcGc.jpg",
+          "page": "https://www.rawpixel.com/image/3372276/free-photo-image-astronomy-cc0-creative-commons",
+          "author": "unknown",
+          "license": "CC0 (rawpixel)",
+          "w": 1348,
+          "h": 2048,
+          "query": "starry sky mountains"
+        },
+        {
+          "provider": "openverse",
+          "id": "7062fa63-56bd-421a-813c-b4db44ff7312",
+          "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcGc0MzA0LWltYWdlLWt3eXJyc3ZvLmpwZw.jpg",
+          "page": "https://www.rawpixel.com/image/5966005/aurora-borealis-stars",
+          "author": "unknown",
+          "license": "CC0 (rawpixel)",
+          "w": 3501,
+          "h": 5251,
+          "query": "starry sky mountains"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "inset",
+          "grade": "matte",
+          "paper": "sand",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "split",
+          "grade": "matte",
+          "paper": "sand",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "arch",
+          "grade": "matte",
+          "paper": "sand",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "sand",
+          "font": "Scheherazade New"
+        }
+      ],
+      "bufferPostId": "6b290fc2ef20f70279aa96c6",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T11:38:42.917Z"
+    },
+    {
+      "date": "2026-12-30",
+      "dueAt": "2026-12-30T18:00:00.000Z",
+      "theme": "names",
+      "hook": "4 Names of Allah, 4 lock screens",
+      "texts": [
+        "n09",
+        "n13",
+        "n21",
+        "n14"
+      ],
+      "title": "4 Names of Allah, 4 lock screens",
+      "photos": [
+        {
+          "provider": "openverse",
+          "id": "887723ab-d245-4c3a-ae40-13871296079c",
+          "url": "https://cdn.stocksnap.io/img-thumbs/960w/H2UTHFOQKR.jpg",
+          "page": "https://stocksnap.io/photo/tree-night-H2UTHFOQKR",
+          "author": "Free Nature Stock",
+          "license": "CC0 (stocksnap)",
+          "w": 3556,
+          "h": 5334,
+          "query": "starry sky"
+        },
+        {
+          "provider": "openverse",
+          "id": "7de489a1-e10a-45bf-acc3-98f61d8fddcb",
+          "url": "https://pd.w.org/2022/12/85863ad7fa6519e08.94077415-1536x2048.jpg",
+          "page": "https://wordpress.org/photos/photo/85863ad7fa/",
+          "author": "Aezaz Shekh",
+          "license": "CC0 (wordpress)",
+          "w": 1536,
+          "h": 2048,
+          "query": "clouds above mountains"
+        },
+        {
+          "provider": "openverse",
+          "id": "13279aa9-781d-4cfb-9416-73d536985bba",
+          "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxODg5ODUyLXdpa2ltZWRpYS1pbWFnZS1rb3drZGhiei5qcGc.jpg",
+          "page": "https://www.rawpixel.com/image/3291391/free-photo-image-abies-cc0-conifer",
+          "author": "unknown",
+          "license": "CC0 (rawpixel)",
+          "w": 3264,
+          "h": 4896,
+          "query": "clouds above mountains"
+        },
+        {
+          "provider": "openverse",
+          "id": "cdd881b1-8dec-4636-8894-d6b3b698f80e",
+          "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA4L2xyL21pYTgwOTUtaW1hZ2UuanBn.jpg",
+          "page": "https://www.rawpixel.com/image/7638842/image-background-clouds-art",
+          "author": "unknown",
+          "license": "CC0 (rawpixel)",
+          "w": 2295,
+          "h": 5288,
+          "query": "clouds above mountains"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "arch",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Amiri"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Amiri"
+        },
+        {
+          "layout": "split",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Amiri"
+        },
+        {
+          "layout": "inset",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Amiri"
+        }
+      ],
+      "bufferPostId": "6b290fcc0490cf80815fa777",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T11:38:52.492Z"
+    },
+    {
+      "date": "2026-12-31",
+      "dueAt": "2026-12-31T18:00:00.000Z",
+      "theme": "dhikr",
+      "hook": "Lock screens that remind you to say it",
+      "texts": [
+        "d03",
+        "q12",
+        "h01",
+        "d01"
+      ],
+      "title": "Lock screens that remind you to say it",
+      "photos": [
+        {
+          "provider": "openverse",
+          "id": "f215df26-0cd1-4d69-a630-622df14a2972",
+          "url": "https://cdn.stocksnap.io/img-thumbs/960w/HXENQ1XA3P.jpg",
+          "page": "https://stocksnap.io/photo/moody-forest-HXENQ1XA3P",
+          "author": "Tim Sullivan",
+          "license": "CC0 (stocksnap)",
+          "w": 2448,
+          "h": 3264,
+          "query": "misty forest"
+        },
+        {
+          "provider": "openverse",
+          "id": "1534d3c7-0491-4434-9a6e-f0e6dcdd7ee4",
+          "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA2L3Vwd2s2MTkwMDk4MS13aWtpbWVkaWEtaW1hZ2Uta293b3U1Mm8uanBn.jpg",
+          "page": "https://www.rawpixel.com/image/3299440/free-photo-image-moat-nature-architecture",
+          "author": "unknown",
+          "license": "CC0 (rawpixel)",
+          "w": 3648,
+          "h": 5472,
+          "query": "still water reflection"
+        },
+        {
+          "provider": "openverse",
+          "id": "5493fffa-a483-4d1d-a897-6e143c3a1929",
+          "url": "https://cdn.stocksnap.io/img-thumbs/960w/PUT17WIPJ6.jpg",
+          "page": "https://stocksnap.io/photo/pond-lake-PUT17WIPJ6",
+          "author": "Mike Moloney",
+          "license": "CC0 (stocksnap)",
+          "w": 2675,
+          "h": 3371,
+          "query": "still water reflection"
+        },
+        {
+          "provider": "openverse",
+          "id": "d200319f-cc2f-4208-b2f4-323754cc34ed",
+          "url": "https://cdn.stocksnap.io/img-thumbs/960w/Q2VEFNWVBS.jpg",
+          "page": "https://stocksnap.io/photo/nature-landscape-Q2VEFNWVBS",
+          "author": "Delfi de la Rua",
+          "license": "CC0 (stocksnap)",
+          "w": 2304,
+          "h": 3456,
+          "query": "still water reflection"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "arch",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Aref Ruqaa"
+        },
+        {
+          "layout": "split",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Amiri"
+        },
+        {
+          "layout": "inset",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        }
+      ],
+      "bufferPostId": "6b290fd430765c7d27f28f7c",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T11:39:00.898Z"
+    },
+    {
+      "date": "2027-01-01",
+      "dueAt": "2027-01-01T18:00:00.000Z",
+      "theme": "jumuah",
+      "hook": "Change your lock screen for Jumu'ah",
+      "texts": [
+        "d07",
+        "q38",
+        "q14",
+        "q49"
+      ],
+      "title": "Change your lock screen for Jumu'ah",
+      "photos": [
+        {
+          "provider": "openverse",
+          "id": "d724c029-c4f2-4b41-a82e-ae7cd3cc4087",
+          "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJtb3NxdWVfaXN0YW5idWxfdHVya2V5X2lzbGFtLWltYWdlLWt5YmQ2d2Z4LmpwZw.jpg",
+          "page": "https://www.rawpixel.com/image/6034952/photo-image-public-domain-free",
+          "author": "unknown",
+          "license": "CC0 (rawpixel)",
+          "w": 3959,
+          "h": 5938,
+          "query": "mosque architecture"
+        },
+        {
+          "provider": "openverse",
+          "id": "6afd9240-ccc5-439c-aa3f-814eac84bc52",
+          "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTAyL2xyL2dldHR5MTA0ZXA0LWltYWdlLmpwZw.jpg",
+          "page": "https://www.rawpixel.com/image/14248554/mosquee-es-sahgir-faubourg-meydan-damas-felix-bonfils",
+          "author": "thegetty",
+          "license": "CC0 (rawpixel)",
+          "w": 2648,
+          "h": 3440,
+          "query": "minaret sky"
+        },
+        {
+          "provider": "openverse",
+          "id": "82e8ce96-8872-4c3e-a94a-70924250c22c",
+          "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxODc4MjcwLXdpa2ltZWRpYS1pbWFnZS1rb3dwYmd1Zi5qcGc.jpg",
+          "page": "https://www.rawpixel.com/image/3300637/free-photo-image-mosque-alley-alleyway",
+          "author": "unknown",
+          "license": "CC0 (rawpixel)",
+          "w": 2834,
+          "h": 4251,
+          "query": "mosque architecture"
+        },
+        {
+          "provider": "openverse",
+          "id": "9f618b61-cd71-468a-a41e-830a9c677a09",
+          "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJtb3NxdWVfZG9tZV9pc2xhbWljX2hpc3RvcmljYWwtaW1hZ2Uta3ljZzZiZnMuanBn.jpg",
+          "page": "https://www.rawpixel.com/image/6055670/free-public-domain-cc0-photo",
+          "author": "unknown",
+          "license": "CC0 (rawpixel)",
+          "w": 3672,
+          "h": 4896,
+          "query": "mosque dome"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "inset",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "arch",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "split",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        }
+      ],
+      "bufferPostId": "6b290fe10490cf80815faffb",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T11:39:13.156Z"
+    },
+    {
+      "date": "2027-01-02",
+      "dueAt": "2027-01-02T18:00:00.000Z",
+      "theme": "tawakkul",
+      "hook": "For the plans you cannot control",
+      "texts": [
+        "q42",
+        "q25",
+        "q10",
+        "h03"
+      ],
+      "title": "For the plans you cannot control",
+      "photos": [
+        {
+          "provider": "openverse",
+          "id": "a226bba4-0890-460d-b45e-3300e0c2c3ab",
+          "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTEyL2xyL3VtZXN2a3ZzZ2syOTYtaW1hZ2UuanBn.jpg",
+          "page": "https://www.rawpixel.com/image/8897524/image-paper-watercolor-art",
+          "author": "unknown",
+          "license": "CC0 (rawpixel)",
+          "w": 3378,
+          "h": 5000,
+          "query": "road through mountains"
+        },
+        {
+          "provider": "openverse",
+          "id": "fd7ae9e6-abe3-46dd-bd93-46e22d6135d1",
+          "url": "https://cdn.stocksnap.io/img-thumbs/960w/NJDCFAEWTZ.jpg",
+          "page": "https://stocksnap.io/photo/sun-trees-NJDCFAEWTZ",
+          "author": "Mike Moloney",
+          "license": "CC0 (stocksnap)",
+          "w": 5248,
+          "h": 7638,
+          "query": "forest path light"
+        },
+        {
+          "provider": "openverse",
+          "id": "af6011ad-d829-461a-9fb6-6fa98844195e",
+          "url": "https://cdn.stocksnap.io/img-thumbs/960w/HL0VQWN85D.jpg",
+          "page": "https://stocksnap.io/photo/nature-landscape-HL0VQWN85D",
+          "author": "Lana Neiman",
+          "license": "CC0 (stocksnap)",
+          "w": 3680,
+          "h": 5535,
+          "query": "mountain peak clouds"
+        },
+        {
+          "provider": "openverse",
+          "id": "863d8d47-6fdc-451c-adf7-196ebf93dabb",
+          "url": "https://cdn.stocksnap.io/img-thumbs/960w/O3GDH2JJ5Y.jpg",
+          "page": "https://stocksnap.io/photo/nature-landscape-O3GDH2JJ5Y",
+          "author": "Filip%20Zrnzevi%u0107",
+          "license": "CC0 (stocksnap)",
+          "w": 3840,
+          "h": 5760,
+          "query": "mountain peak clouds"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "split",
+          "grade": "mono",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "arch",
+          "grade": "mono",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "mono",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "inset",
+          "grade": "mono",
+          "paper": "bone",
+          "font": "Scheherazade New"
+        }
+      ],
+      "bufferPostId": "6b290feaef20f70279aa9c91",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T11:39:22.865Z"
     }
   ]
 }
