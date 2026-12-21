@@ -2081,9 +2081,9 @@
       "deletedAt": "2026-12-21T12:06:55.284Z"
     },
     {
-      "date": "2026-12-28",
-      "slot": "07:00",
-      "dueAt": "2026-12-28T07:00:00.000Z",
+      "date": "2026-12-21",
+      "slot": "18:00",
+      "dueAt": "2026-12-21T18:00:00.000Z",
       "name": "2026-12-28_0700",
       "theme": "dhikr",
       "hook": "A reminder every time you pick up your phone",
@@ -2168,12 +2168,13 @@
       ],
       "bufferPostId": "6b29167f5697d6cc921579ad",
       "status": "scheduled",
-      "createdAt": "2026-12-21T12:07:27.855Z"
+      "createdAt": "2026-12-21T12:07:27.855Z",
+      "movedFrom": "2026-12-28T07:00:00.000Z"
     },
     {
-      "date": "2026-12-28",
-      "slot": "12:00",
-      "dueAt": "2026-12-28T12:00:00.000Z",
+      "date": "2026-12-22",
+      "slot": "07:00",
+      "dueAt": "2026-12-22T07:00:00.000Z",
       "name": "2026-12-28_1200",
       "theme": "hope",
       "hook": "For the hard week you are having",
@@ -2258,12 +2259,13 @@
       ],
       "bufferPostId": "6b29168d47258d916e254237",
       "status": "scheduled",
-      "createdAt": "2026-12-21T12:07:42.014Z"
+      "createdAt": "2026-12-21T12:07:42.014Z",
+      "movedFrom": "2026-12-28T12:00:00.000Z"
     },
     {
-      "date": "2026-12-28",
-      "slot": "18:00",
-      "dueAt": "2026-12-28T18:00:00.000Z",
+      "date": "2026-12-22",
+      "slot": "12:00",
+      "dueAt": "2026-12-22T12:00:00.000Z",
       "name": "2026-12-28_1800",
       "theme": "names",
       "hook": "Which Name of Allah do you need today?",
@@ -2348,12 +2350,13 @@
       ],
       "bufferPostId": "6b29169d757db72e6df89a1b",
       "status": "scheduled",
-      "createdAt": "2026-12-21T12:07:57.723Z"
+      "createdAt": "2026-12-21T12:07:57.723Z",
+      "movedFrom": "2026-12-28T18:00:00.000Z"
     },
     {
-      "date": "2026-12-29",
-      "slot": "07:00",
-      "dueAt": "2026-12-29T07:00:00.000Z",
+      "date": "2026-12-22",
+      "slot": "18:00",
+      "dueAt": "2026-12-22T18:00:00.000Z",
       "name": "2026-12-29_0700",
       "theme": "hope",
       "hook": "Lock screens for the days that feel heavy",
@@ -2438,12 +2441,13 @@
       ],
       "bufferPostId": "6b2916ab0490cf808162b3cc",
       "status": "scheduled",
-      "createdAt": "2026-12-21T12:08:11.982Z"
+      "createdAt": "2026-12-21T12:08:11.982Z",
+      "movedFrom": "2026-12-29T07:00:00.000Z"
     },
     {
-      "date": "2026-12-29",
-      "slot": "12:00",
-      "dueAt": "2026-12-29T12:00:00.000Z",
+      "date": "2026-12-23",
+      "slot": "07:00",
+      "dueAt": "2026-12-23T07:00:00.000Z",
       "name": "2026-12-29_1200",
       "theme": "dua",
       "hook": "Short duas to keep on your phone",
@@ -2528,12 +2532,13 @@
       ],
       "bufferPostId": "6b2916ba5697d6cc921593c4",
       "status": "scheduled",
-      "createdAt": "2026-12-21T12:08:27.068Z"
+      "createdAt": "2026-12-21T12:08:27.068Z",
+      "movedFrom": "2026-12-29T12:00:00.000Z"
     },
     {
-      "date": "2026-12-29",
-      "slot": "18:00",
-      "dueAt": "2026-12-29T18:00:00.000Z",
+      "date": "2026-12-23",
+      "slot": "12:00",
+      "dueAt": "2026-12-23T12:00:00.000Z",
       "name": "2026-12-29_1800",
       "theme": "tawakkul",
       "hook": "He is closer than you think",
@@ -2618,12 +2623,13 @@
       ],
       "bufferPostId": "6b2916cbef20f70279ad6c51",
       "status": "scheduled",
-      "createdAt": "2026-12-21T12:08:43.298Z"
+      "createdAt": "2026-12-21T12:08:43.298Z",
+      "movedFrom": "2026-12-29T18:00:00.000Z"
     },
     {
-      "date": "2026-12-30",
-      "slot": "07:00",
-      "dueAt": "2026-12-30T07:00:00.000Z",
+      "date": "2026-12-23",
+      "slot": "18:00",
+      "dueAt": "2026-12-23T18:00:00.000Z",
       "name": "2026-12-30_0700",
       "theme": "fajr",
       "hook": "Lock screens for the ones who wake up for Fajr",
@@ -2708,7 +2714,8 @@
       ],
       "bufferPostId": "6b2916da757db72e6df8aa64",
       "status": "scheduled",
-      "createdAt": "2026-12-21T12:08:58.789Z"
+      "createdAt": "2026-12-21T12:08:58.789Z",
+      "movedFrom": "2026-12-30T07:00:00.000Z"
     },
     {
       "date": "2026-12-30",
@@ -2802,9 +2809,9 @@
       "deletedAt": "2026-12-21T12:12:03.343Z"
     },
     {
-      "date": "2026-12-30",
-      "slot": "12:00",
-      "dueAt": "2026-12-30T12:00:00.000Z",
+      "date": "2026-12-24",
+      "slot": "07:00",
+      "dueAt": "2026-12-24T07:00:00.000Z",
       "name": "2026-12-30_1200",
       "theme": "names",
       "hook": "4 Names of Allah, 4 lock screens",
@@ -2889,7 +2896,8 @@
       ],
       "bufferPostId": "6b2917ad30765c7d27f635d6",
       "status": "scheduled",
-      "createdAt": "2026-12-21T12:12:29.710Z"
+      "createdAt": "2026-12-21T12:12:29.710Z",
+      "movedFrom": "2026-12-30T12:00:00.000Z"
     }
   ]
 }
