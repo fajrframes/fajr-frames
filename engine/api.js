@@ -286,6 +286,6 @@ window.FF = {
     else if (kind === 'name') c = nameSlide(D, arg.it, arg.part, arg.num);
     else if (kind === 'pair') c = pairSlide(D, { ...DEF, ...arg.d2 }, arg.text, arg.video);
     else { c = slideCanvas((arg && arg.w) || 1320, (arg && arg.h) || 2868); render(c.getContext('2d'), c.width, c.height, D, 'export'); }
-    return c.toDataURL('image/jpeg', q || 0.92);
+    return c.toDataURL('image/jpeg', q || 0.97);
   }
 };

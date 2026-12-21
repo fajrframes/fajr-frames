@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { log, shuffle } from './util.js';
+import { log, shuffle, p, readJson, writeJson } from './util.js';
 
 const norm = t => String(t || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ');
 const UA = 'fajr-frames/1.0 (+https://github.com/fajrframes/fajr-frames)';
@@ -62,14 +62,21 @@ async function download(c, dir) {
   return file;
 }
 
-/* Each search is made once per run and reused, to stay well inside the free rate limits. */
+/* Each search is made once per run and its results are kept for 24 hours (Pixabay asks API users to cache for 24 hours). */
 const cache = new Map();
+const CACHE_FILE = process.env.SEARCH_CACHE || p('data', 'search-cache.json');
+let disk = {};
+try { disk = readJson(CACHE_FILE); } catch (e) { disk = {}; }
+for (const k of Object.keys(disk)) if (!disk[k] || Date.now() - disk[k].t > 864e5) delete disk[k];
+export function saveSearchCache() { if (Object.keys(disk).length) writeJson(CACHE_FILE, disk); }
 async function search(pv, query, env, r, any) {
   const k = `${pv}:${any ? 'any:' : ''}${query}`;
+  if (!cache.has(k) && pv !== 'local' && disk[k]) cache.set(k, Promise.resolve(disk[k].list));
   if (!cache.has(k)) {
     cache.set(k, (pv === 'local' ? Promise.resolve(localDir(env.PHOTO_DIR))
       : pv === 'pixabay' ? pixabay(query, { key: env.PIXABAY_KEY, r, any })
-      : openverse(query, any)).catch(e => { cache.set(k, Promise.resolve([])); throw e; }));
+      : openverse(query, any)).then(list => { if (pv !== 'local' && list.length) disk[k] = { t: Date.now(), list }; return list; })
+      .catch(e => { cache.set(k, Promise.resolve([])); throw e; }));
   }
   return cache.get(k);
 }

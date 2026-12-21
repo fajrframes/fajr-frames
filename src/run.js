@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { p, readJson, writeJson, rngFrom, isoDay, addDays, longDate, hijri, log, weekday } from './util.js';
 import { themeFor, chooseTexts, chooseHook } from './plan.js';
-import { findPhoto } from './photos.js';
+import { findPhoto, saveSearchCache } from './photos.js';
 import { carouselLook, layoutPlan } from './art.js';
 import { openEngine, directDesign } from './render.js';
 import { buildCaption } from './captions.js';
@@ -536,6 +536,7 @@ async function main() {
 }
 
 function summary(done, failed) {
+  saveSearchCache();
   const lines = [`## Fajr Frames: ${live ? 'scheduled' : 'preview only'}`, ''];
   for (const x of done) lines.push(`- **${x.date} ${x.slot} UTC** ${x.kind} ${x.format} (${x.theme}): ${x.hook}${x.texts.length ? ` · texts ${x.texts.join(', ')}` : ''}${x.sound ? ` · sound ${x.sound.file}` : ''}`);
   for (const f of failed) lines.push(`- ❌ **${f.day}**: ${f.error}`);
