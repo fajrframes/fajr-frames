@@ -1,0 +1,28 @@
+{
+  "brand": "Fajr Frames",
+  "handle": "@fajrframes",
+  "phase": "audience",
+  "startDate": "2026-12-28",
+  "postTimeUTC": "18:00",
+  "daysAhead": 7,
+  "designsPerPost": 4,
+  "textCooldownDays": 18,
+  "hookCooldownDays": 21,
+  "photoProviders": ["pixabay", "openverse"],
+  "weekdayThemes": {
+    "Mon": "hope",
+    "Tue": "dua",
+    "Wed": "names",
+    "Thu": "dhikr",
+    "Fri": "jumuah",
+    "Sat": "tawakkul",
+    "Sun": "fajr"
+  },
+  "baseHashtags": ["#islamicwallpaper", "#lockscreen", "#muslimtiktok", "#islamicreminder"],
+  "notes": {
+    "phase": "audience = no shop yet (last slide says follow for more). Change to shop when the shop is open (last slide says link in bio).",
+    "postTimeUTC": "18:00 UTC is 19:00 in Germany in winter, 18:00 in the UK and 13:00 in New York.",
+    "daysAhead": "How many days are kept scheduled in Buffer. Buffer Free allows 10 scheduled posts per channel, so keep this at 9 or less.",
+    "startDate": "No post is scheduled before this date."
+  }
+}

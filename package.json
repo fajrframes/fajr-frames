@@ -1,0 +1,16 @@
+{
+  "name": "fajr-frames",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Daily Islamic lock-screen carousels for TikTok: plan, find photos, render, caption, schedule in Buffer.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/run.js",
+    "dry": "DRY_RUN=true node src/run.js",
+    "test": "node test/offline-test.js"
+  },
+  "dependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

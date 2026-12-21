@@ -1,0 +1,91 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { log, shuffle } from './util.js';
+
+const UA = 'fajr-frames/1.0 (+https://github.com/fajrframes/fajr-frames)';
+
+function blockedBy(words, text) {
+  const t = ` ${String(text || '').toLowerCase().replace(/[^a-z0-9\- ]+/g, ' ')} `;
+  return words.find(w => t.includes(` ${w} `));
+}
+
+/* Pixabay API: modest automated use is allowed. Photos are downloaded (no hotlinking) and credited in the log. */
+async function pixabay(query, { key, r }) {
+  const page = 1 + Math.floor(r() * 2);
+  const u = new URL('https://pixabay.com/api/');
+  Object.entries({ key, q: query, image_type: 'photo', orientation: 'vertical', safesearch: 'true', per_page: '60', order: 'popular', page: String(page), min_width: '900' })
+    .forEach(([k, v]) => u.searchParams.set(k, v));
+  const res = await fetch(u, { headers: { 'User-Agent': UA } });
+  if (!res.ok) throw new Error(`Pixabay ${res.status}: ${(await res.text()).slice(0, 200)}`);
+  const j = await res.json();
+  return (j.hits || []).map(h => ({
+    provider: 'pixabay', id: String(h.id), url: h.largeImageURL, page: h.pageURL,
+    author: h.user, license: 'Pixabay Content License', text: `${h.tags}`, w: h.imageWidth, h: h.imageHeight
+  }));
+}
+
+/* Openverse API: only public-domain (CC0 / Public Domain Mark) photographs are requested. */
+async function openverse(query) {
+  const u = new URL('https://api.openverse.org/v1/images/');
+  Object.entries({ q: query, license: 'cc0,pdm', category: 'photograph', aspect_ratio: 'tall', size: 'large', mature: 'false', page_size: '20' })
+    .forEach(([k, v]) => u.searchParams.set(k, v));
+  const res = await fetch(u, { headers: { 'User-Agent': UA } });
+  if (!res.ok) throw new Error(`Openverse ${res.status}: ${(await res.text()).slice(0, 200)}`);
+  const j = await res.json();
+  return (j.results || []).map(x => ({
+    provider: 'openverse', id: String(x.id), url: x.url, page: x.foreign_landing_url,
+    author: x.creator || 'unknown', license: `${String(x.license).toUpperCase()} (${x.source})`,
+    text: `${x.title || ''} ${(x.tags || []).map(t => t.name).join(' ')}`, w: x.width, h: x.height
+  }));
+}
+
+/* Offline test source: a folder of local photos. */
+function localDir(dir) {
+  return fs.readdirSync(dir).filter(f => /\.(jpe?g|png|webp)$/i.test(f)).map(f => ({
+    provider: 'local', id: f, file: path.join(dir, f), page: '', author: 'test', license: 'test only', text: f
+  }));
+}
+
+async function download(c, dir) {
+  fs.mkdirSync(dir, { recursive: true });
+  const ext = (c.url.match(/\.(jpe?g|png|webp)(\?|$)/i) || [, 'jpg'])[1].toLowerCase();
+  const file = path.join(dir, `${c.provider}-${c.id.replace(/[^a-zA-Z0-9_-]/g, '')}.${ext}`);
+  const res = await fetch(c.url, { headers: { 'User-Agent': UA }, redirect: 'follow' });
+  const type = res.headers.get('content-type') || '';
+  if (!res.ok || !type.startsWith('image/')) throw new Error(`download ${res.status} ${type}`);
+  const buf = Buffer.from(await res.arrayBuffer());
+  if (buf.length < 30000) throw new Error('image too small');
+  fs.writeFileSync(file, buf);
+  return file;
+}
+
+/* Finds one new photo for a theme. usedIds holds every photo already posted or picked this run. */
+export async function findPhoto({ queries, blocked, usedIds, env, cfg, r, dir }) {
+  const providers = env.PHOTO_DIR ? ['local'] : cfg.photoProviders.filter(pv => pv !== 'pixabay' || env.PIXABAY_KEY);
+  for (const query of shuffle(r, queries)) {
+    for (const pv of providers) {
+      let list;
+      try {
+        list = pv === 'local' ? localDir(env.PHOTO_DIR)
+          : pv === 'pixabay' ? await pixabay(query, { key: env.PIXABAY_KEY, r })
+          : await openverse(query);
+      } catch (e) { log(`  ${pv} search "${query}" failed: ${e.message}`); continue; }
+      const ok = list.filter(c => {
+        if (c.provider !== 'local' && usedIds.has(`${c.provider}:${c.id}`)) return false;
+        const hit = blockedBy(blocked, c.text);
+        if (hit) return false;
+        if (c.w && c.h && (c.h < c.w * 1.15 || Math.min(c.w, c.h) < 700)) return false;
+        return true;
+      });
+      for (const c of shuffle(r, ok).slice(0, 4)) {
+        try {
+          const file = c.file || await download(c, dir);
+          usedIds.add(`${c.provider}:${c.id}`);
+          const { text, ...meta } = c;
+          return { ...meta, file, query };
+        } catch (e) { log(`  skip ${c.provider} ${c.id}: ${e.message}`); }
+      }
+    }
+  }
+  throw new Error(`No usable photo found for queries: ${queries.join(', ')}`);
+}

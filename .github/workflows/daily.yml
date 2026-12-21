@@ -1,0 +1,60 @@
+name: Daily posts
+
+on:
+  schedule:
+    - cron: '23 5 * * *'   # every day at 05:23 UTC
+  workflow_dispatch:
+    inputs:
+      preview_only:
+        description: 'Preview only: make the images, post nothing'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-posts
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Make and schedule posts
+        env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_CHANNEL_ID: ${{ vars.BUFFER_CHANNEL_ID }}
+          DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.preview_only) && 'true' || 'false' }}
+        run: node src/run.js
+
+      - name: Save the list of scheduled posts
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain data/history.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/history.json
+            git commit -m "Scheduled posts $(date -u +%F)"
+            git push
+          fi
+
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: preview
+          path: |
+            out/
+            !out/photos/
+          retention-days: 7

@@ -1,0 +1,66 @@
+/* Small API that the pipeline calls from Node (through Playwright). */
+FONT_FILES.push(
+  ['Inter', 'inter-latin-500-normal.woff2', { weight: '500' }],
+  ['Inter', 'inter-latin-600-normal.woff2', { weight: '600' }]
+);
+
+function luma(ctx, x, y, w, h) {
+  x = Math.max(0, Math.floor(x)); y = Math.max(0, Math.floor(y));
+  w = Math.max(1, Math.floor(w)); h = Math.max(1, Math.floor(h));
+  const px = ctx.getImageData(x, y, w, h).data;
+  let s = 0, s2 = 0, n = 0;
+  for (let i = 0; i < px.length; i += 4) {
+    const v = (0.2126 * px[i] + 0.7152 * px[i + 1] + 0.0722 * px[i + 2]) / 255;
+    s += v; s2 += v * v; n++;
+  }
+  const m = s / n;
+  return { mean: m, std: Math.sqrt(Math.max(0, s2 / n - m * m)) };
+}
+
+window.FF = {
+  async init(opts) {
+    BANK = opts.bank;
+    byId = Object.fromEntries(BANK.map(b => [b.id, b]));
+    Object.assign(cfg, opts.cfg || {});
+    const res = await Promise.allSettled(FONT_FILES.map(([fam, file, desc]) =>
+      new FontFace(fam, `url(${FB}${file})`, desc).load().then(f => { document.fonts.add(f); return fam; })));
+    const failed = res.map((r, i) => r.status === 'rejected' ? FONT_FILES[i][1] : null).filter(Boolean);
+    fontsOK = failed.length === 0;
+    return { fontsOK, failed };
+  },
+  setCfg(c) { Object.assign(cfg, c); },
+  async addPhoto(id, url) {
+    const img = new Image();
+    img.src = url;
+    await img.decode();
+    photos.set(id, img);
+    return { w: img.naturalWidth, h: img.naturalHeight };
+  },
+  dropPhoto(id) { photos.delete(id); },
+  tcheck(d) { return tcheck({ ...DEF, ...d }); },
+  fontsFor(id) { return (byId[id] || {}).fonts || []; },
+
+  /* How readable will the text be? Measures the photo under the text block
+     and how big the Arabic ends up, on a phone-shaped canvas. */
+  legibility(d) {
+    const D = { ...DEF, ...d }, W = 330, H = 717;
+    const c = slideCanvas(W, H), ctx = c.getContext('2d');
+    render(ctx, W, H, { ...D, noText: true }, 'export');
+    const A = regions(W, H, D).text, Lo = layoutText(ctx, D, A);
+    const top = Math.max(H * 0.02, Math.min(Lo.top, H * 0.98 - Lo.h));
+    const band = luma(ctx, A.cx - A.boxW / 2, top, A.boxW, Lo.h);
+    return { onPhoto: !!A.onPhoto, mean: band.mean, std: band.std, arFs: Lo.blocks[0].fs / W, lines: Lo.blocks[0].lines.length };
+  },
+
+  /* kind: wall | mock | hook | cta | cover. Returns a JPEG data URL. */
+  slide(kind, d, arg, q) {
+    const D = { ...DEF, ...d };
+    let c;
+    if (kind === 'hook') c = hookSlide(D, arg);
+    else if (kind === 'mock') c = mockSlide(D, arg);
+    else if (kind === 'cta') c = ctaSlide(D, arg);
+    else if (kind === 'cover') c = coverImg(D);
+    else { c = slideCanvas((arg && arg.w) || 1320, (arg && arg.h) || 2868); render(c.getContext('2d'), c.width, c.height, D, 'export'); }
+    return c.toDataURL('image/jpeg', q || 0.92);
+  }
+};
