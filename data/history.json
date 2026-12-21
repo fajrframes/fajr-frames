@@ -3167,8 +3167,9 @@
         }
       ],
       "bufferPostId": "6b2939056368d570928cc5d7",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T14:34:46.055Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T14:34:46.055Z",
+      "deletedAt": "2026-12-21T20:40:26.075Z"
     },
     {
       "date": "2026-12-23",
@@ -3263,8 +3264,9 @@
         }
       ],
       "bufferPostId": "6b293920454f2bd7bd61ff7a",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T14:35:12.800Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T14:35:12.800Z",
+      "deletedAt": "2026-12-21T20:40:26.327Z"
     },
     {
       "date": "2026-12-23",
@@ -3463,8 +3465,9 @@
         }
       ],
       "bufferPostId": "6b293a6840ba2a4b39ef8430",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T14:40:40.230Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T14:40:40.230Z",
+      "deletedAt": "2026-12-21T20:40:26.578Z"
     },
     {
       "date": "2026-12-23",
@@ -3534,8 +3537,10 @@
         }
       ],
       "bufferPostId": "6b29747809c616b361aec368",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T18:48:24.442Z"
+      "status": "sent",
+      "createdAt": "2026-12-21T18:48:24.442Z",
+      "sentAt": "2026-12-21T20:01:45.822Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7721849850630835495"
     },
     {
       "date": "2026-12-22",
@@ -3634,8 +3639,9 @@
         }
       ],
       "bufferPostId": "6b29748c98a1fe2d5a70e722",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T18:48:45.106Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T18:48:45.106Z",
+      "deletedAt": "2026-12-21T20:40:26.892Z"
     },
     {
       "date": "2026-12-22",
@@ -3736,8 +3742,9 @@
         }
       ],
       "bufferPostId": "6b2974a5e9080671967039ce",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T18:49:09.424Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T18:49:09.424Z",
+      "deletedAt": "2026-12-21T20:40:27.235Z"
     },
     {
       "date": "2026-12-23",
@@ -3773,8 +3780,9 @@
         }
       ],
       "bufferPostId": "6b2974b23a7452f35c546687",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T18:49:22.644Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T18:49:22.644Z",
+      "deletedAt": "2026-12-21T20:40:27.579Z"
     },
     {
       "date": "2026-12-23",
@@ -3812,8 +3820,464 @@
         }
       ],
       "bufferPostId": "6b2974be90c82cff0321e9e0",
+      "status": "deleted",
+      "createdAt": "2026-12-21T18:49:34.317Z",
+      "deletedAt": "2026-12-21T20:40:27.803Z"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "07:00",
+      "dueAt": "2026-12-22T07:00:00.000Z",
+      "name": "2026-12-22_0700",
+      "kind": "wallpaper",
+      "theme": "dua",
+      "hook": "Short duas to keep on your phone",
+      "texts": [
+        "q03",
+        "q47",
+        "q72",
+        "q15"
+      ],
+      "title": "Short duas to keep on your phone",
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "duo",
+          "paper": "olive",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "duo",
+          "paper": "olive",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "duo",
+          "paper": "olive",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "duo",
+          "paper": "olive",
+          "font": "Amiri Quran"
+        }
+      ],
+      "format": "slideshow",
+      "sound": {
+        "file": "birds-openverse-f09b3b23ba72.m4a",
+        "kind": "birds",
+        "title": "DeepWoodsBirdApril142012.wav",
+        "author": "kvgarlic",
+        "license": "CC0",
+        "page": "https://freesound.org/people/kvgarlic/sounds/151598"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "8033188",
+          "url": "https://pixabay.com/get/ged3c5c4cc7032c283061fb2eef625aa4c916fa959973b0a64a9d44aa0505f76e3e48bf10e2804c52e8f709895187240861975d0fe1f018c3903d2c6329acba81_1280.jpg",
+          "page": "https://pixabay.com/photos/milky-way-starry-sky-night-bridge-8033188/",
+          "author": "EvgeniT",
+          "license": "Pixabay Content License",
+          "w": 4016,
+          "h": 6016,
+          "query": "night sky stars"
+        },
+        {
+          "provider": "pixabay",
+          "id": "7792248",
+          "url": "https://pixabay.com/get/gbb69b9978742d8508db6609e55184d1045ebefbb46389bd318bec24a7e125b4160c8a3c088e13323511f905c62240b4a03e76034463d06ed61812232b975d211_1280.jpg",
+          "page": "https://pixabay.com/photos/coffee-rain-window-hot-coffee-7792248/",
+          "author": "dauosshop",
+          "license": "Pixabay Content License",
+          "w": 2048,
+          "h": 3072,
+          "query": "window light"
+        },
+        {
+          "provider": "pixabay",
+          "id": "4961709",
+          "url": "https://pixabay.com/get/g94544541a43c767421bbaad81e922a089abfb5f05bc2d90983f473ee46f11e879be93b1efccd7f8d889375a0400a86d5abfcdc0e7abf322f627c1b7733e8929d_1280.jpg",
+          "page": "https://pixabay.com/photos/italy-karersee-lago-di-carezza-4961709/",
+          "author": "KevinSchmid",
+          "license": "Pixabay Content License",
+          "w": 4000,
+          "h": 6000,
+          "query": "starry sky mountains"
+        },
+        {
+          "provider": "pixabay",
+          "id": "1263436",
+          "url": "https://pixabay.com/get/g2390a7ad0280d467e3d2930e418f9135b60eac244c24cb1dbad00ad3054e5c3ff959f2c2abe45ea3093d71c62472c59ed846710fe11628d5bd97142b60963248_1280.jpg",
+          "page": "https://pixabay.com/photos/landscape-sea-night-sky-winter-fog-1263436/",
+          "author": "Amely",
+          "license": "Pixabay Content License",
+          "w": 3000,
+          "h": 4000,
+          "query": "night sky stars"
+        }
+      ],
+      "bufferPostId": "6b298edf4e287f72e3d4e31a",
       "status": "scheduled",
-      "createdAt": "2026-12-21T18:49:34.317Z"
+      "createdAt": "2026-12-21T20:41:03.889Z"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "12:00",
+      "dueAt": "2026-12-22T12:00:00.000Z",
+      "name": "2026-12-22_1200",
+      "kind": "site",
+      "siteId": "qutbminar",
+      "quiz": false,
+      "theme": "site:qutbminar",
+      "hook": "The tallest brick minaret in the world",
+      "texts": [],
+      "title": "The tallest brick minaret in the world",
+      "format": "slideshow",
+      "sound": {
+        "file": "night-openverse-79d19409709c.m4a",
+        "kind": "night",
+        "title": "180808 Crickets night insects details busy chorus NOTL.mp3",
+        "author": "TRP",
+        "license": "CC0",
+        "page": "https://freesound.org/people/TRP/sounds/571078"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "4946014",
+          "url": "https://pixabay.com/get/g1ab7d9fc71d77ef1dd5044bdca2ebe9892be5be4167eac15df9d3cd7b332fb4a587088f45068a25927840593a6cd142cca4a36b4831f5a057fab2a6d6c13a2a8_1280.jpg",
+          "page": "https://pixabay.com/photos/qutab-minar-delhi-india-carved-4946014/",
+          "author": "BeAligned",
+          "license": "Pixabay Content License",
+          "w": 4000,
+          "h": 6000,
+          "query": "qutb minar delhi"
+        }
+      ],
+      "bufferPostId": "6b298ef21730e5eff859c280",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T20:41:22.538Z"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "20:00",
+      "dueAt": "2026-12-22T20:00:00.000Z",
+      "name": "2026-12-22_2000",
+      "kind": "reflect",
+      "theme": "sabr",
+      "hook": "Pause and reflect",
+      "texts": [
+        "q57"
+      ],
+      "title": "Pause and reflect 🤍",
+      "format": "slideshow",
+      "sound": {
+        "file": "rain-openverse-ad4d6958a34f.m4a",
+        "kind": "rain",
+        "title": "rain.wav",
+        "author": "sagetyrtle",
+        "license": "CC0",
+        "page": "https://freesound.org/people/sagetyrtle/sounds/87781"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "10359150",
+          "url": "https://pixabay.com/get/g8c3230409b626a2b0219cb43bd40095999da73b1281393c4eea55484134c74a497f6e0e9c605ee599f09b181173af4d566d1c3067a032e4b9579f92efc6c8e2e_1280.jpg",
+          "page": "https://pixabay.com/photos/snow-covered-lake-mountain-reflection-10359150/",
+          "author": "ahmetyuksek",
+          "license": "Pixabay Content License",
+          "w": 5197,
+          "h": 7791,
+          "query": "mountain lake"
+        }
+      ],
+      "bufferPostId": "6b298f0ab3e9514a6a5c3541",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T20:41:46.898Z"
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "07:00",
+      "dueAt": "2026-12-23T07:00:00.000Z",
+      "name": "2026-12-23_0700",
+      "kind": "wallpaper",
+      "variant": "pair",
+      "theme": "names",
+      "hook": "Left or right?",
+      "texts": [
+        "n23",
+        "n111"
+      ],
+      "title": "Left or right? Both are free to save",
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "inset",
+          "grade": "warm",
+          "paper": "bone",
+          "font": "Amiri"
+        }
+      ],
+      "format": "slideshow",
+      "sound": {
+        "file": "birds-openverse-f09b3b23ba72.m4a",
+        "kind": "birds",
+        "title": "DeepWoodsBirdApril142012.wav",
+        "author": "kvgarlic",
+        "license": "CC0",
+        "page": "https://freesound.org/people/kvgarlic/sounds/151598"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "1580928",
+          "url": "https://pixabay.com/get/ga338aae6282685daa7d1f6832382265e3e7787923d71651b1303de85dc6b1cd76f719a9fc0d963624ce639ea0828165902563a134763577201b1a4e9d201f465_1280.jpg",
+          "page": "https://pixabay.com/photos/sand-desert-dune-jordan-1580928/",
+          "author": "dannyschorsch",
+          "license": "Pixabay Content License",
+          "w": 1871,
+          "h": 2573,
+          "query": "desert dunes sunset"
+        },
+        {
+          "provider": "pixabay",
+          "id": "66380",
+          "url": "https://pixabay.com/get/gd56a81c8852d602a3a2e84ad1287e3c45d42f6ddfa57e38f1e9fb43d49b99a63b09f0e25d02183068e4f78ea3a88b1cc_1280.jpg",
+          "page": "https://pixabay.com/photos/heaven-earth-see-sea-cloud-clouds-66380/",
+          "author": "xuuxuu",
+          "license": "Pixabay Content License",
+          "w": 3264,
+          "h": 4912,
+          "query": "clouds above mountains"
+        }
+      ],
+      "bufferPostId": "6b298f1d451c73fc33634ca6",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T20:42:05.709Z"
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "12:00",
+      "dueAt": "2026-12-23T12:00:00.000Z",
+      "name": "2026-12-23_1200",
+      "kind": "site",
+      "siteId": "sultansg",
+      "quiz": true,
+      "theme": "site:sultansg",
+      "hook": "Where is this?",
+      "texts": [],
+      "title": "Domes decorated with glass bottles",
+      "format": "slideshow",
+      "sound": {
+        "file": "rain-openverse-db7935965bbd.m4a",
+        "kind": "rain",
+        "title": "Gentle Rain on leaves, babbling stream & Birds (Loopable)",
+        "author": "thinkingfish",
+        "license": "CC0",
+        "page": "https://freesound.org/people/thinkingfish/sounds/693699"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "2463786",
+          "url": "https://pixabay.com/get/gbbf94bcd1e38ef7ffaff58d3446ffc55453559917561d988534b2047839aaa98a9f3044b5336180e1e58e5d474468e1313f027c6f3f1b3d0fea417db4ae0c9ad_1280.jpg",
+          "page": "https://pixabay.com/photos/singapore-sultan-mosque-2463786/",
+          "author": "ScribblingGeek",
+          "license": "Pixabay Content License",
+          "w": 5312,
+          "h": 2988,
+          "query": "masjid sultan"
+        }
+      ],
+      "bufferPostId": "6b298f34b3e9514a6a5c3f71",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T20:42:28.427Z"
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "18:00",
+      "dueAt": "2026-12-23T18:00:00.000Z",
+      "name": "2026-12-23_1800",
+      "kind": "word",
+      "wordId": "batil",
+      "theme": "word:batil",
+      "hook": "The opposite of truth in Arabic",
+      "texts": [],
+      "title": "The opposite of truth in Arabic",
+      "format": "slideshow",
+      "sound": {
+        "file": "wind-openverse-dedc667c407c.m4a",
+        "kind": "wind",
+        "title": "Noise of wind in tree foliage.",
+        "author": "urupin",
+        "license": "CC0",
+        "page": "https://freesound.org/people/urupin/sounds/381717"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "4631115",
+          "url": "https://pixabay.com/get/gd3ce22047dffb17351f474a978c59719f6558a7d3267c0f2f6f8621b46874f03d195bf7ddf4a71e718024868e323c018f50779b7b155f43b4c8140802ad6e78e_1280.jpg",
+          "page": "https://pixabay.com/photos/forest-hagertal-nature-tyrol-4631115/",
+          "author": "TF3000",
+          "license": "Pixabay Content License",
+          "w": 3486,
+          "h": 5116,
+          "query": "light through forest"
+        }
+      ],
+      "bufferPostId": "6b298f484e287f72e3d4fd93",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T20:42:49.443Z"
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "20:00",
+      "dueAt": "2026-12-23T20:00:00.000Z",
+      "name": "2026-12-23_2000",
+      "kind": "name",
+      "nameId": "n01",
+      "theme": "names",
+      "hook": "Name 2 of 99",
+      "texts": [
+        "n01"
+      ],
+      "title": "Name 2 of 99: Ar-Rahman",
+      "format": "slideshow",
+      "sound": {
+        "file": "night-openverse-79d19409709c.m4a",
+        "kind": "night",
+        "title": "180808 Crickets night insects details busy chorus NOTL.mp3",
+        "author": "TRP",
+        "license": "CC0",
+        "page": "https://freesound.org/people/TRP/sounds/571078"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "258143",
+          "url": "https://pixabay.com/get/g0cc592b3a521c3406dac836c5118ffd03d1104a0d1349d3c5fb110f727a6fa4b728a6d69a3e0a4e01bff72a50f470a808674e07830d04ea347404f4611315632_1280.jpg",
+          "page": "https://pixabay.com/photos/sun-stars-white-lights-sunny-258143/",
+          "author": "mok980",
+          "license": "Pixabay Content License",
+          "w": 2448,
+          "h": 3264,
+          "query": "clouds above mountains"
+        }
+      ],
+      "bufferPostId": "6b298f5c1730e5eff859ec8b",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T20:43:08.434Z"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "07:00",
+      "dueAt": "2026-12-24T07:00:00.000Z",
+      "name": "2026-12-24_0700",
+      "kind": "wallpaper",
+      "theme": "sacred",
+      "hook": "Lock screens from the blessed months",
+      "texts": [
+        "q35",
+        "q33",
+        "q120",
+        "h02"
+      ],
+      "title": "Lock screens from the blessed months",
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Aref Ruqaa"
+        }
+      ],
+      "format": "slideshow",
+      "sound": {
+        "file": "birds-openverse-86bcdd337728.m4a",
+        "kind": "birds",
+        "title": "Birds-near home 1.wav",
+        "author": "gurek",
+        "license": "CC0",
+        "page": "https://freesound.org/people/gurek/sounds/433001"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "5235537",
+          "url": "https://pixabay.com/get/gb5c3069614ce7adca5178fbef5a9c0699cc69af0c635744bc10a5847599fbcb3eb01814273ad0770440892093192b7b2c885cbc92570fa9f7b77a52ed4e6fafe_1280.jpg",
+          "page": "https://pixabay.com/photos/lantern-hoian-light-travel-culture-5235537/",
+          "author": "thuanvo",
+          "license": "Pixabay Content License",
+          "w": 4000,
+          "h": 6000,
+          "query": "mosque night"
+        },
+        {
+          "provider": "pixabay",
+          "id": "4907667",
+          "url": "https://pixabay.com/get/ge5c42caf5e0f12a5bd2852a4cb93fbf92eef171ff443fce7af9c949eec5cbeab75db2d6ea54f6cb2b98026d66935e7f43d0a2905a4e2676f73d3dac0b7ca9d88_1280.jpg",
+          "page": "https://pixabay.com/photos/sedona-rocks-vortex-energy-4907667/",
+          "author": "urbancowboy",
+          "license": "Pixabay Content License",
+          "w": 2558,
+          "h": 4032,
+          "query": "desert sunrise"
+        },
+        {
+          "provider": "pixabay",
+          "id": "2592859",
+          "url": "https://pixabay.com/get/g53c8dd9632398ac8b254c07fca208553fd4bde491dfc0cd743b8c598cb6c6e7e9f96ab3b1be7b1b5ca5254e36166539d02b6467634120cf0ad7ed42106914808_1280.jpg",
+          "page": "https://pixabay.com/photos/bokeh-lights-wet-gutter-2592859/",
+          "author": "StockSnap",
+          "license": "Pixabay Content License",
+          "w": 3980,
+          "h": 4975,
+          "query": "mosque night"
+        },
+        {
+          "provider": "pixabay",
+          "id": "4417762",
+          "url": "https://pixabay.com/get/geafbe0e0b667e0f50d228b5adc17501fab63627552aed86c04f6d7d5aa4640347903dd8b12fe8d2df71c5b0af010719c17a6f1c8c1c9cba895898851ced1d885_1280.jpg",
+          "page": "https://pixabay.com/photos/night-dark-galaxy-sea-coast-4417762/",
+          "author": "EvgeniT",
+          "license": "Pixabay Content License",
+          "w": 2000,
+          "h": 3000,
+          "query": "night sky stars"
+        }
+      ],
+      "bufferPostId": "6b298f7c6a1f2eb712039263",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T20:43:40.315Z"
     }
   ]
 }
