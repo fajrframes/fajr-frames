@@ -190,6 +190,9 @@
     "buddha", "buddhist", "temple", "hindu", "diwali", "pagoda", "shrine", "statue", "sculpture", "idol", "synagogue", "hanukkah", "zodiac", "tarot", "horoscope",
     "wine", "beer", "alcohol", "cocktail", "champagne", "whiskey", "vodka", "bar", "pub", "cigarette", "smoking", "casino", "pork", "bacon",
     "sexy", "bikini", "lingerie", "nude", "halloween", "skull", "tattoo", "valentine", "party", "nightclub", "guitar", "piano", "drum",
-    "ai generated", "ai-generated", "generated", "midjourney", "stable diffusion", "dall-e", "artificial intelligence", "digital art", "illustration", "render", "3d", "cgi", "fantasy"
+    "ai generated", "ai-generated", "generated", "midjourney", "stable diffusion", "dall-e", "artificial intelligence", "digital art", "illustration", "render", "3d", "cgi", "fantasy",
+    "ship", "warship", "military", "navy", "army", "soldier", "weapon", "gun", "war", "tank", "police", "flag",
+    "fishing", "fisherman", "angler", "hiker", "hiking", "traveler", "traveller", "tourist", "backpacker", "silhouette", "walking", "standing",
+    "cemetery", "grave", "tomb", "cannabis", "marijuana", "drugs"
   ]
 }

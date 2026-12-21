@@ -13,8 +13,10 @@ function blockedBy(words, text) {
 async function pixabay(query, { key, r }) {
   const page = 1 + Math.floor(r() * 2);
   const u = new URL('https://pixabay.com/api/');
-  Object.entries({ key, q: query, image_type: 'photo', orientation: 'vertical', safesearch: 'true', per_page: '60', order: 'popular', page: String(page), min_width: '900' })
-    .forEach(([k, v]) => u.searchParams.set(k, v));
+  const category = /mosque|minaret|islamic|architecture|courtyard|dome/i.test(query) ? 'buildings'
+    : /lantern|dates|candle|window/i.test(query) ? '' : 'nature';
+  Object.entries({ key, q: query, image_type: 'photo', orientation: 'vertical', safesearch: 'true', per_page: '60', order: 'popular', page: String(page), min_width: '900', category })
+    .forEach(([k, v]) => { if (v) u.searchParams.set(k, v); });
   const res = await fetch(u, { headers: { 'User-Agent': UA } });
   if (!res.ok) throw new Error(`Pixabay ${res.status}: ${(await res.text()).slice(0, 200)}`);
   const j = await res.json();

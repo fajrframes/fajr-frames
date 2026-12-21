@@ -49,6 +49,7 @@ export async function openEngine({ bank, cfg, env }) {
       return page.evaluate(([i, u]) => window.FF.addPhoto(i, u), [id, `${HOST}/photos/${encodeURIComponent(id)}`]);
     },
     dropPhoto: id => page.evaluate(i => window.FF.dropPhoto(i), id),
+    pixels: async (id, size) => new Uint8Array(Buffer.from(await page.evaluate(([i, s]) => window.FF.pixels(i, s), [id, size]), 'base64')),
     async sheet(files, h = 480) {
       const urls = files.map((f, i) => { const id = `sheet-${Date.now()}-${i}${path.extname(f)}`; photoFiles.set(id, f); return `${HOST}/photos/${encodeURIComponent(id)}`; });
       return toBuf(await page.evaluate(([u, hh]) => window.FF.sheet(u, hh), [urls, h]));

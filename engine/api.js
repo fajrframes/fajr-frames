@@ -37,6 +37,19 @@ window.FF = {
     return { w: img.naturalWidth, h: img.naturalHeight };
   },
   dropPhoto(id) { photos.delete(id); },
+  /* The photo letterboxed into a square (grey 114 padding, top-left), as RGB bytes in base64, for the object detector. */
+  pixels(id, S) {
+    const img = photos.get(id), c = slideCanvas(S, S), g = c.getContext('2d', { willReadFrequently: true });
+    g.fillStyle = 'rgb(114,114,114)'; g.fillRect(0, 0, S, S);
+    const r = Math.min(S / img.naturalWidth, S / img.naturalHeight);
+    g.imageSmoothingQuality = 'high';
+    g.drawImage(img, 0, 0, Math.round(img.naturalWidth * r), Math.round(img.naturalHeight * r));
+    const d = g.getImageData(0, 0, S, S).data, out = new Uint8Array(S * S * 3);
+    for (let i = 0, j = 0; i < d.length; i += 4) { out[j++] = d[i]; out[j++] = d[i + 1]; out[j++] = d[i + 2]; }
+    let bin = '';
+    for (let i = 0; i < out.length; i += 0x8000) bin += String.fromCharCode.apply(null, out.subarray(i, i + 0x8000));
+    return btoa(bin);
+  },
   tcheck(d) { return tcheck({ ...DEF, ...d }); },
   fontsFor(id) { return (byId[id] || {}).fonts || []; },
 

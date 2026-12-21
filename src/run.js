@@ -9,6 +9,7 @@ import { carouselLook, layoutPlan } from './art.js';
 import { openEngine, directDesign } from './render.js';
 import { buildCaption } from './captions.js';
 import { BufferClient } from './buffer.js';
+import { detect, INPUT } from './detect.js';
 
 const env = process.env;
 const cfg = readJson(p('config.json'));
@@ -47,6 +48,20 @@ const lastFramed = () => {
   return null;
 };
 
+/* A new photo with no person or animal in it (checked by the object detector, not only by tags). */
+async function cleanPhoto(engine, theme, usedPhotoIds, r) {
+  for (let k = 0; k < 10; k++) {
+    const photo = await findPhoto({ queries: theme.photos, blocked: themes.blockedPhotoWords, usedIds: usedPhotoIds, env, cfg, r, dir: path.join(OUT, 'photos') });
+    const photoId = `${photo.provider}-${photo.id}`;
+    const size = await engine.addPhoto(photoId, photo.file);
+    const found = await detect(await engine.pixels(photoId, INPUT));
+    if (!found.length) return { photo, photoId, size };
+    log(`  rejected ${photo.provider} ${photo.id}: ${found.map(f => `${f.label} ${f.score}`).join(', ')}`);
+    await engine.dropPhoto(photoId);
+  }
+  throw new Error('No photo without people or animals found for this theme');
+}
+
 async function makePost(engine, slot, usedPhotoIds) {
   const { day, dueAt } = slot;
   const r = rngFrom(`${dueAt}:${history.posts.length}`);
@@ -68,9 +83,7 @@ async function makePost(engine, slot, usedPhotoIds) {
     /* A full-photo design needs a photo that stays readable behind the Arabic: up to 3 photos are tried. */
     let pickd = null;
     for (let attempt = 0; attempt < (plan[i] === 'full' ? 3 : 1); attempt++) {
-      const photo = await findPhoto({ queries: theme.photos, blocked: themes.blockedPhotoWords, usedIds: usedPhotoIds, env, cfg, r, dir: path.join(OUT, 'photos') });
-      const photoId = `${photo.provider}-${photo.id}`;
-      const size = await engine.addPhoto(photoId, photo.file);
+      const { photo, photoId, size } = await cleanPhoto(engine, theme, usedPhotoIds, r);
       const best = await directDesign(engine, r, { item: items[i], photoId, look, layouts: [plan[i]] });
       if (!pickd || best.score > pickd.best.score) pickd = { photo, size, best };
       if (best.ok) break;
