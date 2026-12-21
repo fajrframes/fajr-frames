@@ -42,8 +42,7 @@
     "nabawai",
     "prophet's mosque",
     "prophets mosque",
-    "medina",
-    "madinah"
+    "masjid an nabawi"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Prophet%27s_Mosque",
@@ -90,10 +89,9 @@
    ],
    "names": [
     "hira",
-    "nour",
-    "noor",
     "jabal al-nour",
-    "jabal nur"
+    "jabal nur",
+    "jabal al nour"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Jabal_al-Nour",
@@ -116,9 +114,7 @@
    ],
    "names": [
     "arafat",
-    "arafah",
-    "rahmah",
-    "rahma"
+    "arafah"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Farewell_Sermon",
@@ -140,7 +136,7 @@
     "great mosque kairouan"
    ],
    "names": [
-    "kairouan",
+    "kairouan+mosque",
     "uqba",
     "okba"
    ],
@@ -305,8 +301,8 @@
     "sheikh zayed grand mosque"
    ],
    "names": [
-    "zayed",
-    "sheikh zayed"
+    "sheikh zayed",
+    "zayed+mosque"
    ],
    "sources": [
     "https://gulfnews.com/uae/a-look-inside-the-sheikh-zayed-grand-mosque-before-donald-trumps-visit-to-the-uae-1.500127048",
@@ -328,8 +324,7 @@
    ],
    "names": [
     "hassan ii",
-    "hassan 2",
-    "hassan"
+    "hassan 2"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Hassan_II_Mosque",
@@ -350,7 +345,8 @@
     "faisal mosque islamabad"
    ],
    "names": [
-    "faisal"
+    "faisal mosque",
+    "faisal masjid"
    ],
    "sources": [
     "https://arabnews.com/node/1453571",
@@ -395,8 +391,8 @@
    "names": [
     "djazair",
     "djazaïr",
-    "algiers mosque",
-    "great mosque of algiers"
+    "great mosque of algiers",
+    "algiers+mosque"
    ],
    "sources": [
     "https://www.aljazeera.com/news/2024/2/26/algeria-inaugurates-worlds-third-largest-mosque-ahead-of-ramadan",
@@ -441,7 +437,7 @@
    ],
    "names": [
     "crystal mosque",
-    "kristal"
+    "masjid kristal"
    ],
    "sources": [
     "https://malaysia.travel/explore/taman-tamadun-islam",
@@ -462,8 +458,9 @@
     "putrajaya mosque"
    ],
    "names": [
-    "putra",
-    "putrajaya"
+    "putra mosque",
+    "masjid putra",
+    "pink mosque"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Putra_Mosque",
@@ -484,8 +481,7 @@
     "grand mosque muscat"
    ],
    "names": [
-    "qaboos",
-    "muscat"
+    "qaboos"
    ],
    "sources": [
     "https://www.cia.gov/the-world-factbook/about/archives/2024/countries/oman/images",
@@ -552,9 +548,9 @@
     "fateh mosque bahrain"
    ],
    "names": [
-    "fateh",
+    "al fateh",
     "al-fateh",
-    "fatih"
+    "fateh mosque"
    ],
    "sources": [
     "https://culture.gov.bh:443/en/visitingbahrain/CulturalTourism/Destinations/Name,10534,en.php",
@@ -639,8 +635,8 @@
     "alabaster mosque"
    ],
    "names": [
-    "muhammad ali",
-    "mohamed ali",
+    "muhammad ali+mosque",
+    "mohamed ali+mosque",
     "alabaster"
    ],
    "sources": [
@@ -661,9 +657,9 @@
     "cordoba mosque arches"
    ],
    "names": [
-    "cordoba",
-    "córdoba",
-    "mezquita"
+    "mezquita",
+    "cordoba+mosque",
+    "córdoba+mosque"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Mosque%E2%80%93Cathedral_of_C%C3%B3rdoba"
@@ -810,8 +806,7 @@
    ],
    "names": [
     "djinguereber",
-    "djingareyber",
-    "timbuktu"
+    "djingareyber"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Djinguereber_Mosque"
@@ -831,9 +826,9 @@
     "sultan ahmed mosque"
    ],
    "names": [
-    "blue mosque",
+    "sultanahmet",
     "sultan ahmed",
-    "sultanahmet"
+    "blue mosque+istanbul"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Sultan_Ahmed_Mosque"
@@ -896,9 +891,9 @@
     "yesil camii bursa"
    ],
    "names": [
-    "green mosque",
     "yesil cami",
-    "yeşil cami"
+    "yeşil cami",
+    "green mosque+bursa"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Green_Mosque,_Bursa"
@@ -918,7 +913,7 @@
     "ulu cami bursa"
    ],
    "names": [
-    "ulu cami",
+    "ulu cami+bursa",
     "grand mosque of bursa",
     "bursa grand mosque"
    ],
@@ -981,8 +976,7 @@
     "jama masjid"
    ],
    "names": [
-    "jama masjid",
-    "jama masjid delhi"
+    "jama masjid+delhi"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Jama_Masjid,_Delhi"
@@ -1044,9 +1038,7 @@
     "samarkand madrasa"
    ],
    "names": [
-    "registan",
-    "samarkand",
-    "ulugh beg"
+    "registan"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Registan"
@@ -1179,8 +1171,7 @@
    "names": [
     "sixty dome",
     "shat gombuj",
-    "shait gumbad",
-    "bagerhat"
+    "shait gumbad"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Sixty_Dome_Mosque"
@@ -1243,7 +1234,6 @@
     "woking mosque"
    ],
    "names": [
-    "woking",
     "shah jahan mosque"
    ],
    "sources": [
@@ -1265,8 +1255,7 @@
    ],
    "names": [
     "baiturrahman",
-    "baiturahman",
-    "banda aceh"
+    "baiturahman"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Baiturrahman_Grand_Mosque"
@@ -1286,7 +1275,8 @@
     "masjid agung demak"
    ],
    "names": [
-    "demak"
+    "masjid agung demak",
+    "demak+mosque"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Great_Mosque_of_Demak"
@@ -1306,9 +1296,8 @@
     "xian mosque"
    ],
    "names": [
-    "xi'an",
-    "xian",
-    "great mosque of xi"
+    "great mosque+xian",
+    "great mosque+xi'an"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Great_Mosque_of_Xi%27an"
@@ -1328,7 +1317,7 @@
     "sousse mosque"
    ],
    "names": [
-    "sousse"
+    "sousse+mosque"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Great_Mosque_of_Sousse"
@@ -1348,7 +1337,7 @@
     "tlemcen mosque"
    ],
    "names": [
-    "tlemcen"
+    "tlemcen+mosque"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Great_Mosque_of_Tlemcen"
@@ -1390,8 +1379,7 @@
    ],
    "names": [
     "sabanci",
-    "sabancı",
-    "adana"
+    "sabancı"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Sabanc%C4%B1_Merkez_Camii"
@@ -1431,7 +1419,7 @@
     "kuwait mosque"
    ],
    "names": [
-    "kuwait"
+    "grand mosque+kuwait"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Grand_Mosque_(Kuwait)"
@@ -1495,7 +1483,7 @@
    ],
    "names": [
     "masjid negara",
-    "national mosque"
+    "national mosque+kuala lumpur"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/National_Mosque_of_Malaysia"
@@ -1538,7 +1526,7 @@
    "names": [
     "tuanku mizan",
     "iron mosque",
-    "besi"
+    "masjid besi"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Tuanku_Mizan_Zainal_Abidin_Mosque"
@@ -1558,8 +1546,7 @@
     "astana mosque"
    ],
    "names": [
-    "hazrat sultan",
-    "astana"
+    "hazrat sultan"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Hazrat_Sultan_Mosque"
@@ -1579,7 +1566,9 @@
     "grande mosquee de paris"
    ],
    "names": [
-    "paris"
+    "mosquee de paris",
+    "grande mosquee",
+    "paris+mosque"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Grand_Mosque_of_Paris"
@@ -1599,9 +1588,10 @@
     "koln moschee"
    ],
    "names": [
-    "cologne",
-    "köln",
-    "koln"
+    "cologne+mosque",
+    "koln+moschee",
+    "köln+moschee",
+    "cologne central mosque"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Cologne_Central_Mosque"
@@ -1621,8 +1611,9 @@
     "grande moschea di roma"
    ],
    "names": [
-    "rome",
-    "roma"
+    "rome+mosque",
+    "roma+moschea",
+    "mosque of rome"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Mosque_of_Rome"
@@ -1642,7 +1633,8 @@
     "washington mosque"
    ],
    "names": [
-    "washington"
+    "islamic center",
+    "washington+mosque"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Islamic_Center_of_Washington"
@@ -1662,7 +1654,8 @@
     "tokyo mosque"
    ],
    "names": [
-    "tokyo"
+    "tokyo camii",
+    "tokyo+mosque"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Tokyo_Camii"
@@ -1681,7 +1674,7 @@
     "kobe mosque"
    ],
    "names": [
-    "kobe"
+    "kobe+mosque"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Kobe_Mosque"
@@ -1700,7 +1693,7 @@
     "taipei grand mosque"
    ],
    "names": [
-    "taipei"
+    "taipei+mosque"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Taipei_Grand_Mosque"
@@ -1720,7 +1713,7 @@
     "abuja mosque"
    ],
    "names": [
-    "abuja"
+    "abuja+mosque"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Abuja_National_Mosque"
@@ -1740,7 +1733,7 @@
     "dakar mosque"
    ],
    "names": [
-    "dakar"
+    "dakar+mosque"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Grand_Mosque_of_Dakar"
@@ -1761,7 +1754,7 @@
    ],
    "names": [
     "abu bakar",
-    "johor"
+    "johor+mosque"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Sultan_Abu_Bakar_State_Mosque"
@@ -1781,10 +1774,10 @@
     "kaaba mecca"
    ],
    "names": [
-    "haram",
     "kaaba",
-    "mecca",
-    "makkah"
+    "masjid al haram",
+    "mecca+mosque",
+    "makkah+mosque"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Great_Mosque_of_Mecca"
@@ -1804,8 +1797,7 @@
     "baitul mukarram dhaka"
    ],
    "names": [
-    "baitul mukarram",
-    "dhaka"
+    "baitul mukarram"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Baitul_Mukarram"
@@ -1825,7 +1817,8 @@
     "jumeirah mosque"
    ],
    "names": [
-    "jumeirah"
+    "jumeirah mosque",
+    "jumeirah+mosque"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Jumeirah_Mosque"
@@ -1845,8 +1838,8 @@
     "sharjah mosque"
    ],
    "names": [
-    "al noor",
-    "sharjah"
+    "al noor mosque",
+    "sharjah+mosque"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Al_Noor_Mosque_(Sharjah)"
@@ -1866,8 +1859,8 @@
     "amman blue mosque"
    ],
    "names": [
-    "king abdullah",
-    "amman"
+    "king abdullah mosque",
+    "amman+mosque"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/King_Abdullah_I_Mosque"
@@ -1908,7 +1901,7 @@
     "moscow mosque"
    ],
    "names": [
-    "moscow"
+    "moscow+mosque"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Moscow_Cathedral_Mosque"
@@ -1928,7 +1921,7 @@
     "europa point mosque"
    ],
    "names": [
-    "gibraltar",
+    "gibraltar+mosque",
     "europa point",
     "ibrahim-al-ibrahim"
    ],
@@ -1950,9 +1943,8 @@
     "masjid sultan"
    ],
    "names": [
-    "sultan mosque",
     "masjid sultan",
-    "singapore"
+    "sultan mosque+singapore"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Sultan_Mosque"
@@ -2014,8 +2006,7 @@
    ],
    "names": [
     "sumatera barat",
-    "west sumatra",
-    "padang"
+    "west sumatra+mosque"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Grand_Mosque_of_West_Sumatra"
@@ -2116,9 +2107,8 @@
     "semarang mosque"
    ],
    "names": [
-    "jawa tengah",
-    "central java",
-    "semarang"
+    "masjid agung jawa tengah",
+    "semarang+mosque"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Great_Mosque_of_Central_Java"
@@ -2158,7 +2148,7 @@
     "monastir ribat"
    ],
    "names": [
-    "monastir"
+    "ribat+monastir"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Ribat_of_Monastir"

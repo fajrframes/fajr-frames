@@ -88,7 +88,7 @@ export async function findPhoto({ queries, blocked, usedIds, env, cfg, r, dir, m
         if (c.provider !== 'local' && usedIds.has(`${c.provider}:${c.id}`)) return false;
         const hit = blockedBy(blocked, c.text);
         if (hit) return false;
-        if (mustMatch && !(c.provider === 'local' && env.PHOTO_ANY) && !mustMatch.some(m => norm(c.text).includes(norm(m)))) return false;
+        if (mustMatch && !(c.provider === 'local' && env.PHOTO_ANY) && !mustMatch.some(m => m.split('+').every(part => norm(c.text).includes(norm(part))))) return false;
         if (c.w && c.h && (anyShape ? Math.min(c.w, c.h) < 700 : (c.h < c.w * 1.15 || Math.min(c.w, c.h) < 700))) return false;
         return true;
       });
