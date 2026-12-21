@@ -3646,7 +3646,7 @@
     {
       "date": "2026-12-22",
       "slot": "18:00",
-      "dueAt": "2026-12-22T18:00:00.000Z",
+      "dueAt": "2026-12-21T20:03:52.305Z",
       "name": "2026-12-22_1800",
       "kind": "word",
       "wordId": "hisab",
@@ -3677,8 +3677,11 @@
         }
       ],
       "bufferPostId": "6b297499559f09b033cbfe3f",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T18:48:57.305Z"
+      "status": "sent",
+      "createdAt": "2026-12-21T18:48:57.305Z",
+      "sentAt": "2026-12-21T20:03:52.305Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7721850074015288615",
+      "plannedFor": "2026-12-22T18:00:00.000Z"
     },
     {
       "date": "2026-12-23",
@@ -4278,6 +4281,43 @@
       "bufferPostId": "6b298f7c6a1f2eb712039263",
       "status": "scheduled",
       "createdAt": "2026-12-21T20:43:40.315Z"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "18:00",
+      "dueAt": "2026-12-22T18:00:00.000Z",
+      "name": "2026-12-22_1800",
+      "kind": "word",
+      "wordId": "abad",
+      "theme": "word:abad",
+      "hook": "The Arabic word for forever",
+      "texts": [],
+      "title": "The Arabic word for forever",
+      "format": "slideshow",
+      "sound": {
+        "file": "ocean-openverse-f2ca017bc770.m4a",
+        "kind": "ocean",
+        "title": "The Ocean Waves",
+        "author": "surrogatemedia",
+        "license": "CC0",
+        "page": "https://freesound.org/people/surrogatemedia/sounds/530996"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "5347404",
+          "url": "https://pixabay.com/get/g4f59d0dfda318d86580a90819f2bc3d1a3e11235ed05fd292a3eaa688062d7243ec7fb06fa84bdbaa3e76bf9b02cf03413129f9fc8f517b50f35c41373a3c0b4_1280.jpg",
+          "page": "https://pixabay.com/photos/morning-sunlight-fog-sunrise-5347404/",
+          "author": "PastorTed",
+          "license": "Pixabay Content License",
+          "w": 3024,
+          "h": 4032,
+          "query": "forest path light"
+        }
+      ],
+      "bufferPostId": "6b2990ac4e287f72e3d58b47",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T20:48:44.661Z"
     }
   ]
 }
