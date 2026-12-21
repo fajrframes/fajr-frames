@@ -2,7 +2,7 @@
 
 Every morning this repository makes TikTok photo carousels of Islamic lock screens and schedules them in Buffer, a week ahead. No manual steps once the two keys are added.
 
-**What one post looks like:** a hook slide, 4 lock-screen mockups (numbered, watermarked with @fajrframes), and a last slide ("Which one is your lock screen? Comment the number"). The caption lists every verse's reference and English translation, then hashtags.
+**What one post looks like:** a hook slide, 4 lock-screen mockups (numbered, watermarked with @fajrframes114), and a last slide ("Which one is your lock screen? Comment the number"). The caption lists every verse's reference and English translation, then hashtags.
 
 ## How it works
 
