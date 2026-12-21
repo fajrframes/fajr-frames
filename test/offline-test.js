@@ -50,6 +50,10 @@ const server = http.createServer((req, res) => {
     const { query, variables } = JSON.parse(body.toString());
     if (query.includes('organizations')) return send(200, { data: { account: { organizations: [{ id: 'org1' }] } } });
     if (query.includes('channels(')) return send(200, { data: { channels: [{ id: 'chIG', service: 'instagram', name: 'x', isDisconnected: false, isLocked: false, isQueuePaused: false }, { id: 'chTT', service: 'tiktok', name: 'fajrframes', isDisconnected: false, isLocked: false, isQueuePaused: false }] } });
+    if (query.includes('editPost')) {
+      calls.moved = (calls.moved || 0) + 1;
+      return send(200, { data: { editPost: { __typename: 'PostActionSuccess', post: { id: variables.input.id } } } });
+    }
     if (query.includes('deletePost')) {
       calls.deleted = (calls.deleted || 0) + 1;
       return send(200, { data: { deletePost: { __typename: 'DeletePostSuccess', id: variables.input.id } } });
@@ -77,7 +81,7 @@ const port = server.address().port;
 const hist = path.join(TMP, 'history.json');
 const run = (extra = {}) => new Promise(resolve => {
     const c = spawn(process.execPath, [p('src/run.js')], {
-      env: { ...process.env, ...extra, BUFFER_API_KEY: 'test-key', BUFFER_API_URL: `http://127.0.0.1:${port}/graphql`, BUFFER_UPLOAD_URL: `http://127.0.0.1:${port}/uploads`, PHOTO_DIR: path.join(TMP, 'photos'), HISTORY_FILE: hist, OUT_DIR: path.join(TMP, 'out'), START_DATE: process.env.TEST_START || '2027-02-06', MAX_NEW_POSTS: process.env.TEST_POSTS || '3' },
+      env: { ...process.env, BUFFER_API_KEY: 'test-key', BUFFER_API_URL: `http://127.0.0.1:${port}/graphql`, BUFFER_UPLOAD_URL: `http://127.0.0.1:${port}/uploads`, PHOTO_DIR: path.join(TMP, 'photos'), HISTORY_FILE: hist, OUT_DIR: path.join(TMP, 'out'), START_DATE: process.env.TEST_START || '2027-02-06', MAX_NEW_POSTS: process.env.TEST_POSTS || '3', ...extra },
       stdio: 'inherit'
     });
     c.on('exit', code => resolve(code));
@@ -85,13 +89,14 @@ const run = (extra = {}) => new Promise(resolve => {
 const n = Number(process.env.TEST_POSTS || 3);
 const code = await run();
 const code2 = await run({ REPLACE_SCHEDULED: 'all' });
+const code3 = await run({ MOVE_TO_NOW: 'true', MAX_NEW_POSTS: '0' });
 server.close();
 
 const h = JSON.parse(fs.readFileSync(hist, 'utf8'));
 const live = h.posts.filter(x => x.status === 'scheduled'), gone = h.posts.filter(x => x.status === 'deleted');
-const ok = code === 0 && code2 === 0 && calls.posts.length === 2 * n && calls.uploads === calls.posts.length * 6 && calls.deleted === n
+const ok = code === 0 && code2 === 0 && code3 === 0 && calls.moved === n && calls.posts.length === 2 * n && calls.uploads === calls.posts.length * 6 && calls.deleted === n
   && live.length === n && gone.length === n && live.every(x => x.bufferPostId) && new Set(live.map(x => x.dueAt)).size === n;
-console.log(`\nexit ${code}/${code2}, posts ${calls.posts.length}, uploads ${calls.uploads}, deleted ${calls.deleted}, scheduled ${live.length}, slots ${live.map(x => x.dueAt.slice(5, 16)).join(' ')}`);
+console.log(`\nmoved ${calls.moved}; exit ${code}/${code2}/${code3}, posts ${calls.posts.length}, uploads ${calls.uploads}, deleted ${calls.deleted}, scheduled ${live.length}, slots ${live.map(x => x.dueAt.slice(5, 16)).join(' ')}`);
 console.log(ok ? 'OFFLINE TEST PASSED' : 'OFFLINE TEST FAILED');
 if (calls.posts[0]) console.log('\nFirst caption:\n' + calls.posts[0].text);
 process.exitCode = ok ? 0 : 1;

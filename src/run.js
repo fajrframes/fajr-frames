@@ -146,6 +146,27 @@ async function main() {
     }
   }
 
+  /* Manual runs can pull everything that is waiting forward, so posting starts at the next free slot. */
+  if (live && env.MOVE_TO_NOW === 'true') {
+    const now = Date.now(), soon = now + 15 * 60 * 1000, today = isoDay(new Date());
+    const waiting = history.posts.filter(x => x.status === 'scheduled' && Date.parse(x.dueAt) > now).sort((a, b) => a.dueAt.localeCompare(b.dueAt));
+    const free = [];
+    for (let k = 0; free.length < waiting.length && k < 40; k++) {
+      const day = addDays(today, k);
+      cfg.slots.forEach(slot => { const dueAt = `${day}T${slot.time}:00.000Z`; if (Date.parse(dueAt) > soon && free.length < waiting.length) free.push({ day, time: slot.time, dueAt }); });
+    }
+    for (let i = 0; i < waiting.length; i++) {
+      const post = waiting[i], to = free[i];
+      if (post.dueAt === to.dueAt) continue;
+      try {
+        await buffer.reschedule(post.bufferPostId, to.dueAt);
+        log(`Moved Buffer post ${post.bufferPostId}: ${post.dueAt} -> ${to.dueAt}`);
+        post.movedFrom = post.dueAt; post.dueAt = to.dueAt; post.date = to.day; post.slot = to.time;
+        writeJson(histFile, history);
+      } catch (e) { log(`Could not move ${post.bufferPostId}: ${e.message}`); }
+    }
+  }
+
   const slots = slotsToFill();
   log(`${live ? 'LIVE' : 'PREVIEW (nothing is posted)'}: ${slots.length ? slots.map(x => `${x.day} ${x.time}`).join(', ') : 'queue is already full'}`);
   if (!slots.length) return summary([], []);

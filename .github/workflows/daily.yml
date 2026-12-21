@@ -13,6 +13,10 @@ on:
         description: 'Remake posts waiting in Buffer: "all", or dates/times like 2026-12-30 12:00 (comma-separated). Empty = none'
         type: string
         default: ''
+      move_to_now:
+        description: 'Move the posts waiting in Buffer forward so posting starts at the next free slot'
+        type: boolean
+        default: false
       max_new_posts:
         description: 'Most new posts to schedule in this run (empty = fill the week)'
         type: string
@@ -47,6 +51,7 @@ jobs:
           DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.preview_only) && 'true' || 'false' }}
           MAX_NEW_POSTS: ${{ inputs.max_new_posts }}
           REPLACE_SCHEDULED: ${{ inputs.replace_scheduled }}
+          MOVE_TO_NOW: ${{ inputs.move_to_now }}
         run: node src/run.js
 
       - name: Save the list of scheduled posts

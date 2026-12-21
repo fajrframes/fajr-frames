@@ -75,6 +75,19 @@ export class BufferClient {
     if (d.deletePost?.__typename !== 'DeletePostSuccess') throw new Error(`Buffer did not delete it (${d.deletePost?.__typename})`);
   }
 
+  /* Moves a waiting post to a new time. */
+  async reschedule(id, dueAt) {
+    const d = await this.gql(`mutation EditPost($input: EditPostInput!) {
+      editPost(input: $input) {
+        __typename
+        ... on PostActionSuccess { post { id } }
+        ... on MutationError { message }
+      }
+    }`, { input: { id, dueAt, mode: 'customScheduled' } });
+    const r = d.editPost;
+    if (!r?.post?.id) throw new Error(`Buffer did not move it (${r?.__typename}): ${r?.message || 'no reason given'}`);
+  }
+
   /* Schedules a TikTok photo post (carousel) at an exact time. */
   async schedule({ channelId, text, title, dueAt, assetIds }) {
     const q = `mutation CreatePost($input: CreatePostInput!) {
