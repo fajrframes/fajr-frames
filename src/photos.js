@@ -59,6 +59,18 @@ async function download(c, dir) {
   return file;
 }
 
+/* Each search is made once per run and reused, to stay well inside the free rate limits. */
+const cache = new Map();
+async function search(pv, query, env, r) {
+  const k = `${pv}:${query}`;
+  if (!cache.has(k)) {
+    cache.set(k, (pv === 'local' ? Promise.resolve(localDir(env.PHOTO_DIR))
+      : pv === 'pixabay' ? pixabay(query, { key: env.PIXABAY_KEY, r })
+      : openverse(query)).catch(e => { cache.set(k, Promise.resolve([])); throw e; }));
+  }
+  return cache.get(k);
+}
+
 /* Finds one new photo for a theme. usedIds holds every photo already posted or picked this run. */
 export async function findPhoto({ queries, blocked, usedIds, env, cfg, r, dir }) {
   const providers = env.PHOTO_DIR ? ['local'] : cfg.photoProviders.filter(pv => pv !== 'pixabay' || env.PIXABAY_KEY);
@@ -66,9 +78,7 @@ export async function findPhoto({ queries, blocked, usedIds, env, cfg, r, dir })
     for (const pv of providers) {
       let list;
       try {
-        list = pv === 'local' ? localDir(env.PHOTO_DIR)
-          : pv === 'pixabay' ? await pixabay(query, { key: env.PIXABAY_KEY, r })
-          : await openverse(query);
+        list = await search(pv, query, env, r);
       } catch (e) { log(`  ${pv} search "${query}" failed: ${e.message}`); continue; }
       const ok = list.filter(c => {
         if (c.provider !== 'local' && usedIds.has(`${c.provider}:${c.id}`)) return false;
