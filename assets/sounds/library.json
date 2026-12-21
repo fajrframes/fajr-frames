@@ -1,0 +1,80 @@
+[
+  {
+    "provider": "openverse",
+    "id": "db793596-5bbd-4609-af92-34777ce88f76",
+    "title": "Gentle Rain on leaves, babbling stream & Birds (Loopable)",
+    "author": "thinkingfish",
+    "license": "CC0",
+    "page": "https://freesound.org/people/thinkingfish/sounds/693699",
+    "seconds": 24,
+    "kind": "rain",
+    "file": "rain-openverse-db7935965bbd.m4a",
+    "meanDb": -45.2,
+    "added": "2026-12-21"
+  },
+  {
+    "provider": "openverse",
+    "id": "dadcac56-077a-4591-9bfe-07741242472c",
+    "title": "ocean waves sea beach close stereo.wav",
+    "author": "lavatorius",
+    "license": "CC0",
+    "page": "https://freesound.org/people/lavatorius/sounds/91234",
+    "seconds": 24,
+    "kind": "ocean",
+    "file": "ocean-openverse-dadcac56077a.m4a",
+    "meanDb": -26.4,
+    "added": "2026-12-21"
+  },
+  {
+    "provider": "openverse",
+    "id": "23ddfe05-a2ae-4a4a-8481-165386f32f5f",
+    "title": "2018 07 streaming water 1.flac",
+    "author": "arseniiv",
+    "license": "CC0",
+    "page": "https://freesound.org/people/arseniiv/sounds/459695",
+    "seconds": 24,
+    "kind": "stream",
+    "file": "stream-openverse-23ddfe05a2ae.m4a",
+    "meanDb": -29.8,
+    "added": "2026-12-21"
+  },
+  {
+    "provider": "openverse",
+    "id": "dedc667c-407c-416e-9b11-938782c2cfe6",
+    "title": "Noise of wind in tree foliage.",
+    "author": "urupin",
+    "license": "CC0",
+    "page": "https://freesound.org/people/urupin/sounds/381717",
+    "seconds": 24,
+    "kind": "wind",
+    "file": "wind-openverse-dedc667c407c.m4a",
+    "meanDb": -28.3,
+    "added": "2026-12-21"
+  },
+  {
+    "provider": "openverse",
+    "id": "86bcdd33-7728-4b51-b668-72217d127230",
+    "title": "Birds-near home 1.wav",
+    "author": "gurek",
+    "license": "CC0",
+    "page": "https://freesound.org/people/gurek/sounds/433001",
+    "seconds": 24,
+    "kind": "birds",
+    "file": "birds-openverse-86bcdd337728.m4a",
+    "meanDb": -41.4,
+    "added": "2026-12-21"
+  },
+  {
+    "provider": "openverse",
+    "id": "79d19409-709c-41cb-a86a-8d26760c1ed4",
+    "title": "180808 Crickets night insects details busy chorus NOTL.mp3",
+    "author": "TRP",
+    "license": "CC0",
+    "page": "https://freesound.org/people/TRP/sounds/571078",
+    "seconds": 24,
+    "kind": "night",
+    "file": "night-openverse-79d19409709c.m4a",
+    "meanDb": -35.8,
+    "added": "2026-12-21"
+  }
+]
