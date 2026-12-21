@@ -2934,8 +2934,9 @@
         }
       ],
       "bufferPostId": "6b2938b62ec477cce8db8acb",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T14:33:27.132Z"
+      "status": "failed",
+      "createdAt": "2026-12-21T14:33:27.132Z",
+      "error": "TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue"
     },
     {
       "date": "2026-12-21",
@@ -2965,8 +2966,9 @@
         }
       ],
       "bufferPostId": "6b2938c0644a6394c98a5ee3",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T14:33:36.908Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T14:33:36.908Z",
+      "deletedAt": "2026-12-21T18:47:59.505Z"
     },
     {
       "date": "2026-12-22",
@@ -3126,8 +3128,9 @@
         }
       ],
       "bufferPostId": "6b2938f7454f2bd7bd61f57f",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T14:34:31.515Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T14:34:31.515Z",
+      "deletedAt": "2026-12-21T18:47:59.886Z"
     },
     {
       "date": "2026-12-22",
@@ -3221,8 +3224,9 @@
         }
       ],
       "bufferPostId": "6b29390f9acb5051d9a1fd42",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T14:34:56.069Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T14:34:56.069Z",
+      "deletedAt": "2026-12-21T18:48:00.167Z"
     },
     {
       "date": "2026-12-23",
@@ -3288,8 +3292,9 @@
         }
       ],
       "bufferPostId": "6b29392b6368d570928cd5bd",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T14:35:23.908Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T14:35:23.908Z",
+      "deletedAt": "2026-12-21T18:48:00.383Z"
     },
     {
       "date": "2026-12-22",
@@ -3380,8 +3385,9 @@
         }
       ],
       "bufferPostId": "6b2939f39acb5051d9a25571",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T14:38:43.447Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T14:38:43.447Z",
+      "deletedAt": "2026-12-21T18:48:00.871Z"
     },
     {
       "date": "2026-12-22",
@@ -3488,8 +3494,326 @@
         }
       ],
       "bufferPostId": "6b2969477b445fa261078ba5",
+      "status": "deleted",
+      "createdAt": "2026-12-21T18:00:39.841Z",
+      "deletedAt": "2026-12-21T18:48:01.133Z"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "20:00",
+      "dueAt": "2026-12-21T20:00:00.000Z",
+      "name": "2026-12-21_2000",
+      "kind": "name",
+      "nameId": "n00",
+      "theme": "names",
+      "hook": "Name 1 of 99",
+      "texts": [
+        "n00"
+      ],
+      "title": "Name 1 of 99: Allah",
+      "format": "slideshow",
+      "sound": {
+        "file": "night-openverse-79d19409709c.m4a",
+        "kind": "night",
+        "title": "180808 Crickets night insects details busy chorus NOTL.mp3",
+        "author": "TRP",
+        "license": "CC0",
+        "page": "https://freesound.org/people/TRP/sounds/571078"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "2598466",
+          "url": "https://pixabay.com/get/g94628f29021546166c7ecdd514d326a444e9e65455d769f569a50866b21459b3f9a0ae50916d5f56b730be26fc7ee6673e01ea678fdded55112c85bf8c97a601_1280.jpg",
+          "page": "https://pixabay.com/photos/blue-sky-stars-galaxy-mountain-2598466/",
+          "author": "StockSnap",
+          "license": "Pixabay Content License",
+          "w": 3840,
+          "h": 5760,
+          "query": "starry sky"
+        }
+      ],
+      "bufferPostId": "6b29747809c616b361aec368",
       "status": "scheduled",
-      "createdAt": "2026-12-21T18:00:39.841Z"
+      "createdAt": "2026-12-21T18:48:24.442Z"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "07:00",
+      "dueAt": "2026-12-22T07:00:00.000Z",
+      "name": "2026-12-22_0700",
+      "kind": "wallpaper",
+      "theme": "dua",
+      "hook": "Short duas to keep on your phone",
+      "texts": [
+        "q55",
+        "q71",
+        "h02",
+        "q61"
+      ],
+      "title": "Short duas to keep on your phone",
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "dusk",
+          "paper": "black",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "dusk",
+          "paper": "black",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "dusk",
+          "paper": "black",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "dusk",
+          "paper": "black",
+          "font": "Amiri Quran"
+        }
+      ],
+      "format": "slideshow",
+      "sound": {
+        "file": "rain-openverse-ad4d6958a34f.m4a",
+        "kind": "rain",
+        "title": "rain.wav",
+        "author": "sagetyrtle",
+        "license": "CC0",
+        "page": "https://freesound.org/people/sagetyrtle/sounds/87781"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "8878527",
+          "url": "https://pixabay.com/get/ge0f6ec8aa2145bd5b3661a6ddc62e7dd354d3c8b9b5f99f6bfc1ade61d0708aa56325f221941b8ff28cc5f808f087efd8f797b6be8f2d506f4c2a7f148c4d453_1280.jpg",
+          "page": "https://pixabay.com/photos/northern-lights-night-sky-8878527/",
+          "author": "44817810",
+          "license": "Pixabay Content License",
+          "w": 3707,
+          "h": 5560,
+          "query": "night sky stars"
+        },
+        {
+          "provider": "pixabay",
+          "id": "5133698",
+          "url": "https://pixabay.com/get/ga8eb4dc5d50b449f5dba16749080f3bfac5a2c3d6f9205d843ae5cd1d4ed9e6260c774d17081bfa1a9e08cb6ea2ff906a5e2e8fb32a4f53473392872d3b646c3_1280.jpg",
+          "page": "https://pixabay.com/photos/mountain-lake-landscape-mountains-5133698/",
+          "author": "AJS1",
+          "license": "Pixabay Content License",
+          "w": 3995,
+          "h": 5326,
+          "query": "moon clouds night"
+        },
+        {
+          "provider": "pixabay",
+          "id": "10412513",
+          "url": "https://pixabay.com/get/g17d21d304484c967b27f2f2348a7ad8a3514d8e144fbd80c88c8e5c12d19efc3cd253a67b96e18aa737e4234e187ca051071c1003f411e0de0af6225a243b4d9_1280.jpg",
+          "page": "https://pixabay.com/photos/astronomy-astrophotography-milky-way-10412513/",
+          "author": "akbarnemati",
+          "license": "Pixabay Content License",
+          "w": 3624,
+          "h": 5435,
+          "query": "night sky stars"
+        },
+        {
+          "provider": "pixabay",
+          "id": "7009453",
+          "url": "https://pixabay.com/get/gd4e5f8e895130cca9cf9f80e8998c2336e6312534fd1a407c0762ec5cff134230e3da10e0bc3d00ac7180d998d3d4c3011cc3592ae498d7f3a4ee15908c9bb19_1280.jpg",
+          "page": "https://pixabay.com/photos/meteor-shower-starry-sky-sky-nature-7009453/",
+          "author": "DivineLeaders",
+          "license": "Pixabay Content License",
+          "w": 3024,
+          "h": 4032,
+          "query": "night sky stars"
+        }
+      ],
+      "bufferPostId": "6b29748c98a1fe2d5a70e722",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T18:48:45.106Z"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "18:00",
+      "dueAt": "2026-12-22T18:00:00.000Z",
+      "name": "2026-12-22_1800",
+      "kind": "word",
+      "wordId": "hisab",
+      "theme": "word:hisab",
+      "hook": "The Day of Reckoning and Turkish arithmetic",
+      "texts": [],
+      "title": "The Day of Reckoning and Turkish arithmetic",
+      "format": "slideshow",
+      "sound": {
+        "file": "ocean-openverse-f2ca017bc770.m4a",
+        "kind": "ocean",
+        "title": "The Ocean Waves",
+        "author": "surrogatemedia",
+        "license": "CC0",
+        "page": "https://freesound.org/people/surrogatemedia/sounds/530996"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "2553958",
+          "url": "https://pixabay.com/get/gce2071395fd02a020e04d2cbdc0ba8c94540d43fd33c97cbf44c8b7308a9537dad7f9c770765c69623bf5e879410bab5a63026947b3ffdd2e85695353faf3e9f_1280.jpg",
+          "page": "https://pixabay.com/photos/spring-nature-garden-flowers-2553958/",
+          "author": "Printeboek",
+          "license": "Pixabay Content License",
+          "w": 6000,
+          "h": 9000,
+          "query": "soft clouds"
+        }
+      ],
+      "bufferPostId": "6b297499559f09b033cbfe3f",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T18:48:57.305Z"
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "07:00",
+      "dueAt": "2026-12-23T07:00:00.000Z",
+      "name": "2026-12-23_0700",
+      "kind": "wallpaper",
+      "variant": "pair",
+      "theme": "names",
+      "hook": "Left or right?",
+      "texts": [
+        "n15",
+        "n43"
+      ],
+      "title": "Left or right? Both are free to save",
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "mono",
+          "paper": "black",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "arch",
+          "grade": "mono",
+          "paper": "black",
+          "font": "Amiri Quran"
+        }
+      ],
+      "format": "slideshow",
+      "sound": {
+        "file": "stream-openverse-65c3ac9f2eea.m4a",
+        "kind": "stream",
+        "title": "Rapids of a lively little stream - water foley",
+        "author": "voxlab",
+        "license": "CC0",
+        "page": "https://freesound.org/people/voxlab/sounds/648544"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "7899206",
+          "url": "https://pixabay.com/get/gcf1117fd3018e814ab232268bf84da7fe1f3ca19e19187e65c549f5527229dbb85be164382b3189272c99ba3b937cf7f8a7998f2a06280b5f658aa111290f785_1280.jpg",
+          "page": "https://pixabay.com/photos/lake-biwa-cherry-blossoms-dawn-7899206/",
+          "author": "Kanenori",
+          "license": "Pixabay Content License",
+          "w": 3000,
+          "h": 4500,
+          "query": "misty valley"
+        },
+        {
+          "provider": "pixabay",
+          "id": "8347890",
+          "url": "https://pixabay.com/get/g91f7a7d25ee9e52b39e0ba1cac634cc3349c2f87dbc2e25aeffb34fc533db643229b86a22faf0402b5e8e0bd329a513a06a8d21b242110208959530752e2f8cf_1280.jpg",
+          "page": "https://pixabay.com/photos/mountains-landscape-nature-forest-8347890/",
+          "author": "rieracanler",
+          "license": "Pixabay Content License",
+          "w": 3827,
+          "h": 5657,
+          "query": "clouds above mountains"
+        }
+      ],
+      "bufferPostId": "6b2974a5e9080671967039ce",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T18:49:09.424Z"
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "18:00",
+      "dueAt": "2026-12-23T18:00:00.000Z",
+      "name": "2026-12-23_1800",
+      "kind": "word",
+      "wordId": "hadith",
+      "theme": "word:hadith",
+      "hook": "In the Quran, hadith means speech",
+      "texts": [],
+      "title": "In the Quran, hadith means speech",
+      "format": "slideshow",
+      "sound": {
+        "file": "wind-openverse-263cdaa32531.m4a",
+        "kind": "wind",
+        "title": "Wind through trees at the farm",
+        "author": "felix.blume",
+        "license": "CC0",
+        "page": "https://freesound.org/people/felix.blume/sounds/390434"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "5070822",
+          "url": "https://pixabay.com/get/g34449a1f9aa598a7f69cf6d687021df72b37a223977c9373decc3da0f5971e1f5700558e268a8e4f39eef317241aec27c1a2d021f77909523ddba09a69dbe3c9_1280.jpg",
+          "page": "https://pixabay.com/photos/in-the-morning-tomorrow-sunrise-5070822/",
+          "author": "TippsMedia",
+          "license": "Pixabay Content License",
+          "w": 4000,
+          "h": 6016,
+          "query": "misty forest"
+        }
+      ],
+      "bufferPostId": "6b2974b23a7452f35c546687",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T18:49:22.644Z"
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "20:00",
+      "dueAt": "2026-12-23T20:00:00.000Z",
+      "name": "2026-12-23_2000",
+      "kind": "name",
+      "nameId": "n01",
+      "theme": "names",
+      "hook": "Name 2 of 99",
+      "texts": [
+        "n01"
+      ],
+      "title": "Name 2 of 99: Ar-Rahman",
+      "format": "slideshow",
+      "sound": {
+        "file": "night-openverse-3fa3d002c335.m4a",
+        "kind": "night",
+        "title": "crickets night heavy backyard2.flac",
+        "author": "kyles",
+        "license": "CC0",
+        "page": "https://freesound.org/people/kyles/sounds/451557"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "3742802",
+          "url": "https://pixabay.com/get/g4e58e489e23ad68c29e07c2888ef07004b877f999f64447af01ed9bdc205f987ad53046f411c94e5aba291cf031385242e171d0cc94226c904adc86b47292007_1280.jpg",
+          "page": "https://pixabay.com/photos/trees-beech-forest-leaves-3742802/",
+          "author": "9883074",
+          "license": "Pixabay Content License",
+          "w": 4000,
+          "h": 6000,
+          "query": "misty valley"
+        }
+      ],
+      "bufferPostId": "6b2974be90c82cff0321e9e0",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T18:49:34.317Z"
     }
   ]
 }
