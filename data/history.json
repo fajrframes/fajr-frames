@@ -621,8 +621,9 @@
         }
       ],
       "bufferPostId": "6b29133f5697d6cc9213c576",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T11:53:36.016Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T11:53:36.016Z",
+      "deletedAt": "2026-12-21T12:00:37.970Z"
     },
     {
       "date": "2026-12-28",
@@ -711,8 +712,9 @@
         }
       ],
       "bufferPostId": "6b29135047258d916e23aa9e",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T11:53:52.295Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T11:53:52.295Z",
+      "deletedAt": "2026-12-21T12:00:46.172Z"
     },
     {
       "date": "2026-12-28",
@@ -801,8 +803,9 @@
         }
       ],
       "bufferPostId": "6b29135e0490cf808160f9eb",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T11:54:07.000Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T11:54:07.000Z",
+      "deletedAt": "2026-12-21T12:00:52.646Z"
     },
     {
       "date": "2026-12-29",
@@ -891,8 +894,9 @@
         }
       ],
       "bufferPostId": "6b29137330765c7d27f3cfd5",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T11:54:27.551Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T11:54:27.551Z",
+      "deletedAt": "2026-12-21T12:01:07.661Z"
     },
     {
       "date": "2026-12-29",
@@ -981,8 +985,9 @@
         }
       ],
       "bufferPostId": "6b291383757db72e6df70be2",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T11:54:44.151Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T11:54:44.151Z",
+      "deletedAt": "2026-12-21T12:01:16.776Z"
     },
     {
       "date": "2026-12-29",
@@ -1071,8 +1076,9 @@
         }
       ],
       "bufferPostId": "6b291395ef20f70279abf14a",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T11:55:01.414Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T11:55:01.414Z",
+      "deletedAt": "2026-12-21T12:01:17.899Z"
     },
     {
       "date": "2026-12-30",
@@ -1161,8 +1167,9 @@
         }
       ],
       "bufferPostId": "6b2913a430765c7d27f3dd36",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T11:55:16.467Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T11:55:16.467Z",
+      "deletedAt": "2026-12-21T12:01:21.094Z"
     },
     {
       "date": "2026-12-30",
@@ -1251,8 +1258,9 @@
         }
       ],
       "bufferPostId": "6b2913b3ef20f70279abf84a",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T11:55:32.051Z"
+      "status": "deleted",
+      "createdAt": "2026-12-21T11:55:32.051Z",
+      "deletedAt": "2026-12-21T12:01:29.067Z"
     },
     {
       "date": "2026-12-30",
@@ -1343,6 +1351,726 @@
       "bufferPostId": "6b2913c347258d916e23c128",
       "status": "scheduled",
       "createdAt": "2026-12-21T11:55:47.929Z"
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "07:00",
+      "dueAt": "2026-12-28T07:00:00.000Z",
+      "name": "2026-12-28_0700",
+      "theme": "dhikr",
+      "hook": "A reminder every time you pick up your phone",
+      "texts": [
+        "q01",
+        "h03",
+        "d02",
+        "d09"
+      ],
+      "title": "A reminder every time you pick up your phone",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "4056100",
+          "url": "https://pixabay.com/get/gd6a6523201f635afdd0ec0ec141e0b165b23ac05b1fee766c93d027ae2b38ef228c33cb64ec1ba09ec39407974e0241e2f3a9dccd27c601a0092387d633009ac_1280.jpg",
+          "page": "https://pixabay.com/photos/tulips-flowers-spring-bouquet-4056100/",
+          "author": "satynek",
+          "license": "Pixabay Content License",
+          "w": 3456,
+          "h": 4608,
+          "query": "green leaves light"
+        },
+        {
+          "provider": "pixabay",
+          "id": "7370235",
+          "url": "https://pixabay.com/get/gd49aa75fb2b876e23ae372b56dcebd15466a10cc081a89c3882912220cd9fad9476231fc034e6b58e61c146f0d82170a4a3ca37b20a0a620392023606f4347bd_1280.jpg",
+          "page": "https://pixabay.com/photos/vase-rose-jug-wall-bouquet-table-7370235/",
+          "author": "lnitsyk",
+          "license": "Pixabay Content License",
+          "w": 3024,
+          "h": 4032,
+          "query": "green leaves light"
+        },
+        {
+          "provider": "pixabay",
+          "id": "5048226",
+          "url": "https://pixabay.com/get/gfb09f0c35d5a81f1dd00b77a8dc3aa09f0c0642e1f9e675354d3dbeca87917699b56a046282cb805ac87256cc45f4d738702ef9cbf1442841c55c50b2ab9c9c9_1280.jpg",
+          "page": "https://pixabay.com/photos/apple-blossom-beltane-apple-tree-5048226/",
+          "author": "1113eye",
+          "license": "Pixabay Content License",
+          "w": 3024,
+          "h": 4032,
+          "query": "green leaves light"
+        },
+        {
+          "provider": "pixabay",
+          "id": "7711493",
+          "url": "https://pixabay.com/get/g2be908116e5acb0c76c14c5415b0ac37435b59861a363a030718e3d7757a36ef96b248e4d93c312fbe6fa9abdc780ee46d5bcd68eb165452468d171532581332_1280.jpg",
+          "page": "https://pixabay.com/photos/cbd-reggae-hemp-seedling-field-7711493/",
+          "author": "Edyttka1388",
+          "license": "Pixabay Content License",
+          "w": 4000,
+          "h": 6000,
+          "query": "green leaves light"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Reem Kufi"
+        },
+        {
+          "layout": "inset",
+          "grade": "matte",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        }
+      ],
+      "bufferPostId": "6b29153e30765c7d27f4b63d",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T12:02:07.149Z"
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "12:00",
+      "dueAt": "2026-12-28T12:00:00.000Z",
+      "name": "2026-12-28_1200",
+      "theme": "hope",
+      "hook": "Read this every time you unlock your phone",
+      "texts": [
+        "q05",
+        "q36",
+        "q27",
+        "q20"
+      ],
+      "title": "Read this every time you unlock your phone",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "4946257",
+          "url": "https://pixabay.com/get/g17416a81e2d50724018512d857efbf5ebe377e006b82fe6a9178830f1284d0936fa3fa6e426682aa032b42731860fa08dedb1d9b6c8f51bc62bf2c8f7136e9f7_1280.jpg",
+          "page": "https://pixabay.com/photos/landscape-sea-horizon-ocean-4946257/",
+          "author": "safran98",
+          "license": "Pixabay Content License",
+          "w": 3024,
+          "h": 4032,
+          "query": "sun rays clouds"
+        },
+        {
+          "provider": "pixabay",
+          "id": "7620608",
+          "url": "https://pixabay.com/get/g4a4a80ebbf7015ef84ec13da3431b920e02ef4475724718d045bc24b8d4b43b55714c350af3c8c178be3237ccfa9fb680c78dd7c7f09544d576927d4042017ca_1280.jpg",
+          "page": "https://pixabay.com/photos/trees-snow-snowy-winter-fog-mist-7620608/",
+          "author": "BlenderTimer",
+          "license": "Pixabay Content License",
+          "w": 2289,
+          "h": 3052,
+          "query": "mountain sunrise"
+        },
+        {
+          "provider": "pixabay",
+          "id": "4506952",
+          "url": "https://pixabay.com/get/gd2e47f8111b80eac923cb3663e9cc100035ec2844cb238387f8fefee3dd15c07455dc9bc1b362ff13fa88e3bfd403dd88ce827dfa8b780020527af65feb6d01b_1280.jpg",
+          "page": "https://pixabay.com/photos/denmark-beach-sea-landscape-ocean-4506952/",
+          "author": "WaleurFoto",
+          "license": "Pixabay Content License",
+          "w": 3024,
+          "h": 4032,
+          "query": "dawn horizon sea"
+        },
+        {
+          "provider": "pixabay",
+          "id": "10134653",
+          "url": "https://pixabay.com/get/g4ffc285669063d5ff424de116d23e32c0005bac3c16c77029c30de5d7dd3bdfc8e11c8f417e43f9d78282f379b45b947465653f325a179ff4de3a7a8e0759c36_1280.jpg",
+          "page": "https://pixabay.com/photos/snow-winter-nature-landscape-cold-10134653/",
+          "author": "pen_ash",
+          "license": "Pixabay Content License",
+          "w": 5341,
+          "h": 8012,
+          "query": "sun rays clouds"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "sepia",
+          "paper": "bone",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "sepia",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "split",
+          "grade": "sepia",
+          "paper": "bone",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "sepia",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        }
+      ],
+      "bufferPostId": "6b29154d0490cf808162043b",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T12:02:21.918Z"
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "18:00",
+      "dueAt": "2026-12-28T18:00:00.000Z",
+      "name": "2026-12-28_1800",
+      "theme": "names",
+      "hook": "4 Names of Allah, 4 lock screens",
+      "texts": [
+        "n16",
+        "n20",
+        "n00",
+        "n07"
+      ],
+      "title": "4 Names of Allah, 4 lock screens",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "8292685",
+          "url": "https://pixabay.com/get/g02d129fffff1c1e3ce3fac0c41af402342808767725ed0889ec7e4145caef9202299531cafd21e7c3b3a8cddb856c2db40ce7c08f63aeacbf10f5302a2077e6c_1280.jpg",
+          "page": "https://pixabay.com/photos/mountains-trees-forest-fog-haze-8292685/",
+          "author": "danny51chen",
+          "license": "Pixabay Content License",
+          "w": 3024,
+          "h": 4032,
+          "query": "misty valley"
+        },
+        {
+          "provider": "pixabay",
+          "id": "9169444",
+          "url": "https://pixabay.com/get/g6261abc72e8a32569f7f0dfb46e2b11c0c7dc1756d0d7332f9e4686df9c0f9b7355b637cdca95990f01a4da68f896f5f87ffa8592e6100dd03c15631273ac3ef_1280.jpg",
+          "page": "https://pixabay.com/photos/trees-forest-woods-sky-stars-9169444/",
+          "author": "zubairahamedrudro",
+          "license": "Pixabay Content License",
+          "w": 1536,
+          "h": 3072,
+          "query": "starry sky"
+        },
+        {
+          "provider": "pixabay",
+          "id": "5718301",
+          "url": "https://pixabay.com/get/g9e9a133e3725a9373bacdd3648f10cc65783b1b6d3ba20563852a446b8e9bea2eb3cc409657667f8785e2a5d31e7b3a33cd2f6a37609f91466d4bbc0400e3983_1280.jpg",
+          "page": "https://pixabay.com/photos/star-trails-night-sky-field-stars-5718301/",
+          "author": "Mirkowa73",
+          "license": "Pixabay Content License",
+          "w": 4480,
+          "h": 6720,
+          "query": "starry sky"
+        },
+        {
+          "provider": "pixabay",
+          "id": "5410078",
+          "url": "https://pixabay.com/get/gb810784b171c587524f9050cd7c9897a8651bc6edd9bbdf1756501ffd11a3732b3dcb403e8699ce30706f090de000fe077c69f643824a1eb8e2e50985e94e242_1280.jpg",
+          "page": "https://pixabay.com/photos/starry-sky-flower-meadow-night-5410078/",
+          "author": "EvgeniT",
+          "license": "Pixabay Content License",
+          "w": 2000,
+          "h": 3000,
+          "query": "starry sky"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "sand",
+          "font": "Aref Ruqaa"
+        },
+        {
+          "layout": "inset",
+          "grade": "matte",
+          "paper": "sand",
+          "font": "Amiri"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "sand",
+          "font": "Aref Ruqaa"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "sand",
+          "font": "Scheherazade New"
+        }
+      ],
+      "bufferPostId": "6b29155c757db72e6df7fe3e",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T12:02:36.368Z"
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "07:00",
+      "dueAt": "2026-12-29T07:00:00.000Z",
+      "name": "2026-12-29_0700",
+      "theme": "hope",
+      "hook": "Lock screens for the days that feel heavy",
+      "texts": [
+        "q35",
+        "q26",
+        "q09",
+        "q46"
+      ],
+      "title": "Lock screens for the days that feel heavy",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "7463873",
+          "url": "https://pixabay.com/get/g016d230a2152a57c2757f5922abda3b13a77a1b495306fc22dc49e8ac4c15693f528dbc64f4fc360db99d72cdf311abe69a80830f8e9a4b52891533626206f6b_1280.jpg",
+          "page": "https://pixabay.com/photos/sunset-sky-sea-beach-blackpool-7463873/",
+          "author": "20252177",
+          "license": "Pixabay Content License",
+          "w": 3931,
+          "h": 5897,
+          "query": "dawn horizon sea"
+        },
+        {
+          "provider": "pixabay",
+          "id": "9631187",
+          "url": "https://pixabay.com/get/g2027ca2b124227b6dff7e535193228dcca487b7cd4b15ffc09a87594d229b2e2d7be4146cfe097ae7ff31019e958a6e4387251e071e52946d3f30fdd7c256628_1280.jpg",
+          "page": "https://pixabay.com/photos/sunset-beach-ocean-sea-waves-9631187/",
+          "author": "thisismasud",
+          "license": "Pixabay Content License",
+          "w": 4000,
+          "h": 6000,
+          "query": "dawn horizon sea"
+        },
+        {
+          "provider": "pixabay",
+          "id": "4420635",
+          "url": "https://pixabay.com/get/g2872f6e0f615d7861b901ea02fbf3988d8090787a30708529cb4e0fa396c8ea423ad0d6b862e2fd7c758022b3f5f029d119e6e88e38d08695c85549057f19bc7_1280.jpg",
+          "page": "https://pixabay.com/photos/cliff-mountain-sunset-sea-ocean-4420635/",
+          "author": "deceptionpics",
+          "license": "Pixabay Content License",
+          "w": 3761,
+          "h": 4701,
+          "query": "sunrise clouds"
+        },
+        {
+          "provider": "pixabay",
+          "id": "7566021",
+          "url": "https://pixabay.com/get/g6dc115bc040b156d34a50508308aa153310c3e06fcd7659bce51a92cee3067e490dd1b73222278a5b02e096c5dcea47ca6119d0023a7207c104d721a939c0d81_1280.jpg",
+          "page": "https://pixabay.com/photos/dambergwarte-fog-foggy-foggy-forest-7566021/",
+          "author": "HF_AT",
+          "license": "Pixabay Content License",
+          "w": 4000,
+          "h": 6000,
+          "query": "mountain sunrise"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "sepia",
+          "paper": "sand",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "sepia",
+          "paper": "sand",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "sepia",
+          "paper": "sand",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "arch",
+          "grade": "sepia",
+          "paper": "sand",
+          "font": "Amiri Quran"
+        }
+      ],
+      "bufferPostId": "6b29156a0490cf80816213a6",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T12:02:50.911Z"
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "12:00",
+      "dueAt": "2026-12-29T12:00:00.000Z",
+      "name": "2026-12-29_1200",
+      "theme": "dua",
+      "hook": "Make dua every time you unlock your phone",
+      "texts": [
+        "q14",
+        "q37",
+        "q06",
+        "q08"
+      ],
+      "title": "Make dua every time you unlock your phone",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "3807667",
+          "url": "https://pixabay.com/get/ga5a6bbcdbdfa2513102114930cb10454614600e43e3ac2e662f092014ed70e537540a59689f81b14e38969114ae1882fb31277c63a6c4723c71201942ead3e20_1280.jpg",
+          "page": "https://pixabay.com/photos/mountain-valley-night-nature-3807667/",
+          "author": "aronvisuals",
+          "license": "Pixabay Content License",
+          "w": 3000,
+          "h": 3974,
+          "query": "moon clouds night"
+        },
+        {
+          "provider": "pixabay",
+          "id": "7573830",
+          "url": "https://pixabay.com/get/g96e9b17673d456cdb6dd9c0de2b0195486b2524ab5c8f012376b9343187589619c6691d714f1ab167f6a79bce32a01833afb7f00f6bca1a16417b2139cdd70a1_1280.jpg",
+          "page": "https://pixabay.com/photos/cup-on-plate-table-near-window-7573830/",
+          "author": "DesignScape",
+          "license": "Pixabay Content License",
+          "w": 3456,
+          "h": 5184,
+          "query": "window light"
+        },
+        {
+          "provider": "pixabay",
+          "id": "4702140",
+          "url": "https://pixabay.com/get/g07e47b18ea699bf4d63d3cdca6ac3d83171eb388dfa29211e5bbfd05ca14260300101e03b5f8c70f231629f472864f40ec10498d65ee134cf71d8ae6dc7b1a0c_1280.jpg",
+          "page": "https://pixabay.com/photos/lightning-rain-storm-thunderstorm-4702140/",
+          "author": "anurajsl",
+          "license": "Pixabay Content License",
+          "w": 4016,
+          "h": 5022,
+          "query": "moon clouds night"
+        },
+        {
+          "provider": "pixabay",
+          "id": "9920075",
+          "url": "https://pixabay.com/get/g56013331421a3ce8ab0b0c0b983c5a0e9bb88fe0f408e4bf5a4958164bb92f98521526f291721d10edcc88d1c4f6e6909cf0e3ab66f9958c8db2d702343675b9_1280.jpg",
+          "page": "https://pixabay.com/photos/road-mountain-road-alps-mountains-9920075/",
+          "author": "the_iop",
+          "license": "Pixabay Content License",
+          "w": 5037,
+          "h": 7555,
+          "query": "starry sky mountains"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "duo",
+          "paper": "olive",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "inset",
+          "grade": "duo",
+          "paper": "olive",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "duo",
+          "paper": "olive",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "duo",
+          "paper": "olive",
+          "font": "Scheherazade New"
+        }
+      ],
+      "bufferPostId": "6b29157a5697d6cc9214fbf7",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T12:03:06.246Z"
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "18:00",
+      "dueAt": "2026-12-29T18:00:00.000Z",
+      "name": "2026-12-29_1800",
+      "theme": "tawakkul",
+      "hook": "For the plans you cannot control",
+      "texts": [
+        "q07",
+        "q10",
+        "q42",
+        "q25"
+      ],
+      "title": "For the plans you cannot control",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "6540002",
+          "url": "https://pixabay.com/get/g8c67f23d1c5d81341dbabf2c08cfecfedad2ecf93659d040e336714fe2c223dd0d0f183fec843ee73d9ff594ad01fa2ebee80e401d7379b0f8aa0547570a1284_1280.jpg",
+          "page": "https://pixabay.com/photos/nature-dusk-outdoors-tree-sunset-6540002/",
+          "author": "tongsskth",
+          "license": "Pixabay Content License",
+          "w": 2339,
+          "h": 3120,
+          "query": "lone tree field"
+        },
+        {
+          "provider": "pixabay",
+          "id": "5158545",
+          "url": "https://pixabay.com/get/ge14c7fe71d77dba8c49df37b913f15122d1674fa1d576f0096922b450b51c9ba07a438567f14b4c7cf2f00862d47400ac9f6f6c26966a090ed943b4cc485a72a_1280.jpg",
+          "page": "https://pixabay.com/photos/newzealand-travel-sky-outdoors-5158545/",
+          "author": "alvinkhoooo",
+          "license": "Pixabay Content License",
+          "w": 3730,
+          "h": 4662,
+          "query": "road through mountains"
+        },
+        {
+          "provider": "pixabay",
+          "id": "7108298",
+          "url": "https://pixabay.com/get/g171922bf78ec4ddc008c9507491eeef0bc86bb86401b0f270bc3a420dbbbf84584927af4232f699382de7244b3297f050ec99584881584e689eb6e1bce6b2ec0_1280.jpg",
+          "page": "https://pixabay.com/photos/forest-woods-nature-path-trail-7108298/",
+          "author": "labunhanglimboo",
+          "license": "Pixabay Content License",
+          "w": 3712,
+          "h": 5568,
+          "query": "forest path light"
+        },
+        {
+          "provider": "pixabay",
+          "id": "4468569",
+          "url": "https://pixabay.com/get/g53cdff17affd69269fa6697756f631e20ef00424591641e7033b94b5cdeb7cc0c7ae0e8a59ba7985a4fd7452fc5c557cc514e2940fba7ec119bd827cc60df0fe_1280.jpg",
+          "page": "https://pixabay.com/photos/lighthouse-island-meadow-sylt-4468569/",
+          "author": "noelsch",
+          "license": "Pixabay Content License",
+          "w": 3024,
+          "h": 4032,
+          "query": "lighthouse sea"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "clay",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "clay",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "clay",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "clay",
+          "font": "Amiri Quran"
+        }
+      ],
+      "bufferPostId": "6b29158847258d916e24aeca",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T12:03:21.217Z"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "07:00",
+      "dueAt": "2026-12-30T07:00:00.000Z",
+      "name": "2026-12-30_0700",
+      "theme": "fajr",
+      "hook": "By the dawn: lock screens for early risers",
+      "texts": [
+        "q49",
+        "q50",
+        "q48",
+        "q43"
+      ],
+      "title": "By the dawn: lock screens for early risers",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "6210374",
+          "url": "https://pixabay.com/get/ge133d35f5f2c4a2450ef1f3e7cab02a4c30eafc6987bec64f519d283afdfd8c19b35aad761d2ad276d34623d7ff0fe0782a7fba72e2a294225cc871acdbde31c_1280.jpg",
+          "page": "https://pixabay.com/photos/batemans-tower-moonlight-nightscape-6210374/",
+          "author": "Whitechappel79",
+          "license": "Pixabay Content License",
+          "w": 4000,
+          "h": 6000,
+          "query": "sunrise sea"
+        },
+        {
+          "provider": "pixabay",
+          "id": "8216616",
+          "url": "https://pixabay.com/get/g7c1ed7fd63c4fc3d6530120be6618c178001dbfcb3ab60c0b095840fd0d7a2a8b005af750e46c608120062f3e238afd12a379280fa6098a4bd30da64dd2964fe_1280.jpg",
+          "page": "https://pixabay.com/photos/swiss-alps-switzerland-moon-8216616/",
+          "author": "xiSerge",
+          "license": "Pixabay Content License",
+          "w": 5504,
+          "h": 8256,
+          "query": "sunrise mountains"
+        },
+        {
+          "provider": "pixabay",
+          "id": "5686361",
+          "url": "https://pixabay.com/get/g69bd2b4c5b83b2ceb94a0f675a7251bc67c0482645c8960bb90700f9878134e0c0f1a5530eec32b41cad4bfb2fe62f1231e814e7ba6c21af5e533455fa75d1af_1280.jpg",
+          "page": "https://pixabay.com/photos/mountains-forest-trees-vegetation-5686361/",
+          "author": "DeltaWorks",
+          "license": "Pixabay Content License",
+          "w": 4000,
+          "h": 6000,
+          "query": "dawn sky"
+        },
+        {
+          "provider": "pixabay",
+          "id": "3337811",
+          "url": "https://pixabay.com/get/gbeb4c0b94c6ea2bed9bcc88d02b8937aea263bbec84f9f3a7cf32f9c425d750a383ec85b97e2501401c7b438a6871216f393fb450c7aabf8d70e8e602d7852d4_1280.jpg",
+          "page": "https://pixabay.com/photos/tree-nature-landscape-grass-wood-3337811/",
+          "author": "McArt",
+          "license": "Pixabay Content License",
+          "w": 2736,
+          "h": 3648,
+          "query": "morning mist"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "sepia",
+          "paper": "bone",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "sepia",
+          "paper": "bone",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "arch",
+          "grade": "sepia",
+          "paper": "bone",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "sepia",
+          "paper": "bone",
+          "font": "Scheherazade New"
+        }
+      ],
+      "bufferPostId": "6b2915985697d6cc92150d04",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T12:03:36.713Z"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "12:00",
+      "dueAt": "2026-12-30T12:00:00.000Z",
+      "name": "2026-12-30_1200",
+      "theme": "names",
+      "hook": "Which Name of Allah do you need today?",
+      "texts": [
+        "n12",
+        "n15",
+        "n19",
+        "n10"
+      ],
+      "title": "Which Name of Allah do you need today?",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "84598",
+          "url": "https://pixabay.com/get/g515b925e4d46c09b2e5a5a53b2158c4fe5f174bc3cc68333e32f435c8d1f55ff4050eca20b5e9cde383f305bccb78e9d_1280.jpg",
+          "page": "https://pixabay.com/photos/beach-caribbean-clouds-monsoon-84598/",
+          "author": "PublicDomainPictures",
+          "license": "Pixabay Content License",
+          "w": 3744,
+          "h": 5616,
+          "query": "ocean horizon"
+        },
+        {
+          "provider": "pixabay",
+          "id": "8190240",
+          "url": "https://pixabay.com/get/g19a96f17f55cebb2e55a47253d99ca8c83cdcda9762131db139b3c6710b2404e65cc584098689db9617c50a7a0b36e0ae17fda96a9a675bb3ca3bebe78ac9b5b_1280.jpg",
+          "page": "https://pixabay.com/photos/truck-night-sky-vehicle-transport-8190240/",
+          "author": "RonaldPlett",
+          "license": "Pixabay Content License",
+          "w": 5304,
+          "h": 7952,
+          "query": "starry sky"
+        },
+        {
+          "provider": "pixabay",
+          "id": "10530994",
+          "url": "https://pixabay.com/get/g68b7d8c3508a51be19c1d2dce0a22b28e644cecd3b56c617a0531134ec26e852a8d055bbc5ddc4048fe9bb79012ef241a16ed1997bc2068ecb30fa4ca25cc040_1280.jpg",
+          "page": "https://pixabay.com/photos/winter-snow-landscape-nature-10530994/",
+          "author": "Behn4m",
+          "license": "Pixabay Content License",
+          "w": 3936,
+          "h": 5718,
+          "query": "clouds above mountains"
+        },
+        {
+          "provider": "pixabay",
+          "id": "109930",
+          "url": "https://pixabay.com/get/g303f6104fdd5fc298ddd053f821b6584748ad99240af51f54a25e33407c2ac46c3f6f0dd8ec3ee133ebe494bc128edc734a3af1119e7ed96441ddf65d024c21d_1280.jpg",
+          "page": "https://pixabay.com/photos/sand-template-beach-texture-109930/",
+          "author": "leli",
+          "license": "Pixabay Content License",
+          "w": 2736,
+          "h": 3648,
+          "query": "desert dunes sunset"
+        }
+      ],
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "sand",
+          "font": "Amiri"
+        },
+        {
+          "layout": "split",
+          "grade": "matte",
+          "paper": "sand",
+          "font": "Aref Ruqaa"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "sand",
+          "font": "Amiri"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "sand",
+          "font": "Aref Ruqaa"
+        }
+      ],
+      "bufferPostId": "6b2915a70490cf808162305f",
+      "status": "scheduled",
+      "createdAt": "2026-12-21T12:03:51.912Z"
     }
   ]
 }
