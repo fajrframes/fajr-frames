@@ -164,8 +164,8 @@ async function makeWord(engine, slot, usedPhotoIds) {
   const d = plainLook(ph ? ph.photoId : null, pick(r, ['matte', 'dusk', 'mono']));
   const slides = [];
   const save = (f, buf) => { const file = path.join(dir, f); fs.writeFileSync(file, buf); slides.push(file); };
-  for (const [i, part] of ['hook', 'root', 'quran', 'today'].entries()) save(`${i + 1}-${part}.jpg`, await engine.slide('word', d, { w, part }));
-  save('5-follow.jpg', await engine.slide('cta', d, 'Follow for a new Arabic word every day'));
+  for (const [i, part] of ['hook', ...(w.root ? ['root'] : []), 'quran', 'today'].entries()) save(`${i + 1}-${part}.jpg`, await engine.slide('word', d, { w, part }));
+  save(`${slides.length + 1}-follow.jpg`, await engine.slide('cta', d, 'Follow for a new Arabic word every day'));
   if (ph) await engine.dropPhoto(ph.photoId);
   const caption = wordCaption(w, cfg);
   return { date: slot.day, slot: slot.time, dueAt: slot.dueAt, name, dir, kind: 'word', wordId: w.id, theme: `word:${w.id}`, hook: w.hook,

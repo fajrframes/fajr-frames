@@ -1,5 +1,5 @@
 {
- "_about": "Arabic word posts. Arabic spelling, root, counts and first occurrence are computed from the Quranic Arabic Corpus (furqan.co edition, github.com/mustafa0x/quran-morphology) by work/words/stats.py, not typed by hand. Turkish forms are from the Turkish Language Association dictionary (sozluk.gov.tr), Indonesian from Wikipedia's list of Indonesian loanwords, English from Merriam-Webster. Counts are lemma counts; other counting methods can differ slightly.",
+ "_about": "Arabic word posts. Arabic spelling, root, counts and first occurrence are computed from the Quranic Arabic Corpus (furqan.co edition, github.com/mustafa0x/quran-morphology) by work/words scripts, not typed by hand. Exception: 5 headwords that never occur in the Quran as nouns (arTyped: ʿaql, fikr, ikhlāṣ, tawḥīd, tawakkul) are typed and checked letter by letter against the Turkish Language Association's transliteration (ʿaḳl, fikr, iḫlāṣ, tevḥīd, tevekkul). Turkish forms and meanings are from sozluk.gov.tr (each entry says Arapça), Indonesian from Wikipedia's list of Indonesian loanwords, English from Merriam-Webster. Counts are lemma counts (countAs 'verb': the verb; 'root': all words of the root); other counting methods can differ slightly.",
  "words": [
   {
    "id": "kitab",
@@ -31,7 +31,8 @@
     "https://furqan.co/quran-roots/كتب",
     "https://sozluk.gov.tr/?ara=kitap",
     "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
-   ]
+   ],
+   "arTyped": false
   },
   {
    "id": "sabr",
@@ -63,7 +64,8 @@
     "https://furqan.co/quran-roots/صبر",
     "https://sozluk.gov.tr/?ara=sabır",
     "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
-   ]
+   ],
+   "arTyped": false
   },
   {
    "id": "rahma",
@@ -95,7 +97,8 @@
     "https://furqan.co/quran-roots/رحم",
     "https://sozluk.gov.tr/?ara=rahmet",
     "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
-   ]
+   ],
+   "arTyped": false
   },
   {
    "id": "dua",
@@ -127,7 +130,8 @@
     "https://furqan.co/quran-roots/دعو",
     "https://sozluk.gov.tr/?ara=dua",
     "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
-   ]
+   ],
+   "arTyped": false
   },
   {
    "id": "ilm",
@@ -159,7 +163,8 @@
     "https://furqan.co/quran-roots/علم",
     "https://sozluk.gov.tr/?ara=ilim",
     "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
-   ]
+   ],
+   "arTyped": false
   },
   {
    "id": "haqq",
@@ -191,7 +196,8 @@
     "https://furqan.co/quran-roots/حقق",
     "https://sozluk.gov.tr/?ara=hak",
     "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
-   ]
+   ],
+   "arTyped": false
   },
   {
    "id": "waqt",
@@ -223,7 +229,8 @@
     "https://furqan.co/quran-roots/وقت",
     "https://sozluk.gov.tr/?ara=vakit",
     "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
-   ]
+   ],
+   "arTyped": false
   },
   {
    "id": "dunya",
@@ -255,7 +262,8 @@
     "https://furqan.co/quran-roots/دنو",
     "https://sozluk.gov.tr/?ara=dünya",
     "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
-   ]
+   ],
+   "arTyped": false
   },
   {
    "id": "khabar",
@@ -287,7 +295,8 @@
     "https://furqan.co/quran-roots/خبر",
     "https://sozluk.gov.tr/?ara=haber",
     "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
-   ]
+   ],
+   "arTyped": false
   },
   {
    "id": "nafs",
@@ -319,7 +328,8 @@
     "https://furqan.co/quran-roots/نفس",
     "https://sozluk.gov.tr/?ara=nefis",
     "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
-   ]
+   ],
+   "arTyped": false
   },
   {
    "id": "saa",
@@ -351,7 +361,8 @@
     "https://furqan.co/quran-roots/سوع",
     "https://sozluk.gov.tr/?ara=saat",
     "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
-   ]
+   ],
+   "arTyped": false
   },
   {
    "id": "masjid",
@@ -389,7 +400,8 @@
     "https://sozluk.gov.tr/?ara=mescit",
     "https://www.merriam-webster.com/dictionary/mosque",
     "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
-   ]
+   ],
+   "arTyped": false
   },
   {
    "id": "sultan",
@@ -427,7 +439,8 @@
     "https://sozluk.gov.tr/?ara=sultan",
     "https://www.merriam-webster.com/dictionary/sultan",
     "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
-   ]
+   ],
+   "arTyped": false
   },
   {
    "id": "halal",
@@ -465,7 +478,8 @@
     "https://sozluk.gov.tr/?ara=helal",
     "https://www.merriam-webster.com/dictionary/halal",
     "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
-   ]
+   ],
+   "arTyped": false
   },
   {
    "id": "shukr",
@@ -497,7 +511,8 @@
     "https://furqan.co/quran-roots/شكر",
     "https://sozluk.gov.tr/?ara=şükür",
     "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
-   ]
+   ],
+   "arTyped": false
   },
   {
    "id": "hikma",
@@ -529,7 +544,8 @@
     "https://furqan.co/quran-roots/حكم",
     "https://sozluk.gov.tr/?ara=hikmet",
     "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
-   ]
+   ],
+   "arTyped": false
   },
   {
    "id": "alam",
@@ -561,7 +577,8 @@
     "https://furqan.co/quran-roots/علم",
     "https://sozluk.gov.tr/?ara=alem",
     "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
-   ]
+   ],
+   "arTyped": false
   },
   {
    "id": "taqdir",
@@ -593,7 +610,8 @@
     "https://furqan.co/quran-roots/قدر",
     "https://sozluk.gov.tr/?ara=takdir",
     "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
-   ]
+   ],
+   "arTyped": false
   },
   {
    "id": "khalq",
@@ -625,11 +643,12 @@
     "https://furqan.co/quran-roots/خلق",
     "https://sozluk.gov.tr/?ara=halk",
     "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
-   ]
+   ],
+   "arTyped": false
   },
   {
    "id": "aql",
-   "ar": "عَقَلُ",
+   "ar": "عَقْل",
    "tr": "ʿaql",
    "meaning": "reason",
    "root": "ع ق ل",
@@ -657,7 +676,8 @@
     "https://furqan.co/quran-roots/عقل",
     "https://sozluk.gov.tr/?ara=akıl",
     "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
-   ]
+   ],
+   "arTyped": true
   },
   {
    "id": "kursi",
@@ -689,7 +709,8 @@
     "https://furqan.co/quran-roots/كرس",
     "https://sozluk.gov.tr/?ara=kürsü",
     "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
-   ]
+   ],
+   "arTyped": false
   },
   {
    "id": "salam",
@@ -721,7 +742,8 @@
     "https://furqan.co/quran-roots/سلم",
     "https://sozluk.gov.tr/?ara=selam",
     "https://www.merriam-webster.com/dictionary/salaam"
-   ]
+   ],
+   "arTyped": false
   },
   {
    "id": "imam",
@@ -753,6 +775,5011 @@
     "https://furqan.co/quran-roots/أمم",
     "https://sozluk.gov.tr/?ara=imam",
     "https://www.merriam-webster.com/dictionary/imam"
+   ],
+   "arTyped": false
+  },
+  {
+   "id": "akhir",
+   "ar": "آخِر",
+   "arTyped": false,
+   "tr": "ākhir",
+   "meaning": "last; the Hereafter",
+   "root": "أ خ ر",
+   "rootTr": "ʾ-kh-r",
+   "rootMeaning": "to come after",
+   "count": 155,
+   "countAs": "word",
+   "rootCount": 250,
+   "first": "Al-Baqarah 2:4",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ahiret",
+     "meaning": "the hereafter"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "akhir · akhirat",
+     "meaning": "end · hereafter"
+    }
+   ],
+   "fact": "The Quran uses it for 'the last' and for al-ākhira, the Hereafter.",
+   "hook": "The word behind akhirat and ahiret",
+   "sources": [
+    "https://furqan.co/quran-roots/أخر",
+    "https://sozluk.gov.tr/gts?ara=ahiret",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "hukm",
+   "ar": "حُكْم",
+   "arTyped": false,
+   "tr": "ḥukm",
+   "meaning": "judgement",
+   "root": "ح ك م",
+   "rootTr": "ḥ-k-m",
+   "rootMeaning": "to judge",
+   "count": 30,
+   "countAs": "word",
+   "rootCount": 210,
+   "first": "Al 'Imran 3:79",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "hüküm",
+     "meaning": "judgement; court ruling"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "hukum",
+     "meaning": "law"
+    }
+   ],
+   "fact": "",
+   "hook": "From Arabic ḥukm to Indonesian hukum, 'law'",
+   "sources": [
+    "https://furqan.co/quran-roots/حكم",
+    "https://sozluk.gov.tr/gts?ara=h%C3%BCk%C3%BCm",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "amal",
+   "ar": "عَمَل",
+   "arTyped": false,
+   "tr": "ʿamal",
+   "meaning": "deed",
+   "root": "ع م ل",
+   "rootTr": "ʿ-m-l",
+   "rootMeaning": "to work, to do",
+   "count": 71,
+   "countAs": "word",
+   "rootCount": 360,
+   "first": "Al-Baqarah 2:139",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "amel",
+     "meaning": "deed"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "amal",
+     "meaning": "alms giving, good deed"
+    }
+   ],
+   "fact": "",
+   "hook": "Your deeds in Arabic, Turkish and Indonesian",
+   "sources": [
+    "https://furqan.co/quran-roots/عمل",
+    "https://sozluk.gov.tr/gts?ara=amel",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "asl",
+   "ar": "أَصْل",
+   "arTyped": false,
+   "tr": "aṣl",
+   "meaning": "root, origin",
+   "root": "أ ص ل",
+   "rootTr": "ʾ-ṣ-l",
+   "rootMeaning": "root, foundation",
+   "count": 3,
+   "countAs": "word",
+   "rootCount": 10,
+   "first": "Ibrahim 14:24",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "asıl",
+     "meaning": "origin; the real thing"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "asal",
+     "meaning": "origin"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for 'origin'",
+   "sources": [
+    "https://furqan.co/quran-roots/أصل",
+    "https://sozluk.gov.tr/gts?ara=as%C4%B1l",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "awwal",
+   "ar": "أَوَّل",
+   "arTyped": false,
+   "tr": "awwal",
+   "meaning": "first",
+   "root": "أ و ل",
+   "rootTr": "ʾ-w-l",
+   "rootMeaning": "to go back to, to be first",
+   "count": 82,
+   "countAs": "word",
+   "rootCount": 125,
+   "first": "Al-Baqarah 2:41",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "evvel",
+     "meaning": "before, earlier"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "awal",
+     "meaning": "beginning"
+    }
+   ],
+   "fact": "Al-Awwal, the First, is one of the Names of Allah (57:3).",
+   "hook": "The first word: awwal",
+   "sources": [
+    "https://furqan.co/quran-roots/أول",
+    "https://sozluk.gov.tr/gts?ara=evvel",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "badan",
+   "ar": "بَدَن",
+   "arTyped": false,
+   "tr": "badan",
+   "meaning": "body",
+   "root": "ب د ن",
+   "rootTr": "b-d-n",
+   "rootMeaning": "body",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 2,
+   "first": "Yunus 10:92",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "beden",
+     "meaning": "body"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "badan",
+     "meaning": "body"
+    }
+   ],
+   "fact": "",
+   "hook": "This word for 'body' appears only once in the Quran",
+   "sources": [
+    "https://furqan.co/quran-roots/بدن",
+    "https://sozluk.gov.tr/gts?ara=beden",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "batin",
+   "ar": "باطِن",
+   "arTyped": false,
+   "tr": "bāṭin",
+   "meaning": "inner, hidden",
+   "root": "ب ط ن",
+   "rootTr": "b-ṭ-n",
+   "rootMeaning": "belly, inside",
+   "count": 3,
+   "countAs": "word",
+   "rootCount": 25,
+   "first": "Al-An'am 6:120",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "batin",
+     "meaning": "inner self"
+    }
+   ],
+   "fact": "Al-Bāṭin, the Hidden, is one of the Names of Allah (57:3).",
+   "hook": "The Arabic word for what is hidden inside",
+   "sources": [
+    "https://furqan.co/quran-roots/بطن",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "baraka",
+   "ar": "بَرَكَة",
+   "arTyped": false,
+   "tr": "baraka",
+   "meaning": "blessing",
+   "root": "ب ر ك",
+   "rootTr": "b-r-k",
+   "rootMeaning": "blessing",
+   "count": 3,
+   "countAs": "word",
+   "rootCount": 32,
+   "first": "Al-A'raf 7:96",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "bereket",
+     "meaning": "abundance"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "berkah",
+     "meaning": "blessing"
+    }
+   ],
+   "fact": "",
+   "hook": "Baraka: the word for blessing",
+   "sources": [
+    "https://furqan.co/quran-roots/برك",
+    "https://sozluk.gov.tr/gts?ara=bereket",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "fajr",
+   "ar": "فَجْر",
+   "arTyped": false,
+   "tr": "fajr",
+   "meaning": "dawn",
+   "root": "ف ج ر",
+   "rootTr": "f-j-r",
+   "rootMeaning": "to break open",
+   "count": 6,
+   "countAs": "word",
+   "rootCount": 24,
+   "first": "Al-Baqarah 2:187",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "fajar",
+     "meaning": "dawn"
+    }
+   ],
+   "fact": "Surah 89 is named Al-Fajr, the Dawn.",
+   "hook": "The word in our name: fajr",
+   "sources": [
+    "https://furqan.co/quran-roots/فجر",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "faqir",
+   "ar": "فَقِير",
+   "arTyped": false,
+   "tr": "faqīr",
+   "meaning": "poor",
+   "root": "ف ق ر",
+   "rootTr": "f-q-r",
+   "rootMeaning": "poverty, need",
+   "count": 12,
+   "countAs": "word",
+   "rootCount": 14,
+   "first": "Al-Baqarah 2:271",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "fakir",
+     "meaning": "poor"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "fakir",
+     "meaning": "poor person, pauper"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for 'poor'",
+   "sources": [
+    "https://furqan.co/quran-roots/فقر",
+    "https://sozluk.gov.tr/gts?ara=fakir",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "hakim2",
+   "ar": "حاكِم",
+   "arTyped": false,
+   "tr": "ḥākim",
+   "meaning": "judge, ruler",
+   "root": "ح ك م",
+   "rootTr": "ḥ-k-m",
+   "rootMeaning": "to judge",
+   "count": 5,
+   "countAs": "word",
+   "rootCount": 210,
+   "first": "Al-A'raf 7:87",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "hakim",
+     "meaning": "judge (in court of law)"
+    }
+   ],
+   "fact": "",
+   "hook": "Why an Indonesian judge is a hakim",
+   "sources": [
+    "https://furqan.co/quran-roots/حكم",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "haram",
+   "ar": "حَرام",
+   "arTyped": false,
+   "tr": "ḥarām",
+   "meaning": "forbidden; sacred",
+   "root": "ح ر م",
+   "rootTr": "ḥ-r-m",
+   "rootMeaning": "to forbid; sacred",
+   "count": 33,
+   "countAs": "word",
+   "rootCount": 83,
+   "first": "Al-Baqarah 2:144",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "haram",
+     "meaning": "forbidden by religion"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "haram",
+     "meaning": "religiously unlawful"
+    }
+   ],
+   "fact": "It also means 'sacred', as in al-Masjid al-Ḥarām.",
+   "hook": "Haram also means sacred",
+   "sources": [
+    "https://furqan.co/quran-roots/حرم",
+    "https://sozluk.gov.tr/gts?ara=haram",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "hayawan",
+   "ar": "حَيَوان",
+   "arTyped": false,
+   "tr": "ḥayawān",
+   "meaning": "life",
+   "root": "ح ي ي",
+   "rootTr": "ḥ-y-y",
+   "rootMeaning": "to live",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 189,
+   "first": "Al-'Ankabut 29:64",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "hayvan",
+     "meaning": "animal"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "hewan",
+     "meaning": "animal"
+    }
+   ],
+   "fact": "Its only Quranic use (29:64) calls the Hereafter the true life. Today it means 'animal'.",
+   "hook": "In the Quran this word means 'life', today 'animal'",
+   "sources": [
+    "https://furqan.co/quran-roots/حيي",
+    "https://sozluk.gov.tr/gts?ara=hayvan",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "idhn",
+   "ar": "إِذْن",
+   "arTyped": false,
+   "tr": "idhn",
+   "meaning": "permission",
+   "root": "أ ذ ن",
+   "rootTr": "ʾ-dh-n",
+   "rootMeaning": "to permit; ear",
+   "count": 39,
+   "countAs": "word",
+   "rootCount": 102,
+   "first": "Al-Baqarah 2:97",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "izin",
+     "meaning": "permission"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "izin",
+     "meaning": "permission, to permit"
+    }
+   ],
+   "fact": "",
+   "hook": "Izin, izin: permission in two languages",
+   "sources": [
+    "https://furqan.co/quran-roots/أذن",
+    "https://sozluk.gov.tr/gts?ara=izin",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "jawab",
+   "ar": "جَواب",
+   "arTyped": false,
+   "tr": "jawāb",
+   "meaning": "answer",
+   "root": "ج ب ي",
+   "rootTr": "j-w-b",
+   "rootMeaning": "to answer",
+   "count": 5,
+   "countAs": "word",
+   "rootCount": 12,
+   "first": "Al-A'raf 7:82",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "cevap",
+     "meaning": "answer"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "jawab",
+     "meaning": "answer"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for 'answer'",
+   "sources": [
+    "https://furqan.co/quran-roots/جبي",
+    "https://sozluk.gov.tr/gts?ara=cevap",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "jumua",
+   "ar": "جُمُعَة",
+   "arTyped": false,
+   "tr": "jumuʿa",
+   "meaning": "Friday, gathering",
+   "root": "ج م ع",
+   "rootTr": "j-m-ʿ",
+   "rootMeaning": "to gather",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 129,
+   "first": "Al-Jumu'ah 62:9",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "cuma",
+     "meaning": "Friday"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "jumat",
+     "meaning": "Friday"
+    }
+   ],
+   "fact": "Surah 62, Al-Jumuʿa, is named after it.",
+   "hook": "Why Friday is called the day of gathering",
+   "sources": [
+    "https://furqan.co/quran-roots/جمع",
+    "https://sozluk.gov.tr/gts?ara=cuma",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "zahir",
+   "ar": "ظاهِر",
+   "arTyped": false,
+   "tr": "ẓāhir",
+   "meaning": "outward, apparent",
+   "root": "ظ ه ر",
+   "rootTr": "ẓ-h-r",
+   "rootMeaning": "back; to appear",
+   "count": 8,
+   "countAs": "word",
+   "rootCount": 59,
+   "first": "Al-An'am 6:120",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "lahir",
+     "meaning": "to be born; physical, external, outer"
+    }
+   ],
+   "fact": "Aẓ-Ẓāhir, the Manifest, is one of the Names of Allah (57:3).",
+   "hook": "From Arabic ẓāhir to Indonesian lahir",
+   "sources": [
+    "https://furqan.co/quran-roots/ظهر",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "majlis",
+   "ar": "مَجالِس",
+   "arTyped": false,
+   "tr": "majālis",
+   "meaning": "places of sitting",
+   "root": "ج ل س",
+   "rootTr": "j-l-s",
+   "rootMeaning": "to sit",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 1,
+   "first": "Al-Mujadilah 58:11",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "majelis",
+     "meaning": "assembly, board, council"
+    }
+   ],
+   "fact": "It appears in 58:11, about making room in gatherings.",
+   "hook": "The Arabic word for a place where people sit",
+   "sources": [
+    "https://furqan.co/quran-roots/جلس",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "malak",
+   "ar": "مَلَك",
+   "arTyped": false,
+   "tr": "malak",
+   "meaning": "angel",
+   "root": "م ل ك",
+   "rootTr": "m-l-k",
+   "rootMeaning": "to own, to rule",
+   "count": 88,
+   "countAs": "word",
+   "rootCount": 206,
+   "first": "Al-Baqarah 2:30",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "melek",
+     "meaning": "angel"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "malaikat",
+     "meaning": "angel"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for 'angel'",
+   "sources": [
+    "https://furqan.co/quran-roots/ملك",
+    "https://sozluk.gov.tr/gts?ara=melek",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "mawt",
+   "ar": "مَوْت",
+   "arTyped": false,
+   "tr": "mawt",
+   "meaning": "death",
+   "root": "م و ت",
+   "rootTr": "m-w-t",
+   "rootMeaning": "to die",
+   "count": 50,
+   "countAs": "word",
+   "rootCount": 165,
+   "first": "Al-Baqarah 2:19",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "maut",
+     "meaning": "dead, deadly"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for 'death'",
+   "sources": [
+    "https://furqan.co/quran-roots/موت",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "nabi",
+   "ar": "نَبِيّ",
+   "arTyped": false,
+   "tr": "nabī",
+   "meaning": "prophet",
+   "root": "ن ب أ",
+   "rootTr": "n-b-ʾ",
+   "rootMeaning": "news, to inform",
+   "count": 75,
+   "countAs": "word",
+   "rootCount": 160,
+   "first": "Al-Baqarah 2:61",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "nebi",
+     "meaning": "prophet (without a new book)"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "nabi",
+     "meaning": "prophet"
+    }
+   ],
+   "fact": "It shares its root with nabaʾ, 'news'.",
+   "hook": "Prophet and news share one root",
+   "sources": [
+    "https://furqan.co/quran-roots/نبأ",
+    "https://sozluk.gov.tr/gts?ara=nebi",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "rasul",
+   "ar": "رَسُول",
+   "arTyped": false,
+   "tr": "rasūl",
+   "meaning": "messenger",
+   "root": "ر س ل",
+   "rootTr": "r-s-l",
+   "rootMeaning": "to send",
+   "count": 332,
+   "countAs": "word",
+   "rootCount": 513,
+   "first": "Al-Baqarah 2:87",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "resul",
+     "meaning": "messenger (with a scripture)"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "rasul",
+     "meaning": "prophet, apostle"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for 'messenger'",
+   "sources": [
+    "https://furqan.co/quran-roots/رسل",
+    "https://sozluk.gov.tr/gts?ara=resul",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "sahib",
+   "ar": "صاحِب",
+   "arTyped": false,
+   "tr": "ṣāḥib",
+   "meaning": "companion",
+   "root": "ص ح ب",
+   "rootTr": "ṣ-ḥ-b",
+   "rootMeaning": "to accompany",
+   "count": 12,
+   "countAs": "word",
+   "rootCount": 97,
+   "first": "An-Nisa 4:36",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "sahip",
+     "meaning": "owner"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "sahabat",
+     "meaning": "close friend"
+    }
+   ],
+   "fact": "In Turkish it came to mean 'owner', in Indonesian 'close friend'.",
+   "hook": "Companion, owner or best friend?",
+   "sources": [
+    "https://furqan.co/quran-roots/صحب",
+    "https://sozluk.gov.tr/gts?ara=sahip",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "salah",
+   "ar": "صَلاة",
+   "arTyped": false,
+   "tr": "ṣalāh",
+   "meaning": "prayer",
+   "root": "ص ل و",
+   "rootTr": "ṣ-l-w",
+   "rootMeaning": "to pray",
+   "count": 83,
+   "countAs": "word",
+   "rootCount": 99,
+   "first": "Al-Baqarah 2:3",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "salat",
+     "meaning": "to pray (for Muslims)"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for prayer",
+   "sources": [
+    "https://furqan.co/quran-roots/صلو",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "sadaqa",
+   "ar": "صَدَقَة",
+   "arTyped": false,
+   "tr": "ṣadaqa",
+   "meaning": "charity",
+   "root": "ص د ق",
+   "rootTr": "ṣ-d-q",
+   "rootMeaning": "to be truthful",
+   "count": 13,
+   "countAs": "word",
+   "rootCount": 155,
+   "first": "Al-Baqarah 2:196",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "sadaka",
+     "meaning": "charity"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "sedekah",
+     "meaning": "charitable gift, alms"
+    }
+   ],
+   "fact": "It shares its root with ṣidq, truthfulness.",
+   "hook": "Charity and truth share one root",
+   "sources": [
+    "https://furqan.co/quran-roots/صدق",
+    "https://sozluk.gov.tr/gts?ara=sadaka",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "shaytan",
+   "ar": "شَيْطان",
+   "arTyped": false,
+   "tr": "shayṭān",
+   "meaning": "devil",
+   "root": "ش ط ن",
+   "rootTr": "sh-ṭ-n",
+   "rootMeaning": "to be far",
+   "count": 88,
+   "countAs": "word",
+   "rootCount": 88,
+   "first": "Al-Baqarah 2:14",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "şeytan",
+     "meaning": "devil"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "setan",
+     "meaning": "devil, demon"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word behind şeytan and setan",
+   "sources": [
+    "https://furqan.co/quran-roots/شطن",
+    "https://sozluk.gov.tr/gts?ara=%C5%9Feytan",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "sharia",
+   "ar": "شَرِيعَة",
+   "arTyped": false,
+   "tr": "sharīʿa",
+   "meaning": "path, law",
+   "root": "ش ر ع",
+   "rootTr": "sh-r-ʿ",
+   "rootMeaning": "to set a way",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 5,
+   "first": "Al-Jathiyah 45:18",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "syariat",
+     "meaning": "Islamic law"
+    }
+   ],
+   "fact": "",
+   "hook": "A word that appears only once in the Quran",
+   "sources": [
+    "https://furqan.co/quran-roots/شرع",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "umr",
+   "ar": "عُمُر",
+   "arTyped": false,
+   "tr": "ʿumur",
+   "meaning": "lifetime",
+   "root": "ع م ر",
+   "rootTr": "ʿ-m-r",
+   "rootMeaning": "to live long; to build",
+   "count": 7,
+   "countAs": "word",
+   "rootCount": 24,
+   "first": "Yunus 10:16",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ömür",
+     "meaning": "life, lifetime"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "umur",
+     "meaning": "age"
+    }
+   ],
+   "fact": "In Indonesian umur means 'age'.",
+   "hook": "Your age in Arabic, Turkish and Indonesian",
+   "sources": [
+    "https://furqan.co/quran-roots/عمر",
+    "https://sozluk.gov.tr/gts?ara=%C3%B6m%C3%BCr",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "zakah",
+   "ar": "زَكاة",
+   "arTyped": false,
+   "tr": "zakāh",
+   "meaning": "purifying charity",
+   "root": "ز ك و",
+   "rootTr": "z-k-w",
+   "rootMeaning": "to grow, to be pure",
+   "count": 32,
+   "countAs": "word",
+   "rootCount": 59,
+   "first": "Al-Baqarah 2:43",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "zekât",
+     "meaning": "obligatory charity"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "zakat",
+     "meaning": "alms"
+    }
+   ],
+   "fact": "Its root means to grow and to be pure.",
+   "hook": "Zakat comes from a root meaning 'to grow'",
+   "sources": [
+    "https://furqan.co/quran-roots/زكو",
+    "https://sozluk.gov.tr/gts?ara=zek%C3%A2t",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "lisan",
+   "ar": "لِسان",
+   "arTyped": false,
+   "tr": "lisān",
+   "meaning": "tongue, language",
+   "root": "ل س ن",
+   "rootTr": "l-s-n",
+   "rootMeaning": "tongue",
+   "count": 25,
+   "countAs": "word",
+   "rootCount": 25,
+   "first": "Al 'Imran 3:78",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "lisan",
+     "meaning": "verbally, tongue"
+    }
+   ],
+   "fact": "In the Quran it means both 'tongue' and 'language'.",
+   "hook": "Tongue and language: one Arabic word",
+   "sources": [
+    "https://furqan.co/quran-roots/لسن",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "sabt",
+   "ar": "سَبْت",
+   "arTyped": false,
+   "tr": "sabt",
+   "meaning": "Sabbath, rest",
+   "root": "س ب ت",
+   "rootTr": "s-b-t",
+   "rootMeaning": "to rest",
+   "count": 6,
+   "countAs": "word",
+   "rootCount": 9,
+   "first": "Al-Baqarah 2:65",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "sabtu",
+     "meaning": "Saturday"
+    }
+   ],
+   "fact": "Indonesian Saturday, Sabtu, comes from it.",
+   "hook": "Why Saturday is Sabtu in Indonesian",
+   "sources": [
+    "https://furqan.co/quran-roots/سبت",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "ahad",
+   "ar": "أَحَد",
+   "arTyped": false,
+   "tr": "aḥad",
+   "meaning": "one",
+   "root": "أ ح د",
+   "rootTr": "ʾ-ḥ-d",
+   "rootMeaning": "one",
+   "count": 74,
+   "countAs": "word",
+   "rootCount": 85,
+   "first": "Al-Baqarah 2:96",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "ahad",
+     "meaning": "Sunday"
+    }
+   ],
+   "fact": "Al-Aḥad, the One, is in the first verse of Surah Al-Ikhlas (112:1). In Indonesian, Ahad means Sunday.",
+   "hook": "In Indonesian, 'one' became Sunday",
+   "sources": [
+    "https://furqan.co/quran-roots/أحد",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "ajal",
+   "ar": "أَجَل",
+   "arTyped": false,
+   "tr": "ajal",
+   "meaning": "appointed term",
+   "root": "أ ج ل",
+   "rootTr": "ʾ-j-l",
+   "rootMeaning": "appointed time",
+   "count": 52,
+   "countAs": "word",
+   "rootCount": 56,
+   "first": "Al-Baqarah 2:231",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ecel",
+     "meaning": "time of death"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "ajal",
+     "meaning": "death"
+    }
+   ],
+   "fact": "In Turkish and Indonesian it means the time of death.",
+   "hook": "The Arabic word for an appointed time",
+   "sources": [
+    "https://furqan.co/quran-roots/أجل",
+    "https://sozluk.gov.tr/gts?ara=ecel",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "dawa",
+   "ar": "دَعْوَى",
+   "arTyped": false,
+   "tr": "daʿwā",
+   "meaning": "call, claim",
+   "root": "د ع و",
+   "rootTr": "d-ʿ-w",
+   "rootMeaning": "to call",
+   "count": 4,
+   "countAs": "word",
+   "rootCount": 212,
+   "first": "Al-A'raf 7:5",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "dava",
+     "meaning": "lawsuit; cause"
+    }
+   ],
+   "fact": "In Turkish, dava means a lawsuit.",
+   "hook": "Why a Turkish lawsuit is a dava",
+   "sources": [
+    "https://furqan.co/quran-roots/دعو",
+    "https://sozluk.gov.tr/gts?ara=dava"
+   ]
+  },
+  {
+   "id": "dawah",
+   "ar": "دَعْوَة",
+   "arTyped": false,
+   "tr": "daʿwa",
+   "meaning": "call",
+   "root": "د ع و",
+   "rootTr": "d-ʿ-w",
+   "rootMeaning": "to call",
+   "count": 6,
+   "countAs": "word",
+   "rootCount": 212,
+   "first": "Al-Baqarah 2:186",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "dakwah",
+     "meaning": "sermon"
+    }
+   ],
+   "fact": "In Indonesian, dakwah means a sermon.",
+   "hook": "From Arabic daʿwa to Indonesian dakwah",
+   "sources": [
+    "https://furqan.co/quran-roots/دعو",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "ghayb",
+   "ar": "غَيْب",
+   "arTyped": false,
+   "tr": "ghayb",
+   "meaning": "the unseen",
+   "root": "غ ي ب",
+   "rootTr": "gh-y-b",
+   "rootMeaning": "to be absent",
+   "count": 49,
+   "countAs": "word",
+   "rootCount": 60,
+   "first": "Al-Baqarah 2:3",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "gaib",
+     "meaning": "unseen"
+    }
+   ],
+   "fact": "Belief in the unseen is mentioned at the start of Al-Baqarah.",
+   "hook": "The Arabic word for the unseen",
+   "sources": [
+    "https://furqan.co/quran-roots/غيب",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "hadiyya",
+   "ar": "هَدِيَّة",
+   "arTyped": false,
+   "tr": "hadiyya",
+   "meaning": "gift",
+   "root": "ه د ي",
+   "rootTr": "h-d-y",
+   "rootMeaning": "to guide; to give",
+   "count": 2,
+   "countAs": "word",
+   "rootCount": 316,
+   "first": "An-Naml 27:35",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "hediye",
+     "meaning": "gift"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "hadiah",
+     "meaning": "gift, present"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for 'gift'",
+   "sources": [
+    "https://furqan.co/quran-roots/هدي",
+    "https://sozluk.gov.tr/gts?ara=hediye",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "khiyana",
+   "ar": "خِيانَة",
+   "arTyped": false,
+   "tr": "khiyāna",
+   "meaning": "betrayal",
+   "root": "خ و ن",
+   "rootTr": "kh-w-n",
+   "rootMeaning": "to betray",
+   "count": 2,
+   "countAs": "word",
+   "rootCount": 16,
+   "first": "Al-Anfal 8:58",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "hıyanet",
+     "meaning": "betrayal"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "khianat",
+     "meaning": "betrayal, treason"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for betrayal",
+   "sources": [
+    "https://furqan.co/quran-roots/خون",
+    "https://sozluk.gov.tr/gts?ara=h%C4%B1yanet",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "afw",
+   "ar": "عَفْو",
+   "arTyped": false,
+   "tr": "ʿafw",
+   "meaning": "pardon",
+   "root": "ع ف و",
+   "rootTr": "ʿ-f-w",
+   "rootMeaning": "to pardon",
+   "count": 2,
+   "countAs": "word",
+   "rootCount": 35,
+   "first": "Al-Baqarah 2:219",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "af",
+     "meaning": "pardon"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "maaf",
+     "meaning": "sorry, to apologise"
+    }
+   ],
+   "fact": "Indonesian maaf, 'sorry', comes from it.",
+   "hook": "How Indonesians say sorry",
+   "sources": [
+    "https://furqan.co/quran-roots/عفو",
+    "https://sozluk.gov.tr/gts?ara=af",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "maqam",
+   "ar": "مَقام",
+   "arTyped": false,
+   "tr": "maqām",
+   "meaning": "station, standing place",
+   "root": "ق و م",
+   "rootTr": "q-w-m",
+   "rootMeaning": "to stand",
+   "count": 14,
+   "countAs": "word",
+   "rootCount": 660,
+   "first": "Al-Baqarah 2:125",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "makam",
+     "meaning": "high office, post"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "makam",
+     "meaning": "grave"
+    }
+   ],
+   "fact": "In Turkish makam is a high office; in Indonesian, a grave.",
+   "hook": "One word, an office in Turkey, a grave in Indonesia",
+   "sources": [
+    "https://furqan.co/quran-roots/قوم",
+    "https://sozluk.gov.tr/gts?ara=makam",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "nikah",
+   "ar": "نِكاح",
+   "arTyped": false,
+   "tr": "nikāḥ",
+   "meaning": "marriage",
+   "root": "ن ك ح",
+   "rootTr": "n-k-ḥ",
+   "rootMeaning": "to marry",
+   "count": 5,
+   "countAs": "word",
+   "rootCount": 23,
+   "first": "Al-Baqarah 2:235",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "nikâh",
+     "meaning": "marriage contract"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "nikah",
+     "meaning": "to marry"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for marriage",
+   "sources": [
+    "https://furqan.co/quran-roots/نكح",
+    "https://sozluk.gov.tr/gts?ara=nik%C3%A2h",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "fikr",
+   "ar": "فِكْر",
+   "arTyped": true,
+   "tr": "fikr",
+   "meaning": "thought",
+   "root": "ف ك ر",
+   "rootTr": "f-k-r",
+   "rootMeaning": "to think",
+   "count": 18,
+   "countAs": "verb",
+   "rootCount": 18,
+   "first": "Al-Baqarah 2:219",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "fikir",
+     "meaning": "thought, idea"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "pikir",
+     "meaning": "to think"
+    }
+   ],
+   "fact": "The noun fikr never appears in the Quran. Verbs for 'to reflect' appear 18 times.",
+   "hook": "The Quran never uses this noun, only its verb",
+   "sources": [
+    "https://furqan.co/quran-roots/فكر",
+    "https://sozluk.gov.tr/gts?ara=fikir",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "salih",
+   "ar": "صالِح",
+   "arTyped": false,
+   "tr": "ṣāliḥ",
+   "meaning": "righteous",
+   "root": "ص ل ح",
+   "rootTr": "ṣ-l-ḥ",
+   "rootMeaning": "to be good, to reform",
+   "count": 74,
+   "countAs": "word",
+   "rootCount": 180,
+   "first": "Al-Baqarah 2:62",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "saleh",
+     "meaning": "pious"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for 'righteous'",
+   "sources": [
+    "https://furqan.co/quran-roots/صلح",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "sabab",
+   "ar": "سَبَب",
+   "arTyped": false,
+   "tr": "sabab",
+   "meaning": "means, cause",
+   "root": "س ب ب",
+   "rootTr": "s-b-b",
+   "rootMeaning": "rope, means",
+   "count": 9,
+   "countAs": "word",
+   "rootCount": 11,
+   "first": "Al-Baqarah 2:166",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "sebep",
+     "meaning": "cause, reason"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "sebab",
+     "meaning": "cause, reason"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for 'cause'",
+   "sources": [
+    "https://furqan.co/quran-roots/سبب",
+    "https://sozluk.gov.tr/gts?ara=sebep",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "yaqin",
+   "ar": "يَقِين",
+   "arTyped": false,
+   "tr": "yaqīn",
+   "meaning": "certainty",
+   "root": "ي ق ن",
+   "rootTr": "y-q-n",
+   "rootMeaning": "to be certain",
+   "count": 8,
+   "countAs": "word",
+   "rootCount": 28,
+   "first": "An-Nisa 4:157",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "yakin",
+     "meaning": "certain knowledge"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "yakin",
+     "meaning": "confidence, sureness, belief"
+    }
+   ],
+   "fact": "",
+   "hook": "Certainty in Arabic, Turkish and Indonesian",
+   "sources": [
+    "https://furqan.co/quran-roots/يقن",
+    "https://sozluk.gov.tr/gts?ara=yakin",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "qirtas",
+   "ar": "قِرْطاس",
+   "arTyped": false,
+   "tr": "qirṭās",
+   "meaning": "parchment, paper",
+   "root": "ق ر ط س",
+   "rootTr": "q-r-ṭ-s",
+   "rootMeaning": "paper",
+   "count": 2,
+   "countAs": "word",
+   "rootCount": 2,
+   "first": "Al-An'am 6:7",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "kertas",
+     "meaning": "paper"
+    }
+   ],
+   "fact": "Indonesian kertas, 'paper', comes from it.",
+   "hook": "Why paper is kertas in Indonesian",
+   "sources": [
+    "https://furqan.co/quran-roots/قرطس",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "qalb",
+   "ar": "قَلْب",
+   "arTyped": false,
+   "tr": "qalb",
+   "meaning": "heart",
+   "root": "ق ل ب",
+   "rootTr": "q-l-b",
+   "rootMeaning": "to turn",
+   "count": 132,
+   "countAs": "word",
+   "rootCount": 168,
+   "first": "Al-Baqarah 2:7",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "kalp",
+     "meaning": "heart"
+    }
+   ],
+   "fact": "Its root means 'to turn over'.",
+   "hook": "The heart, from a root meaning 'to turn'",
+   "sources": [
+    "https://furqan.co/quran-roots/قلب",
+    "https://sozluk.gov.tr/gts?ara=kalp"
+   ]
+  },
+  {
+   "id": "jannah",
+   "ar": "جَنَّة",
+   "arTyped": false,
+   "tr": "janna",
+   "meaning": "garden, Paradise",
+   "root": "ج ن ن",
+   "rootTr": "j-n-n",
+   "rootMeaning": "to cover, to hide",
+   "count": 147,
+   "countAs": "word",
+   "rootCount": 201,
+   "first": "Al-Baqarah 2:25",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "cennet",
+     "meaning": "paradise"
+    }
+   ],
+   "fact": "Jinn and majnūn come from the same root, which means 'to cover, to hide'.",
+   "hook": "Paradise and jinn share one root",
+   "sources": [
+    "https://furqan.co/quran-roots/جنن",
+    "https://sozluk.gov.tr/gts?ara=cennet"
+   ]
+  },
+  {
+   "id": "hayat",
+   "ar": "حَياة",
+   "arTyped": false,
+   "tr": "ḥayāh",
+   "meaning": "life",
+   "root": "ح ي ي",
+   "rootTr": "ḥ-y-y",
+   "rootMeaning": "to live",
+   "count": 76,
+   "countAs": "word",
+   "rootCount": 189,
+   "first": "Al-Baqarah 2:85",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "hayat",
+     "meaning": "life"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for life",
+   "sources": [
+    "https://furqan.co/quran-roots/حيي",
+    "https://sozluk.gov.tr/gts?ara=hayat"
+   ]
+  },
+  {
+   "id": "insan",
+   "ar": "إِنسان",
+   "arTyped": false,
+   "tr": "insān",
+   "meaning": "human being",
+   "root": "أ ن س",
+   "rootTr": "ʾ-n-s",
+   "rootMeaning": "to be friendly, familiar",
+   "count": 71,
+   "countAs": "word",
+   "rootCount": 338,
+   "first": "Al-Baqarah 2:60",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "insan",
+     "meaning": "human being"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for human being",
+   "sources": [
+    "https://furqan.co/quran-roots/أنس",
+    "https://sozluk.gov.tr/gts?ara=insan"
+   ]
+  },
+  {
+   "id": "iman",
+   "ar": "إِيمان",
+   "arTyped": false,
+   "tr": "īmān",
+   "meaning": "faith",
+   "root": "أ م ن",
+   "rootTr": "ʾ-m-n",
+   "rootMeaning": "to be safe; to trust",
+   "count": 45,
+   "countAs": "word",
+   "rootCount": 879,
+   "first": "Al-Baqarah 2:93",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "iman",
+     "meaning": "faith"
+    }
+   ],
+   "fact": "It shares its root with amn, safety, and amāna, trust.",
+   "hook": "Faith and safety share one root",
+   "sources": [
+    "https://furqan.co/quran-roots/أمن",
+    "https://sozluk.gov.tr/gts?ara=iman"
+   ]
+  },
+  {
+   "id": "jahannam",
+   "ar": "جَهَنَّم",
+   "arTyped": false,
+   "tr": "jahannam",
+   "meaning": "Hell",
+   "root": null,
+   "rootTr": null,
+   "rootMeaning": null,
+   "count": 77,
+   "countAs": "word",
+   "rootCount": null,
+   "first": "Al-Baqarah 2:206",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "cehennem",
+     "meaning": "hell"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word behind cehennem",
+   "sources": [
+    "https://corpus.quran.com/",
+    "https://sozluk.gov.tr/gts?ara=cehennem"
+   ]
+  },
+  {
+   "id": "mizan",
+   "ar": "مِيزان",
+   "arTyped": false,
+   "tr": "mīzān",
+   "meaning": "balance, scale",
+   "root": "و ز ن",
+   "rootTr": "w-z-n",
+   "rootMeaning": "to weigh",
+   "count": 16,
+   "countAs": "word",
+   "rootCount": 23,
+   "first": "Al-An'am 6:152",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "mizan",
+     "meaning": "scale, balance"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for a scale",
+   "sources": [
+    "https://furqan.co/quran-roots/وزن",
+    "https://sozluk.gov.tr/gts?ara=mizan"
+   ]
+  },
+  {
+   "id": "qiyama",
+   "ar": "قِيامَة",
+   "arTyped": false,
+   "tr": "qiyāma",
+   "meaning": "resurrection",
+   "root": "ق و م",
+   "rootTr": "q-w-m",
+   "rootMeaning": "to stand",
+   "count": 70,
+   "countAs": "word",
+   "rootCount": 660,
+   "first": "Al-Baqarah 2:85",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "kıyamet",
+     "meaning": "the end of the world"
+    }
+   ],
+   "fact": "Surah 75 is named Al-Qiyāma.",
+   "hook": "The Day people stand up again",
+   "sources": [
+    "https://furqan.co/quran-roots/قوم",
+    "https://sozluk.gov.tr/gts?ara=k%C4%B1yamet"
+   ]
+  },
+  {
+   "id": "qabr",
+   "ar": "قَبْر",
+   "arTyped": false,
+   "tr": "qabr",
+   "meaning": "grave",
+   "root": "ق ب ر",
+   "rootTr": "q-b-r",
+   "rootMeaning": "to bury",
+   "count": 6,
+   "countAs": "word",
+   "rootCount": 8,
+   "first": "At-Tawbah 9:84",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "kabir",
+     "meaning": "grave"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for grave",
+   "sources": [
+    "https://furqan.co/quran-roots/قبر",
+    "https://sozluk.gov.tr/gts?ara=kabir"
+   ]
+  },
+  {
+   "id": "jinn",
+   "ar": "جِنّ",
+   "arTyped": false,
+   "tr": "jinn",
+   "meaning": "jinn",
+   "root": "ج ن ن",
+   "rootTr": "j-n-n",
+   "rootMeaning": "to cover, to hide",
+   "count": 22,
+   "countAs": "word",
+   "rootCount": 201,
+   "first": "Al-An'am 6:100",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "cin",
+     "meaning": "jinn"
+    }
+   ],
+   "fact": "Surah 72 is named Al-Jinn.",
+   "hook": "Where the word jinn comes from",
+   "sources": [
+    "https://furqan.co/quran-roots/جنن",
+    "https://sozluk.gov.tr/gts?ara=cin"
+   ]
+  },
+  {
+   "id": "bashar",
+   "ar": "بَشَر",
+   "arTyped": false,
+   "tr": "bashar",
+   "meaning": "human beings",
+   "root": "ب ش ر",
+   "rootTr": "b-sh-r",
+   "rootMeaning": "skin; good news",
+   "count": 37,
+   "countAs": "word",
+   "rootCount": 123,
+   "first": "Al 'Imran 3:47",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "beşer",
+     "meaning": "mankind"
+    }
+   ],
+   "fact": "It shares its root with bushrā, good news.",
+   "hook": "Humans and good news share one root",
+   "sources": [
+    "https://furqan.co/quran-roots/بشر",
+    "https://sozluk.gov.tr/gts?ara=be%C5%9Fer"
+   ]
+  },
+  {
+   "id": "wahy",
+   "ar": "وَحْى",
+   "arTyped": false,
+   "tr": "waḥy",
+   "meaning": "revelation",
+   "root": "و ح ي",
+   "rootTr": "w-ḥ-y",
+   "rootMeaning": "to inspire, to reveal",
+   "count": 6,
+   "countAs": "word",
+   "rootCount": 78,
+   "first": "Hud 11:37",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "vahiy",
+     "meaning": "revelation"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for revelation",
+   "sources": [
+    "https://furqan.co/quran-roots/وحي",
+    "https://sozluk.gov.tr/gts?ara=vahiy"
+   ]
+  },
+  {
+   "id": "qibla",
+   "ar": "قِبْلَة",
+   "arTyped": false,
+   "tr": "qibla",
+   "meaning": "direction of prayer",
+   "root": "ق ب ل",
+   "rootTr": "q-b-l",
+   "rootMeaning": "to face, to accept",
+   "count": 7,
+   "countAs": "word",
+   "rootCount": 294,
+   "first": "Al-Baqarah 2:142",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "kıble",
+     "meaning": "qibla"
+    }
+   ],
+   "fact": "The change of the qibla is described in 2:142–150.",
+   "hook": "The word for the direction of prayer",
+   "sources": [
+    "https://furqan.co/quran-roots/قبل",
+    "https://sozluk.gov.tr/gts?ara=k%C4%B1ble"
+   ]
+  },
+  {
+   "id": "sajda",
+   "ar": "سُجُود",
+   "arTyped": false,
+   "tr": "sujūd",
+   "meaning": "prostration",
+   "root": "س ج د",
+   "rootTr": "s-j-d",
+   "rootMeaning": "to prostrate",
+   "count": 6,
+   "countAs": "word",
+   "rootCount": 92,
+   "first": "Al-Baqarah 2:125",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "secde",
+     "meaning": "prostration"
+    }
+   ],
+   "fact": "Masjid, mosque, comes from the same root.",
+   "hook": "Prostration and mosque share one root",
+   "sources": [
+    "https://furqan.co/quran-roots/سجد",
+    "https://sozluk.gov.tr/gts?ara=secde"
+   ]
+  },
+  {
+   "id": "hajj",
+   "ar": "حَجّ",
+   "arTyped": false,
+   "tr": "ḥajj",
+   "meaning": "pilgrimage",
+   "root": "ح ج ج",
+   "rootTr": "ḥ-j-j",
+   "rootMeaning": "to set out for",
+   "count": 9,
+   "countAs": "word",
+   "rootCount": 33,
+   "first": "Al-Baqarah 2:189",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "hac",
+     "meaning": "pilgrimage"
+    }
+   ],
+   "fact": "Surah 22 is named Al-Ḥajj.",
+   "hook": "The Arabic word for pilgrimage",
+   "sources": [
+    "https://furqan.co/quran-roots/حجج",
+    "https://sozluk.gov.tr/gts?ara=hac"
+   ]
+  },
+  {
+   "id": "tawba",
+   "ar": "تَوْبَة",
+   "arTyped": false,
+   "tr": "tawba",
+   "meaning": "repentance",
+   "root": "ت و ب",
+   "rootTr": "t-w-b",
+   "rootMeaning": "to turn back",
+   "count": 7,
+   "countAs": "word",
+   "rootCount": 87,
+   "first": "Al 'Imran 3:90",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "tövbe",
+     "meaning": "repentance"
+    }
+   ],
+   "fact": "Its root means 'to turn back'. Surah 9 is named At-Tawba.",
+   "hook": "Repentance means turning back",
+   "sources": [
+    "https://furqan.co/quran-roots/توب",
+    "https://sozluk.gov.tr/gts?ara=t%C3%B6vbe"
+   ]
+  },
+  {
+   "id": "nima",
+   "ar": "نِعْمَة",
+   "arTyped": false,
+   "tr": "niʿma",
+   "meaning": "blessing, favour",
+   "root": "ن ع م",
+   "rootTr": "n-ʿ-m",
+   "rootMeaning": "to be pleasant",
+   "count": 50,
+   "countAs": "word",
+   "rootCount": 140,
+   "first": "Al-Baqarah 2:40",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "nimet",
+     "meaning": "blessing, favour"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for a blessing",
+   "sources": [
+    "https://furqan.co/quran-roots/نعم",
+    "https://sozluk.gov.tr/gts?ara=nimet"
+   ]
+  },
+  {
+   "id": "rizq",
+   "ar": "رِزْق",
+   "arTyped": false,
+   "tr": "rizq",
+   "meaning": "provision",
+   "root": "ر ز ق",
+   "rootTr": "r-z-q",
+   "rootMeaning": "to provide",
+   "count": 55,
+   "countAs": "word",
+   "rootCount": 123,
+   "first": "Al-Baqarah 2:22",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "rızık",
+     "meaning": "provisions, daily bread"
+    }
+   ],
+   "fact": "Ar-Razzāq, the Provider, comes from the same root.",
+   "hook": "The Arabic word for your daily provision",
+   "sources": [
+    "https://furqan.co/quran-roots/رزق",
+    "https://sozluk.gov.tr/gts?ara=r%C4%B1z%C4%B1k"
+   ]
+  },
+  {
+   "id": "batil",
+   "ar": "باطِل",
+   "arTyped": false,
+   "tr": "bāṭil",
+   "meaning": "falsehood",
+   "root": "ب ط ل",
+   "rootTr": "b-ṭ-l",
+   "rootMeaning": "to be void",
+   "count": 26,
+   "countAs": "word",
+   "rootCount": 36,
+   "first": "Al-Baqarah 2:42",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "batıl",
+     "meaning": "false, baseless"
+    }
+   ],
+   "fact": "It is often contrasted with ḥaqq, truth.",
+   "hook": "The opposite of truth in Arabic",
+   "sources": [
+    "https://furqan.co/quran-roots/بطل",
+    "https://sozluk.gov.tr/gts?ara=bat%C4%B1l"
+   ]
+  },
+  {
+   "id": "amana",
+   "ar": "أَمانَة",
+   "arTyped": false,
+   "tr": "amāna",
+   "meaning": "trust",
+   "root": "أ م ن",
+   "rootTr": "ʾ-m-n",
+   "rootMeaning": "to be safe; to trust",
+   "count": 4,
+   "countAs": "word",
+   "rootCount": 879,
+   "first": "An-Nisa 4:58",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "emanet",
+     "meaning": "something entrusted"
+    }
+   ],
+   "fact": "",
+   "hook": "Something entrusted: amāna",
+   "sources": [
+    "https://furqan.co/quran-roots/أمن",
+    "https://sozluk.gov.tr/gts?ara=emanet"
+   ]
+  },
+  {
+   "id": "mahabba",
+   "ar": "مَحَبَّة",
+   "arTyped": false,
+   "tr": "maḥabba",
+   "meaning": "love",
+   "root": "ح ب ب",
+   "rootTr": "ḥ-b-b",
+   "rootMeaning": "to love",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 95,
+   "first": "Taha 20:39",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "muhabbet",
+     "meaning": "love, affection"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for love",
+   "sources": [
+    "https://furqan.co/quran-roots/حبب",
+    "https://sozluk.gov.tr/gts?ara=muhabbet"
+   ]
+  },
+  {
+   "id": "umma",
+   "ar": "أُمَّة",
+   "arTyped": false,
+   "tr": "umma",
+   "meaning": "community",
+   "root": "أ م م",
+   "rootTr": "ʾ-m-m",
+   "rootMeaning": "to lead, to go before",
+   "count": 64,
+   "countAs": "word",
+   "rootCount": 119,
+   "first": "Al-Baqarah 2:128",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ümmet",
+     "meaning": "community of a prophet"
+    }
+   ],
+   "fact": "Umm, mother, comes from the same root.",
+   "hook": "Mother and community share one root",
+   "sources": [
+    "https://furqan.co/quran-roots/أمم",
+    "https://sozluk.gov.tr/gts?ara=%C3%BCmmet"
+   ]
+  },
+  {
+   "id": "din",
+   "ar": "دِين",
+   "arTyped": false,
+   "tr": "dīn",
+   "meaning": "religion; judgement",
+   "root": "د ي ن",
+   "rootTr": "d-y-n",
+   "rootMeaning": "debt; to judge",
+   "count": 92,
+   "countAs": "word",
+   "rootCount": 101,
+   "first": "Al-Fatihah 1:4",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "din",
+     "meaning": "religion"
+    }
+   ],
+   "fact": "Yawm ad-Dīn, the Day of Judgement, is in Al-Fatihah.",
+   "hook": "One word for religion and judgement",
+   "sources": [
+    "https://furqan.co/quran-roots/دين",
+    "https://sozluk.gov.tr/gts?ara=din"
+   ]
+  },
+  {
+   "id": "ibada",
+   "ar": "عِبادَت",
+   "arTyped": false,
+   "tr": "ʿibāda",
+   "meaning": "worship",
+   "root": "ع ب د",
+   "rootTr": "ʿ-b-d",
+   "rootMeaning": "to serve, to worship",
+   "count": 9,
+   "countAs": "word",
+   "rootCount": 275,
+   "first": "An-Nisa 4:172",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ibadet",
+     "meaning": "worship"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for worship",
+   "sources": [
+    "https://furqan.co/quran-roots/عبد",
+    "https://sozluk.gov.tr/gts?ara=ibadet"
+   ]
+  },
+  {
+   "id": "abd",
+   "ar": "عَبْد",
+   "arTyped": false,
+   "tr": "ʿabd",
+   "meaning": "servant",
+   "root": "ع ب د",
+   "rootTr": "ʿ-b-d",
+   "rootMeaning": "to serve, to worship",
+   "count": 131,
+   "countAs": "word",
+   "rootCount": 275,
+   "first": "Al-Baqarah 2:23",
+   "langs": [
+    {
+     "lang": "Indonesian",
+     "word": "abdi",
+     "meaning": "servant"
+    }
+   ],
+   "fact": "It begins names like ʿAbdullāh, 'servant of Allah'.",
+   "hook": "The first part of Abdullah",
+   "sources": [
+    "https://furqan.co/quran-roots/عبد",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "dhikr",
+   "ar": "ذِكْر",
+   "arTyped": false,
+   "tr": "dhikr",
+   "meaning": "remembrance",
+   "root": "ذ ك ر",
+   "rootTr": "dh-k-r",
+   "rootMeaning": "to remember, to mention",
+   "count": 76,
+   "countAs": "word",
+   "rootCount": 292,
+   "first": "Al-Baqarah 2:200",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "zikir",
+     "meaning": "remembrance"
+    }
+   ],
+   "fact": "13:28 links the remembrance of Allah with hearts finding rest.",
+   "hook": "The Arabic word for remembrance",
+   "sources": [
+    "https://furqan.co/quran-roots/ذكر",
+    "https://sozluk.gov.tr/gts?ara=zikir"
+   ]
+  },
+  {
+   "id": "aya",
+   "ar": "آيَة",
+   "arTyped": false,
+   "tr": "āya",
+   "meaning": "sign, verse",
+   "root": "أ ي ي",
+   "rootTr": "ʾ-y-y",
+   "rootMeaning": "sign",
+   "count": 382,
+   "countAs": "word",
+   "rootCount": 597,
+   "first": "Al-Baqarah 2:39",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ayet",
+     "meaning": "verse of the Quran"
+    }
+   ],
+   "fact": "In the Quran it means both 'sign' and 'verse'.",
+   "hook": "A verse is also a sign",
+   "sources": [
+    "https://furqan.co/quran-roots/أيي",
+    "https://sozluk.gov.tr/gts?ara=ayet"
+   ]
+  },
+  {
+   "id": "sura",
+   "ar": "سُورَة",
+   "arTyped": false,
+   "tr": "sūra",
+   "meaning": "chapter",
+   "root": "س و ر",
+   "rootTr": "s-w-r",
+   "rootMeaning": "wall, enclosure",
+   "count": 10,
+   "countAs": "word",
+   "rootCount": 17,
+   "first": "Al-Baqarah 2:23",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "sure",
+     "meaning": "chapter of the Quran"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for a chapter of the Quran",
+   "sources": [
+    "https://furqan.co/quran-roots/سور",
+    "https://sozluk.gov.tr/gts?ara=sure"
+   ]
+  },
+  {
+   "id": "sabah",
+   "ar": "صَباح",
+   "arTyped": false,
+   "tr": "ṣabāḥ",
+   "meaning": "morning",
+   "root": "ص ب ح",
+   "rootTr": "ṣ-b-ḥ",
+   "rootMeaning": "morning",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 45,
+   "first": "As-Saffat 37:177",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "sabah",
+     "meaning": "morning"
+    }
+   ],
+   "fact": "",
+   "hook": "Good morning in Arabic and Turkish",
+   "sources": [
+    "https://furqan.co/quran-roots/صبح",
+    "https://sozluk.gov.tr/gts?ara=sabah"
+   ]
+  },
+  {
+   "id": "qamar",
+   "ar": "قَمَر",
+   "arTyped": false,
+   "tr": "qamar",
+   "meaning": "moon",
+   "root": "ق م ر",
+   "rootTr": "q-m-r",
+   "rootMeaning": "moon",
+   "count": 27,
+   "countAs": "word",
+   "rootCount": 27,
+   "first": "Al-An'am 6:77",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "kamer",
+     "meaning": "moon"
+    }
+   ],
+   "fact": "Surah 54 is named Al-Qamar, the Moon.",
+   "hook": "The Arabic word for the moon",
+   "sources": [
+    "https://furqan.co/quran-roots/قمر",
+    "https://sozluk.gov.tr/gts?ara=kamer"
+   ]
+  },
+  {
+   "id": "qadar",
+   "ar": "قَدَر",
+   "arTyped": false,
+   "tr": "qadar",
+   "meaning": "measure, decree",
+   "root": "ق د ر",
+   "rootTr": "q-d-r",
+   "rootMeaning": "to measure, to have power",
+   "count": 11,
+   "countAs": "word",
+   "rootCount": 132,
+   "first": "Al-Baqarah 2:236",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "kader",
+     "meaning": "fate, destiny"
+    }
+   ],
+   "fact": "Laylat al-Qadr shares this root.",
+   "hook": "The word behind Laylat al-Qadr",
+   "sources": [
+    "https://furqan.co/quran-roots/قدر",
+    "https://sozluk.gov.tr/gts?ara=kader"
+   ]
+  },
+  {
+   "id": "alim",
+   "ar": "عالِم",
+   "arTyped": false,
+   "tr": "ʿālim",
+   "meaning": "scholar, knower",
+   "root": "ع ل م",
+   "rootTr": "ʿ-l-m",
+   "rootMeaning": "to know",
+   "count": 18,
+   "countAs": "word",
+   "rootCount": 854,
+   "first": "Al-An'am 6:73",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ulema",
+     "meaning": "scholars"
+    }
+   ],
+   "fact": "Turkish ulema comes from its plural, ʿulamāʾ.",
+   "hook": "The Arabic word for a scholar",
+   "sources": [
+    "https://furqan.co/quran-roots/علم",
+    "https://sozluk.gov.tr/gts?ara=ulema"
+   ]
+  },
+  {
+   "id": "zalim",
+   "ar": "ظالِم",
+   "arTyped": false,
+   "tr": "ẓālim",
+   "meaning": "wrongdoer",
+   "root": "ظ ل م",
+   "rootTr": "ẓ-l-m",
+   "rootMeaning": "to wrong; darkness",
+   "count": 129,
+   "countAs": "word",
+   "rootCount": 315,
+   "first": "Al-Baqarah 2:35",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "zalim",
+     "meaning": "cruel, unjust"
+    }
+   ],
+   "fact": "It shares its root with ẓulumāt, darkness.",
+   "hook": "Wrongdoing and darkness share one root",
+   "sources": [
+    "https://furqan.co/quran-roots/ظلم",
+    "https://sozluk.gov.tr/gts?ara=zalim"
+   ]
+  },
+  {
+   "id": "shahid",
+   "ar": "شاهِد",
+   "arTyped": false,
+   "tr": "shāhid",
+   "meaning": "witness",
+   "root": "ش ه د",
+   "rootTr": "sh-h-d",
+   "rootMeaning": "to witness",
+   "count": 21,
+   "countAs": "word",
+   "rootCount": 160,
+   "first": "Al 'Imran 3:53",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "şahit",
+     "meaning": "witness"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for a witness",
+   "sources": [
+    "https://furqan.co/quran-roots/شهد",
+    "https://sozluk.gov.tr/gts?ara=%C5%9Fahit"
+   ]
+  },
+  {
+   "id": "shahid2",
+   "ar": "شَهِيد",
+   "arTyped": false,
+   "tr": "shahīd",
+   "meaning": "witness; martyr",
+   "root": "ش ه د",
+   "rootTr": "sh-h-d",
+   "rootMeaning": "to witness",
+   "count": 56,
+   "countAs": "word",
+   "rootCount": 160,
+   "first": "Al-Baqarah 2:23",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "şehit",
+     "meaning": "martyr"
+    }
+   ],
+   "fact": "In the Quran shahīd most often means 'witness'.",
+   "hook": "In the Quran, shahīd usually means witness",
+   "sources": [
+    "https://furqan.co/quran-roots/شهد",
+    "https://sozluk.gov.tr/gts?ara=%C5%9Fehit"
+   ]
+  },
+  {
+   "id": "qurban",
+   "ar": "قُرْبان",
+   "arTyped": false,
+   "tr": "qurbān",
+   "meaning": "offering",
+   "root": "ق ر ب",
+   "rootTr": "q-r-b",
+   "rootMeaning": "to be near",
+   "count": 3,
+   "countAs": "word",
+   "rootCount": 96,
+   "first": "Al 'Imran 3:183",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "kurban",
+     "meaning": "sacrifice"
+    }
+   ],
+   "fact": "Its root means 'to be near': an offering brings one near.",
+   "hook": "An offering, from a root meaning 'near'",
+   "sources": [
+    "https://furqan.co/quran-roots/قرب",
+    "https://sozluk.gov.tr/gts?ara=kurban"
+   ]
+  },
+  {
+   "id": "shura",
+   "ar": "شُورَى",
+   "arTyped": false,
+   "tr": "shūrā",
+   "meaning": "consultation",
+   "root": "ش و ر",
+   "rootTr": "sh-w-r",
+   "rootMeaning": "to consult",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 4,
+   "first": "Ash-Shuraa 42:38",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "şura",
+     "meaning": "advisory council"
+    }
+   ],
+   "fact": "Surah 42 is named Ash-Shūrā, Consultation.",
+   "hook": "The Arabic word for consultation",
+   "sources": [
+    "https://furqan.co/quran-roots/شور",
+    "https://sozluk.gov.tr/gts?ara=%C5%9Fura"
+   ]
+  },
+  {
+   "id": "amr",
+   "ar": "أَمْر",
+   "arTyped": false,
+   "tr": "amr",
+   "meaning": "command, matter",
+   "root": "أ م ر",
+   "rootTr": "ʾ-m-r",
+   "rootMeaning": "to command",
+   "count": 166,
+   "countAs": "word",
+   "rootCount": 248,
+   "first": "Al-Baqarah 2:109",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "emir",
+     "meaning": "order, command"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for a command",
+   "sources": [
+    "https://furqan.co/quran-roots/أمر",
+    "https://sozluk.gov.tr/gts?ara=emir"
+   ]
+  },
+  {
+   "id": "thawab",
+   "ar": "ثَواب",
+   "arTyped": false,
+   "tr": "thawāb",
+   "meaning": "reward",
+   "root": "ث و ب",
+   "rootTr": "th-w-b",
+   "rootMeaning": "to return",
+   "count": 13,
+   "countAs": "word",
+   "rootCount": 28,
+   "first": "Al 'Imran 3:145",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "sevap",
+     "meaning": "reward for a good deed"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for reward",
+   "sources": [
+    "https://furqan.co/quran-roots/ثوب",
+    "https://sozluk.gov.tr/gts?ara=sevap"
+   ]
+  },
+  {
+   "id": "jaza",
+   "ar": "جَزاء",
+   "arTyped": false,
+   "tr": "jazāʾ",
+   "meaning": "recompense",
+   "root": "ج ز ي",
+   "rootTr": "j-z-y",
+   "rootMeaning": "to repay",
+   "count": 42,
+   "countAs": "word",
+   "rootCount": 118,
+   "first": "Al-Baqarah 2:85",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ceza",
+     "meaning": "punishment"
+    }
+   ],
+   "fact": "In the Quran jazāʾ is recompense for good or bad. In Turkish ceza means punishment.",
+   "hook": "Reward or punishment?",
+   "sources": [
+    "https://furqan.co/quran-roots/جزي",
+    "https://sozluk.gov.tr/gts?ara=ceza"
+   ]
+  },
+  {
+   "id": "marhama",
+   "ar": "مَرْحَمَة",
+   "arTyped": false,
+   "tr": "marḥama",
+   "meaning": "compassion",
+   "root": "ر ح م",
+   "rootTr": "r-ḥ-m",
+   "rootMeaning": "mercy",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 339,
+   "first": "Al-Balad 90:17",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "merhamet",
+     "meaning": "compassion"
+    }
+   ],
+   "fact": "It appears once (90:17): urging one another to compassion.",
+   "hook": "A word for compassion that appears once",
+   "sources": [
+    "https://furqan.co/quran-roots/رحم",
+    "https://sozluk.gov.tr/gts?ara=merhamet"
+   ]
+  },
+  {
+   "id": "maktub",
+   "ar": "مَكْتُوب",
+   "arTyped": false,
+   "tr": "maktūb",
+   "meaning": "written",
+   "root": "ك ت ب",
+   "rootTr": "k-t-b",
+   "rootMeaning": "to write",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 319,
+   "first": "Al-A'raf 7:157",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "mektup",
+     "meaning": "letter (mail)"
+    }
+   ],
+   "fact": "In the Quran it means 'written'. In Turkish, mektup is a letter.",
+   "hook": "Why a Turkish letter is a mektup",
+   "sources": [
+    "https://furqan.co/quran-roots/كتب",
+    "https://sozluk.gov.tr/gts?ara=mektup"
+   ]
+  },
+  {
+   "id": "tabut",
+   "ar": "تابُوت",
+   "arTyped": false,
+   "tr": "tābūt",
+   "meaning": "chest, box",
+   "root": null,
+   "rootTr": "t-b-t",
+   "rootMeaning": "chest",
+   "count": 2,
+   "countAs": "word",
+   "rootCount": null,
+   "first": "Al-Baqarah 2:248",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "tabut",
+     "meaning": "coffin"
+    }
+   ],
+   "fact": "In the Quran it means a chest or box. In Turkish, tabut is a coffin.",
+   "hook": "A box in the Quran, a coffin in Turkish",
+   "sources": [
+    "https://corpus.quran.com/",
+    "https://sozluk.gov.tr/gts?ara=tabut"
+   ]
+  },
+  {
+   "id": "huzn",
+   "ar": "حُزْن",
+   "arTyped": false,
+   "tr": "ḥuzn",
+   "meaning": "grief",
+   "root": "ح ز ن",
+   "rootTr": "ḥ-z-n",
+   "rootMeaning": "to grieve",
+   "count": 2,
+   "countAs": "word",
+   "rootCount": 42,
+   "first": "Yusuf 12:84",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "hüzün",
+     "meaning": "sadness"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for sadness",
+   "sources": [
+    "https://furqan.co/quran-roots/حزن",
+    "https://sozluk.gov.tr/gts?ara=h%C3%BCz%C3%BCn"
+   ]
+  },
+  {
+   "id": "tafsir",
+   "ar": "تَفْسِير",
+   "arTyped": false,
+   "tr": "tafsīr",
+   "meaning": "explanation",
+   "root": "ف س ر",
+   "rootTr": "f-s-r",
+   "rootMeaning": "to explain",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 1,
+   "first": "Al-Furqan 25:33",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "tefsir",
+     "meaning": "interpretation (of the Quran)"
+    }
+   ],
+   "fact": "It appears only once (25:33).",
+   "hook": "Tafsir appears only once in the Quran",
+   "sources": [
+    "https://furqan.co/quran-roots/فسر",
+    "https://sozluk.gov.tr/gts?ara=tefsir"
+   ]
+  },
+  {
+   "id": "nahr",
+   "ar": "نَهَر",
+   "arTyped": false,
+   "tr": "nahar",
+   "meaning": "river",
+   "root": "ن ه ر",
+   "rootTr": "n-h-r",
+   "rootMeaning": "to flow",
+   "count": 54,
+   "countAs": "word",
+   "rootCount": 113,
+   "first": "Al-Baqarah 2:25",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "nehir",
+     "meaning": "river"
+    }
+   ],
+   "fact": "Gardens beneath which rivers flow is a frequent Quranic phrase.",
+   "hook": "The Arabic word for river",
+   "sources": [
+    "https://furqan.co/quran-roots/نهر",
+    "https://sozluk.gov.tr/gts?ara=nehir"
+   ]
+  },
+  {
+   "id": "abad",
+   "ar": "أَبَدًا",
+   "arTyped": false,
+   "tr": "abadan",
+   "meaning": "forever",
+   "root": "أ ب د",
+   "rootTr": "ʾ-b-d",
+   "rootMeaning": "eternity",
+   "count": 28,
+   "countAs": "word",
+   "rootCount": 28,
+   "first": "Al-Baqarah 2:95",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ebet",
+     "meaning": "eternity"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for forever",
+   "sources": [
+    "https://furqan.co/quran-roots/أبد",
+    "https://sozluk.gov.tr/gts?ara=ebet"
+   ]
+  },
+  {
+   "id": "tasbih",
+   "ar": "تَسْبِيح",
+   "arTyped": false,
+   "tr": "tasbīḥ",
+   "meaning": "glorifying Allah",
+   "root": "س ب ح",
+   "rootTr": "s-b-ḥ",
+   "rootMeaning": "to swim; to glorify",
+   "count": 2,
+   "countAs": "word",
+   "rootCount": 92,
+   "first": "Al-Isra 17:44",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "tespih",
+     "meaning": "saying Subhanallah; prayer beads"
+    }
+   ],
+   "fact": "Subḥān Allāh comes from the same root.",
+   "hook": "The word behind Subhanallah",
+   "sources": [
+    "https://furqan.co/quran-roots/سبح",
+    "https://sozluk.gov.tr/gts?ara=tespih"
+   ]
+  },
+  {
+   "id": "ajr",
+   "ar": "أَجْر",
+   "arTyped": false,
+   "tr": "ajr",
+   "meaning": "reward, wage",
+   "root": "أ ج ر",
+   "rootTr": "ʾ-j-r",
+   "rootMeaning": "to reward",
+   "count": 105,
+   "countAs": "word",
+   "rootCount": 108,
+   "first": "Al-Baqarah 2:62",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ecir",
+     "meaning": "reward (religious)"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for reward",
+   "sources": [
+    "https://furqan.co/quran-roots/أجر",
+    "https://sozluk.gov.tr/gts?ara=ecir"
+   ]
+  },
+  {
+   "id": "misr",
+   "ar": "مِصْر",
+   "arTyped": false,
+   "tr": "miṣr",
+   "meaning": "Egypt",
+   "root": "م ص ر",
+   "rootTr": "m-ṣ-r",
+   "rootMeaning": "city",
+   "count": 5,
+   "countAs": "word",
+   "rootCount": 5,
+   "first": "Al-Baqarah 2:61",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "mısır",
+     "meaning": "maize, corn (named after Egypt)"
+    }
+   ],
+   "fact": "In Turkish, mısır also means maize.",
+   "hook": "In Turkish, this name of a country also means corn",
+   "sources": [
+    "https://furqan.co/quran-roots/مصر",
+    "https://sozluk.gov.tr/gts?ara=m%C4%B1s%C4%B1r"
+   ]
+  },
+  {
+   "id": "hakam",
+   "ar": "حَكَم",
+   "arTyped": false,
+   "tr": "ḥakam",
+   "meaning": "arbiter",
+   "root": "ح ك م",
+   "rootTr": "ḥ-k-m",
+   "rootMeaning": "to judge",
+   "count": 3,
+   "countAs": "word",
+   "rootCount": 210,
+   "first": "An-Nisa 4:35",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "hakem",
+     "meaning": "arbiter; referee"
+    }
+   ],
+   "fact": "In 4:35 it is an arbiter between a married couple.",
+   "hook": "The Arabic word for an arbiter",
+   "sources": [
+    "https://furqan.co/quran-roots/حكم",
+    "https://sozluk.gov.tr/gts?ara=hakem"
+   ]
+  },
+  {
+   "id": "safina",
+   "ar": "سَفِينَة",
+   "arTyped": false,
+   "tr": "safīna",
+   "meaning": "ship",
+   "root": "س ف ن",
+   "rootTr": "s-f-n",
+   "rootMeaning": "ship",
+   "count": 4,
+   "countAs": "word",
+   "rootCount": 4,
+   "first": "Al-Kahf 18:71",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "sefine",
+     "meaning": "ship"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for ship",
+   "sources": [
+    "https://furqan.co/quran-roots/سفن",
+    "https://sozluk.gov.tr/gts?ara=sefine"
+   ]
+  },
+  {
+   "id": "kalima",
+   "ar": "كَلِمَة",
+   "arTyped": false,
+   "tr": "kalima",
+   "meaning": "word",
+   "root": "ك ل م",
+   "rootTr": "k-l-m",
+   "rootMeaning": "to speak",
+   "count": 42,
+   "countAs": "word",
+   "rootCount": 75,
+   "first": "Al-Baqarah 2:37",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "kelime",
+     "meaning": "word"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for 'word'",
+   "sources": [
+    "https://furqan.co/quran-roots/كلم",
+    "https://sozluk.gov.tr/gts?ara=kelime"
+   ]
+  },
+  {
+   "id": "qalam",
+   "ar": "قَلَم",
+   "arTyped": false,
+   "tr": "qalam",
+   "meaning": "pen",
+   "root": "ق ل م",
+   "rootTr": "q-l-m",
+   "rootMeaning": "to cut, to trim",
+   "count": 4,
+   "countAs": "word",
+   "rootCount": 4,
+   "first": "Al 'Imran 3:44",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "kalem",
+     "meaning": "pen"
+    }
+   ],
+   "fact": "Surah 68 is named Al-Qalam, the Pen.",
+   "hook": "The Arabic word for pen",
+   "sources": [
+    "https://furqan.co/quran-roots/قلم",
+    "https://sozluk.gov.tr/gts?ara=kalem"
+   ]
+  },
+  {
+   "id": "lawh",
+   "ar": "لَوْح",
+   "arTyped": false,
+   "tr": "lawḥ",
+   "meaning": "tablet, plank",
+   "root": "ل و ح",
+   "rootTr": "l-w-ḥ",
+   "rootMeaning": "to appear",
+   "count": 5,
+   "countAs": "word",
+   "rootCount": 6,
+   "first": "Al-A'raf 7:145",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "levha",
+     "meaning": "sign, plaque"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for a tablet",
+   "sources": [
+    "https://furqan.co/quran-roots/لوح",
+    "https://sozluk.gov.tr/gts?ara=levha"
+   ]
+  },
+  {
+   "id": "bayt",
+   "ar": "بَيْت",
+   "arTyped": false,
+   "tr": "bayt",
+   "meaning": "house",
+   "root": "ب ي ت",
+   "rootTr": "b-y-t",
+   "rootMeaning": "to spend the night",
+   "count": 65,
+   "countAs": "word",
+   "rootCount": 73,
+   "first": "Al-Baqarah 2:125",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "beyit",
+     "meaning": "couplet of poetry"
+    }
+   ],
+   "fact": "In Turkish poetry, beyit is a couplet.",
+   "hook": "A house in Arabic, a couplet in Turkish poetry",
+   "sources": [
+    "https://furqan.co/quran-roots/بيت",
+    "https://sozluk.gov.tr/gts?ara=beyit"
+   ]
+  },
+  {
+   "id": "asr",
+   "ar": "عَصْر",
+   "arTyped": false,
+   "tr": "ʿaṣr",
+   "meaning": "time, afternoon",
+   "root": "ع ص ر",
+   "rootTr": "ʿ-ṣ-r",
+   "rootMeaning": "to press",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 5,
+   "first": "Al-'Asr 103:1",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "asır",
+     "meaning": "century"
+    }
+   ],
+   "fact": "Surah 103 is named Al-ʿAṣr. In Turkish, asır means a century.",
+   "hook": "An afternoon in Arabic, a century in Turkish",
+   "sources": [
+    "https://furqan.co/quran-roots/عصر",
+    "https://sozluk.gov.tr/gts?ara=as%C4%B1r"
+   ]
+  },
+  {
+   "id": "sana",
+   "ar": "سَنَة",
+   "arTyped": false,
+   "tr": "sana",
+   "meaning": "year",
+   "root": "س ن و",
+   "rootTr": "s-n-w",
+   "rootMeaning": "year",
+   "count": 7,
+   "countAs": "word",
+   "rootCount": 20,
+   "first": "Al-Baqarah 2:96",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "sene",
+     "meaning": "year"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for year",
+   "sources": [
+    "https://furqan.co/quran-roots/سنو",
+    "https://sozluk.gov.tr/gts?ara=sene"
+   ]
+  },
+  {
+   "id": "sama",
+   "ar": "سَماء",
+   "arTyped": false,
+   "tr": "samāʾ",
+   "meaning": "sky",
+   "root": "س م و",
+   "rootTr": "s-m-w",
+   "rootMeaning": "to be high",
+   "count": 310,
+   "countAs": "word",
+   "rootCount": 381,
+   "first": "Al-Baqarah 2:19",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "sema",
+     "meaning": "sky"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for sky",
+   "sources": [
+    "https://furqan.co/quran-roots/سمو",
+    "https://sozluk.gov.tr/gts?ara=sema"
+   ]
+  },
+  {
+   "id": "shajara",
+   "ar": "شَجَرَة",
+   "arTyped": false,
+   "tr": "shajara",
+   "meaning": "tree",
+   "root": "ش ج ر",
+   "rootTr": "sh-j-r",
+   "rootMeaning": "tree",
+   "count": 19,
+   "countAs": "word",
+   "rootCount": 27,
+   "first": "Al-Baqarah 2:35",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "şecere",
+     "meaning": "family tree"
+    }
+   ],
+   "fact": "In Turkish, şecere means a family tree.",
+   "hook": "A tree in Arabic, a family tree in Turkish",
+   "sources": [
+    "https://furqan.co/quran-roots/شجر",
+    "https://sozluk.gov.tr/gts?ara=%C5%9Fecere"
+   ]
+  },
+  {
+   "id": "thamar",
+   "ar": "ثَمَر",
+   "arTyped": false,
+   "tr": "thamar",
+   "meaning": "fruit",
+   "root": "ث م ر",
+   "rootTr": "th-m-r",
+   "rootMeaning": "to bear fruit",
+   "count": 5,
+   "countAs": "word",
+   "rootCount": 24,
+   "first": "Al-An'am 6:99",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "semere",
+     "meaning": "fruit, result"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for fruit",
+   "sources": [
+    "https://furqan.co/quran-roots/ثمر",
+    "https://sozluk.gov.tr/gts?ara=semere"
+   ]
+  },
+  {
+   "id": "zaytun",
+   "ar": "زَيْتُون",
+   "arTyped": false,
+   "tr": "zaytūn",
+   "meaning": "olive",
+   "root": "ز ي ت",
+   "rootTr": "z-y-t",
+   "rootMeaning": "oil",
+   "count": 5,
+   "countAs": "word",
+   "rootCount": 7,
+   "first": "Al-An'am 6:99",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "zeytin",
+     "meaning": "olive"
+    }
+   ],
+   "fact": "In 24:35 a blessed olive tree lights a lamp.",
+   "hook": "Where the Turkish word for olive comes from",
+   "sources": [
+    "https://furqan.co/quran-roots/زيت",
+    "https://sozluk.gov.tr/gts?ara=zeytin"
+   ]
+  },
+  {
+   "id": "mal",
+   "ar": "مال",
+   "arTyped": false,
+   "tr": "māl",
+   "meaning": "wealth",
+   "root": "م و ل",
+   "rootTr": "m-w-l",
+   "rootMeaning": "wealth",
+   "count": 86,
+   "countAs": "word",
+   "rootCount": 86,
+   "first": "Al-Baqarah 2:155",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "mal",
+     "meaning": "property, goods"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for wealth",
+   "sources": [
+    "https://furqan.co/quran-roots/مول",
+    "https://sozluk.gov.tr/gts?ara=mal"
+   ]
+  },
+  {
+   "id": "tijara",
+   "ar": "تِجارَة",
+   "arTyped": false,
+   "tr": "tijāra",
+   "meaning": "trade",
+   "root": "ت ج ر",
+   "rootTr": "t-j-r",
+   "rootMeaning": "to trade",
+   "count": 9,
+   "countAs": "word",
+   "rootCount": 9,
+   "first": "Al-Baqarah 2:16",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ticaret",
+     "meaning": "trade"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for trade",
+   "sources": [
+    "https://furqan.co/quran-roots/تجر",
+    "https://sozluk.gov.tr/gts?ara=ticaret"
+   ]
+  },
+  {
+   "id": "ahd",
+   "ar": "عَهْد",
+   "arTyped": false,
+   "tr": "ʿahd",
+   "meaning": "covenant, promise",
+   "root": "ع ه د",
+   "rootTr": "ʿ-h-d",
+   "rootMeaning": "to entrust, to promise",
+   "count": 29,
+   "countAs": "word",
+   "rootCount": 46,
+   "first": "Al-Baqarah 2:27",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ahit",
+     "meaning": "promise, oath"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for a promise",
+   "sources": [
+    "https://furqan.co/quran-roots/عهد",
+    "https://sozluk.gov.tr/gts?ara=ahit"
+   ]
+  },
+  {
+   "id": "hadd",
+   "ar": "حُدُود",
+   "arTyped": false,
+   "tr": "ḥudūd",
+   "meaning": "limits",
+   "root": "ح د د",
+   "rootTr": "ḥ-d-d",
+   "rootMeaning": "to set a limit",
+   "count": 14,
+   "countAs": "word",
+   "rootCount": 25,
+   "first": "Al-Baqarah 2:187",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "hudut",
+     "meaning": "border"
+    }
+   ],
+   "fact": "In the Quran ḥudūd Allāh are the limits set by Allah. In Turkish, hudut is a border.",
+   "hook": "Limits in the Quran, a border in Turkish",
+   "sources": [
+    "https://furqan.co/quran-roots/حدد",
+    "https://sozluk.gov.tr/gts?ara=hudut"
+   ]
+  },
+  {
+   "id": "mulk",
+   "ar": "مُلْك",
+   "arTyped": false,
+   "tr": "mulk",
+   "meaning": "dominion",
+   "root": "م ل ك",
+   "rootTr": "m-l-k",
+   "rootMeaning": "to own, to rule",
+   "count": 48,
+   "countAs": "word",
+   "rootCount": 206,
+   "first": "Al-Baqarah 2:102",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "mülk",
+     "meaning": "property, real estate"
+    }
+   ],
+   "fact": "Surah 67 is named Al-Mulk.",
+   "hook": "Dominion in Arabic, property in Turkish",
+   "sources": [
+    "https://furqan.co/quran-roots/ملك",
+    "https://sozluk.gov.tr/gts?ara=m%C3%BClk"
+   ]
+  },
+  {
+   "id": "khalifa",
+   "ar": "خَلِيفَة",
+   "arTyped": false,
+   "tr": "khalīfa",
+   "meaning": "successor",
+   "root": "خ ل ف",
+   "rootTr": "kh-l-f",
+   "rootMeaning": "to come after",
+   "count": 9,
+   "countAs": "word",
+   "rootCount": 127,
+   "first": "Al-Baqarah 2:30",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "halife",
+     "meaning": "caliph"
+    }
+   ],
+   "fact": "It first appears in 2:30.",
+   "hook": "The Arabic word for a successor",
+   "sources": [
+    "https://furqan.co/quran-roots/خلف",
+    "https://sozluk.gov.tr/gts?ara=halife"
+   ]
+  },
+  {
+   "id": "adad",
+   "ar": "عَدَد",
+   "arTyped": false,
+   "tr": "ʿadad",
+   "meaning": "number",
+   "root": "ع د د",
+   "rootTr": "ʿ-d-d",
+   "rootMeaning": "to count",
+   "count": 6,
+   "countAs": "word",
+   "rootCount": 57,
+   "first": "Yunus 10:5",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "adet",
+     "meaning": "number, count"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for 'number'",
+   "sources": [
+    "https://furqan.co/quran-roots/عدد",
+    "https://sozluk.gov.tr/gts?ara=adet"
+   ]
+  },
+  {
+   "id": "harf",
+   "ar": "حَرْف",
+   "arTyped": false,
+   "tr": "ḥarf",
+   "meaning": "edge",
+   "root": "ح ر ف",
+   "rootTr": "ḥ-r-f",
+   "rootMeaning": "edge",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 6,
+   "first": "Al-Hajj 22:11",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "harf",
+     "meaning": "letter (of the alphabet)"
+    }
+   ],
+   "fact": "In its Quranic use it means 'edge'. In Turkish, harf is a letter of the alphabet.",
+   "hook": "An edge in the Quran, a letter in Turkish",
+   "sources": [
+    "https://furqan.co/quran-roots/حرف",
+    "https://sozluk.gov.tr/gts?ara=harf"
+   ]
+  },
+  {
+   "id": "kalam",
+   "ar": "كَلام",
+   "arTyped": false,
+   "tr": "kalām",
+   "meaning": "speech",
+   "root": "ك ل م",
+   "rootTr": "k-l-m",
+   "rootMeaning": "to speak",
+   "count": 4,
+   "countAs": "word",
+   "rootCount": 75,
+   "first": "Al-Baqarah 2:75",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "kelam",
+     "meaning": "word, speech"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for speech",
+   "sources": [
+    "https://furqan.co/quran-roots/كلم",
+    "https://sozluk.gov.tr/gts?ara=kelam"
+   ]
+  },
+  {
+   "id": "jasad",
+   "ar": "جَسَد",
+   "arTyped": false,
+   "tr": "jasad",
+   "meaning": "body",
+   "root": "ج س د",
+   "rootTr": "j-s-d",
+   "rootMeaning": "body",
+   "count": 4,
+   "countAs": "word",
+   "rootCount": 4,
+   "first": "Al-A'raf 7:148",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ceset",
+     "meaning": "corpse"
+    }
+   ],
+   "fact": "In the Quran jasad is a body. In Turkish, ceset means a corpse.",
+   "hook": "A body in Arabic, a corpse in Turkish",
+   "sources": [
+    "https://furqan.co/quran-roots/جسد",
+    "https://sozluk.gov.tr/gts?ara=ceset"
+   ]
+  },
+  {
+   "id": "shifa",
+   "ar": "شِفاء",
+   "arTyped": false,
+   "tr": "shifāʾ",
+   "meaning": "healing",
+   "root": "ش ف ي",
+   "rootTr": "sh-f-y",
+   "rootMeaning": "to heal",
+   "count": 4,
+   "countAs": "word",
+   "rootCount": 6,
+   "first": "Yunus 10:57",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "şifa",
+     "meaning": "recovery, healing"
+    }
+   ],
+   "fact": "In 17:82 the Quran is called a healing.",
+   "hook": "The Arabic word for healing",
+   "sources": [
+    "https://furqan.co/quran-roots/شفي",
+    "https://sozluk.gov.tr/gts?ara=%C5%9Fifa"
+   ]
+  },
+  {
+   "id": "qasas",
+   "ar": "قَصَص",
+   "arTyped": false,
+   "tr": "qaṣaṣ",
+   "meaning": "story",
+   "root": "ق ص ص",
+   "rootTr": "q-ṣ-ṣ",
+   "rootMeaning": "to follow a trace",
+   "count": 6,
+   "countAs": "word",
+   "rootCount": 30,
+   "first": "Al 'Imran 3:62",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "kıssa",
+     "meaning": "story with a lesson"
+    }
+   ],
+   "fact": "Surah 28 is named Al-Qaṣaṣ, the Stories.",
+   "hook": "The Arabic word for story",
+   "sources": [
+    "https://furqan.co/quran-roots/قصص",
+    "https://sozluk.gov.tr/gts?ara=k%C4%B1ssa"
+   ]
+  },
+  {
+   "id": "hadith",
+   "ar": "حَدِيث",
+   "arTyped": false,
+   "tr": "ḥadīth",
+   "meaning": "speech, account",
+   "root": "ح د ث",
+   "rootTr": "ḥ-d-th",
+   "rootMeaning": "to happen; to tell",
+   "count": 28,
+   "countAs": "word",
+   "rootCount": 36,
+   "first": "An-Nisa 4:42",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "hadis",
+     "meaning": "saying of the Prophet"
+    }
+   ],
+   "fact": "In 39:23 the Quran is called the best ḥadīth.",
+   "hook": "In the Quran, hadith means speech",
+   "sources": [
+    "https://furqan.co/quran-roots/حدث",
+    "https://sozluk.gov.tr/gts?ara=hadis"
+   ]
+  },
+  {
+   "id": "sunna",
+   "ar": "سُنَّة",
+   "arTyped": false,
+   "tr": "sunna",
+   "meaning": "way, practice",
+   "root": "س ن ن",
+   "rootTr": "s-n-n",
+   "rootMeaning": "way, custom",
+   "count": 16,
+   "countAs": "word",
+   "rootCount": 21,
+   "first": "Al 'Imran 3:137",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "sünnet",
+     "meaning": "the Prophet's practice"
+    }
+   ],
+   "fact": "In the Quran it means a way or practice, as in 'the sunna of Allah'.",
+   "hook": "The Arabic word for a way of life",
+   "sources": [
+    "https://furqan.co/quran-roots/سنن",
+    "https://sozluk.gov.tr/gts?ara=s%C3%BCnnet"
+   ]
+  },
+  {
+   "id": "fitna",
+   "ar": "فِتْنَة",
+   "arTyped": false,
+   "tr": "fitna",
+   "meaning": "trial, test",
+   "root": "ف ت ن",
+   "rootTr": "f-t-n",
+   "rootMeaning": "to test (gold by fire)",
+   "count": 34,
+   "countAs": "word",
+   "rootCount": 60,
+   "first": "Al-Baqarah 2:102",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "fitne",
+     "meaning": "strife, discord"
+    }
+   ],
+   "fact": "In the Quran it often means a trial or test.",
+   "hook": "In the Quran, fitna often means a test",
+   "sources": [
+    "https://furqan.co/quran-roots/فتن",
+    "https://sozluk.gov.tr/gts?ara=fitne"
+   ]
+  },
+  {
+   "id": "fitra",
+   "ar": "فِطْرَت",
+   "arTyped": false,
+   "tr": "fiṭra",
+   "meaning": "natural disposition",
+   "root": "ف ط ر",
+   "rootTr": "f-ṭ-r",
+   "rootMeaning": "to split, to create",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 20,
+   "first": "Ar-Rum 30:30",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "fıtrat",
+     "meaning": "nature, innate disposition"
+    }
+   ],
+   "fact": "It appears once (30:30).",
+   "hook": "The Arabic word for human nature",
+   "sources": [
+    "https://furqan.co/quran-roots/فطر",
+    "https://sozluk.gov.tr/gts?ara=f%C4%B1trat"
+   ]
+  },
+  {
+   "id": "hasra",
+   "ar": "حَسْرَة",
+   "arTyped": false,
+   "tr": "ḥasra",
+   "meaning": "regret",
+   "root": "ح س ر",
+   "rootTr": "ḥ-s-r",
+   "rootMeaning": "to regret",
+   "count": 7,
+   "countAs": "word",
+   "rootCount": 12,
+   "first": "Al-Baqarah 2:167",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "hasret",
+     "meaning": "longing"
+    }
+   ],
+   "fact": "In the Quran ḥasra is regret. In Turkish, hasret is longing.",
+   "hook": "Regret in Arabic, longing in Turkish",
+   "sources": [
+    "https://furqan.co/quran-roots/حسر",
+    "https://sozluk.gov.tr/gts?ara=hasret"
+   ]
+  },
+  {
+   "id": "dula",
+   "ar": "دُولَة",
+   "arTyped": false,
+   "tr": "dūla",
+   "meaning": "circulation",
+   "root": "د و ل",
+   "rootTr": "d-w-l",
+   "rootMeaning": "to rotate, to alternate",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 2,
+   "first": "Al-Hashr 59:7",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "devlet",
+     "meaning": "state"
+    }
+   ],
+   "fact": "It appears once (59:7). Turkish devlet, 'state', comes from dawla, of the same root.",
+   "hook": "The root behind the Turkish word for 'state'",
+   "sources": [
+    "https://furqan.co/quran-roots/دول",
+    "https://sozluk.gov.tr/gts?ara=devlet"
+   ]
+  },
+  {
+   "id": "sura2",
+   "ar": "صُورَة",
+   "arTyped": false,
+   "tr": "ṣūra",
+   "meaning": "form, image",
+   "root": "ص و ر",
+   "rootTr": "ṣ-w-r",
+   "rootMeaning": "to shape",
+   "count": 3,
+   "countAs": "word",
+   "rootCount": 19,
+   "first": "Ghafir 40:64",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "suret",
+     "meaning": "appearance, outward form"
+    }
+   ],
+   "fact": "Al-Muṣawwir, the Shaper of forms, comes from the same root.",
+   "hook": "The Arabic word for form",
+   "sources": [
+    "https://furqan.co/quran-roots/صور",
+    "https://sozluk.gov.tr/gts?ara=suret"
+   ]
+  },
+  {
+   "id": "mathal",
+   "ar": "مَثَل",
+   "arTyped": false,
+   "tr": "mathal",
+   "meaning": "example, parable",
+   "root": "م ث ل",
+   "rootTr": "m-th-l",
+   "rootMeaning": "to be like",
+   "count": 88,
+   "countAs": "word",
+   "rootCount": 169,
+   "first": "Al-Baqarah 2:17",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "mesel",
+     "meaning": "saying, proverb"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for a parable",
+   "sources": [
+    "https://furqan.co/quran-roots/مثل",
+    "https://sozluk.gov.tr/gts?ara=mesel"
+   ]
+  },
+  {
+   "id": "ibra",
+   "ar": "عِبْرَة",
+   "arTyped": false,
+   "tr": "ʿibra",
+   "meaning": "lesson",
+   "root": "ع ب ر",
+   "rootTr": "ʿ-b-r",
+   "rootMeaning": "to cross over",
+   "count": 6,
+   "countAs": "word",
+   "rootCount": 9,
+   "first": "Al 'Imran 3:13",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ibret",
+     "meaning": "lesson, warning"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for a lesson",
+   "sources": [
+    "https://furqan.co/quran-roots/عبر",
+    "https://sozluk.gov.tr/gts?ara=ibret"
+   ]
+  },
+  {
+   "id": "jamal",
+   "ar": "جَمال",
+   "arTyped": false,
+   "tr": "jamāl",
+   "meaning": "beauty",
+   "root": "ج م ل",
+   "rootTr": "j-m-l",
+   "rootMeaning": "beauty",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 11,
+   "first": "An-Nahl 16:6",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "cemal",
+     "meaning": "beauty"
+    }
+   ],
+   "fact": "It appears once (16:6).",
+   "hook": "A word for beauty that appears once",
+   "sources": [
+    "https://furqan.co/quran-roots/جمل",
+    "https://sozluk.gov.tr/gts?ara=cemal"
+   ]
+  },
+  {
+   "id": "khayr",
+   "ar": "خَيْر",
+   "arTyped": false,
+   "tr": "khayr",
+   "meaning": "good",
+   "root": "خ ي ر",
+   "rootTr": "kh-y-r",
+   "rootMeaning": "to choose; good",
+   "count": 178,
+   "countAs": "word",
+   "rootCount": 196,
+   "first": "Al-Baqarah 2:54",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "hayır",
+     "meaning": "no; also: good deed"
+    }
+   ],
+   "fact": "In Turkish, hayır means both 'no' and 'good deed'.",
+   "hook": "In Turkish, this word for 'good' also means 'no'",
+   "sources": [
+    "https://furqan.co/quran-roots/خير",
+    "https://sozluk.gov.tr/gts?ara=hay%C4%B1r"
+   ]
+  },
+  {
+   "id": "sharr",
+   "ar": "شَرّ",
+   "arTyped": false,
+   "tr": "sharr",
+   "meaning": "evil",
+   "root": "ش ر ر",
+   "rootTr": "sh-r-r",
+   "rootMeaning": "evil",
+   "count": 30,
+   "countAs": "word",
+   "rootCount": 31,
+   "first": "Al-Baqarah 2:216",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "şer",
+     "meaning": "evil"
+    }
+   ],
+   "fact": "It is often paired with khayr, good.",
+   "hook": "The opposite of khayr",
+   "sources": [
+    "https://furqan.co/quran-roots/شرر",
+    "https://sozluk.gov.tr/gts?ara=%C5%9Fer"
+   ]
+  },
+  {
+   "id": "tifl",
+   "ar": "طِفْل",
+   "arTyped": false,
+   "tr": "ṭifl",
+   "meaning": "child",
+   "root": "ط ف ل",
+   "rootTr": "ṭ-f-l",
+   "rootMeaning": "child",
+   "count": 4,
+   "countAs": "word",
+   "rootCount": 4,
+   "first": "Al-Hajj 22:5",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "tıfıl",
+     "meaning": "small child"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for a small child",
+   "sources": [
+    "https://furqan.co/quran-roots/طفل",
+    "https://sozluk.gov.tr/gts?ara=t%C4%B1f%C4%B1l"
+   ]
+  },
+  {
+   "id": "walad",
+   "ar": "وَلَد",
+   "arTyped": false,
+   "tr": "walad",
+   "meaning": "child",
+   "root": "و ل د",
+   "rootTr": "w-l-d",
+   "rootMeaning": "to give birth",
+   "count": 56,
+   "countAs": "word",
+   "rootCount": 102,
+   "first": "Al-Baqarah 2:116",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "velet",
+     "meaning": "child, kid"
+    }
+   ],
+   "fact": "In Turkish, velet is a word for a kid.",
+   "hook": "The Arabic word for child",
+   "sources": [
+    "https://furqan.co/quran-roots/ولد",
+    "https://sozluk.gov.tr/gts?ara=velet"
+   ]
+  },
+  {
+   "id": "ab",
+   "ar": "أَب",
+   "arTyped": false,
+   "tr": "ab",
+   "meaning": "father",
+   "root": "أ ب و",
+   "rootTr": "ʾ-b-w",
+   "rootMeaning": "father",
+   "count": 46,
+   "countAs": "word",
+   "rootCount": 117,
+   "first": "Al-An'am 6:74",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ebeveyn",
+     "meaning": "mother and father"
+    }
+   ],
+   "fact": "Turkish ebeveyn, 'parents', is the Arabic dual 'the two fathers', which the Quran also uses for parents.",
+   "hook": "Why parents are 'two fathers' in Turkish",
+   "sources": [
+    "https://furqan.co/quran-roots/أبو",
+    "https://sozluk.gov.tr/gts?ara=ebeveyn"
+   ]
+  },
+  {
+   "id": "ahl",
+   "ar": "أَهْل",
+   "arTyped": false,
+   "tr": "ahl",
+   "meaning": "family, people",
+   "root": "أ ه ل",
+   "rootTr": "ʾ-h-l",
+   "rootMeaning": "family",
+   "count": 127,
+   "countAs": "word",
+   "rootCount": 127,
+   "first": "Al-Baqarah 2:105",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ehil",
+     "meaning": "competent, expert"
+    }
+   ],
+   "fact": "Ahl al-Kitāb, the People of the Book, uses this word.",
+   "hook": "The Arabic word for family",
+   "sources": [
+    "https://furqan.co/quran-roots/أهل",
+    "https://sozluk.gov.tr/gts?ara=ehil"
+   ]
+  },
+  {
+   "id": "qawm",
+   "ar": "قَوْم",
+   "arTyped": false,
+   "tr": "qawm",
+   "meaning": "a people",
+   "root": "ق و م",
+   "rootTr": "q-w-m",
+   "rootMeaning": "to stand",
+   "count": 383,
+   "countAs": "word",
+   "rootCount": 660,
+   "first": "Al-Baqarah 2:54",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "kavim",
+     "meaning": "a people, nation"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for 'a people'",
+   "sources": [
+    "https://furqan.co/quran-roots/قوم",
+    "https://sozluk.gov.tr/gts?ara=kavim"
+   ]
+  },
+  {
+   "id": "sadiq",
+   "ar": "صادِق",
+   "arTyped": false,
+   "tr": "ṣādiq",
+   "meaning": "truthful",
+   "root": "ص د ق",
+   "rootTr": "ṣ-d-q",
+   "rootMeaning": "to be truthful",
+   "count": 59,
+   "countAs": "word",
+   "rootCount": 155,
+   "first": "Al-Baqarah 2:23",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "sadık",
+     "meaning": "loyal"
+    }
+   ],
+   "fact": "In Turkish, sadık means loyal.",
+   "hook": "Truthful in Arabic, loyal in Turkish",
+   "sources": [
+    "https://furqan.co/quran-roots/صدق",
+    "https://sozluk.gov.tr/gts?ara=sad%C4%B1k"
+   ]
+  },
+  {
+   "id": "wali",
+   "ar": "وَلِيّ",
+   "arTyped": false,
+   "tr": "walī",
+   "meaning": "protecting friend",
+   "root": "و ل ي",
+   "rootTr": "w-l-y",
+   "rootMeaning": "to be near",
+   "count": 86,
+   "countAs": "word",
+   "rootCount": 232,
+   "first": "Al-Baqarah 2:107",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "veli",
+     "meaning": "guardian (of a child)"
+    }
+   ],
+   "fact": "Al-Walī is one of the Names of Allah. In Turkish, veli is a child's guardian.",
+   "hook": "A protecting friend, a parent at school",
+   "sources": [
+    "https://furqan.co/quran-roots/ولي",
+    "https://sozluk.gov.tr/gts?ara=veli"
+   ]
+  },
+  {
+   "id": "milla",
+   "ar": "مِلَّة",
+   "arTyped": false,
+   "tr": "milla",
+   "meaning": "religion, way",
+   "root": "م ل ل",
+   "rootTr": "m-l-l",
+   "rootMeaning": "way, creed",
+   "count": 15,
+   "countAs": "word",
+   "rootCount": 18,
+   "first": "Al-Baqarah 2:120",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "millet",
+     "meaning": "nation, people"
+    }
+   ],
+   "fact": "In the Quran milla means a religion or way, as in 'the milla of Ibrāhīm'.",
+   "hook": "A religion in the Quran, a nation in Turkish",
+   "sources": [
+    "https://furqan.co/quran-roots/ملل",
+    "https://sozluk.gov.tr/gts?ara=millet"
+   ]
+  },
+  {
+   "id": "sabil",
+   "ar": "سَبِيل",
+   "arTyped": false,
+   "tr": "sabīl",
+   "meaning": "way, path",
+   "root": "س ب ل",
+   "rootTr": "s-b-l",
+   "rootMeaning": "way",
+   "count": 176,
+   "countAs": "word",
+   "rootCount": 176,
+   "first": "Al-Baqarah 2:108",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "sebil",
+     "meaning": "free drinking water given for charity"
+    }
+   ],
+   "fact": "In Turkish, a sebil is a fountain of free water for travellers.",
+   "hook": "A path in Arabic, a fountain in Turkish",
+   "sources": [
+    "https://furqan.co/quran-roots/سبل",
+    "https://sozluk.gov.tr/gts?ara=sebil"
+   ]
+  },
+  {
+   "id": "hisab",
+   "ar": "حِساب",
+   "arTyped": false,
+   "tr": "ḥisāb",
+   "meaning": "reckoning",
+   "root": "ح س ب",
+   "rootTr": "ḥ-s-b",
+   "rootMeaning": "to count",
+   "count": 39,
+   "countAs": "word",
+   "rootCount": 109,
+   "first": "Al-Baqarah 2:202",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "hesap",
+     "meaning": "arithmetic; account, bill"
+    }
+   ],
+   "fact": "Yawm al-Ḥisāb is the Day of Reckoning. In Turkish, hesap means arithmetic or an account.",
+   "hook": "The Day of Reckoning and Turkish arithmetic",
+   "sources": [
+    "https://furqan.co/quran-roots/حسب",
+    "https://sozluk.gov.tr/gts?ara=hesap"
+   ]
+  },
+  {
+   "id": "nur",
+   "ar": "نُور",
+   "arTyped": false,
+   "tr": "nūr",
+   "meaning": "light",
+   "root": "ن و ر",
+   "rootTr": "n-w-r",
+   "rootMeaning": "light",
+   "count": 43,
+   "countAs": "word",
+   "rootCount": 194,
+   "first": "Al-Baqarah 2:17",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "nur",
+     "meaning": "light"
+    }
+   ],
+   "fact": "Surah 24, An-Nūr, contains the Verse of Light (24:35).",
+   "hook": "The Arabic word for light",
+   "sources": [
+    "https://furqan.co/quran-roots/نور",
+    "https://sozluk.gov.tr/gts?ara=nur"
+   ]
+  },
+  {
+   "id": "lakin",
+   "ar": "لٰكِن",
+   "arTyped": false,
+   "tr": "lākin",
+   "meaning": "but",
+   "root": null,
+   "rootTr": null,
+   "rootMeaning": null,
+   "count": 130,
+   "countAs": "word",
+   "rootCount": null,
+   "first": "Al-Baqarah 2:12",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "lakin",
+     "meaning": "but"
+    }
+   ],
+   "fact": "",
+   "hook": "The Turkish word for 'but' is Arabic",
+   "sources": [
+    "https://corpus.quran.com/",
+    "https://sozluk.gov.tr/gts?ara=lakin"
+   ]
+  },
+  {
+   "id": "hatta",
+   "ar": "حَتَّى",
+   "arTyped": false,
+   "tr": "ḥattā",
+   "meaning": "until",
+   "root": null,
+   "rootTr": null,
+   "rootMeaning": null,
+   "count": 142,
+   "countAs": "word",
+   "rootCount": null,
+   "first": "Al-Baqarah 2:55",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "hatta",
+     "meaning": "even, moreover"
+    }
+   ],
+   "fact": "In the Quran it means 'until'. In Turkish, hatta means 'even'.",
+   "hook": "Until in Arabic, even in Turkish",
+   "sources": [
+    "https://corpus.quran.com/",
+    "https://sozluk.gov.tr/gts?ara=hatta"
+   ]
+  },
+  {
+   "id": "amma",
+   "ar": "أَمّا",
+   "arTyped": false,
+   "tr": "ammā",
+   "meaning": "as for",
+   "root": null,
+   "rootTr": null,
+   "rootMeaning": null,
+   "count": 55,
+   "countAs": "word",
+   "rootCount": null,
+   "first": "Al-Baqarah 2:26",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ama",
+     "meaning": "but, however"
+    }
+   ],
+   "fact": "In Turkish, ama means 'but'.",
+   "hook": "The Turkish 'but' comes from Arabic",
+   "sources": [
+    "https://corpus.quran.com/",
+    "https://sozluk.gov.tr/gts?ara=ama"
+   ]
+  },
+  {
+   "id": "illa",
+   "ar": "إِلّا",
+   "arTyped": false,
+   "tr": "illā",
+   "meaning": "except",
+   "root": null,
+   "rootTr": null,
+   "rootMeaning": null,
+   "count": 659,
+   "countAs": "word",
+   "rootCount": null,
+   "first": "Al-Baqarah 2:9",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "illa",
+     "meaning": "no matter what, necessarily"
+    }
+   ],
+   "fact": "It is the 'except' in lā ilāha illā Allāh.",
+   "hook": "The word in the middle of the shahada",
+   "sources": [
+    "https://corpus.quran.com/",
+    "https://sozluk.gov.tr/gts?ara=illa"
+   ]
+  },
+  {
+   "id": "tamam",
+   "ar": "تَمام",
+   "arTyped": false,
+   "tr": "tamām",
+   "meaning": "completion",
+   "root": "ت م م",
+   "rootTr": "t-m-m",
+   "rootMeaning": "to be complete",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 22,
+   "first": "Al-An'am 6:154",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "tamam",
+     "meaning": "whole, complete; OK"
+    }
+   ],
+   "fact": "In Turkish, tamam means whole or complete.",
+   "hook": "The Arabic behind the Turkish tamam",
+   "sources": [
+    "https://furqan.co/quran-roots/تمم",
+    "https://sozluk.gov.tr/gts?ara=tamam"
+   ]
+  },
+  {
+   "id": "latif",
+   "ar": "لَطِيف",
+   "arTyped": false,
+   "tr": "laṭīf",
+   "meaning": "subtle, kind",
+   "root": "ل ط ف",
+   "rootTr": "l-ṭ-f",
+   "rootMeaning": "to be kind, subtle",
+   "count": 7,
+   "countAs": "word",
+   "rootCount": 8,
+   "first": "Al-An'am 6:103",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "lütfen",
+     "meaning": "please"
+    }
+   ],
+   "fact": "Al-Laṭīf is one of the Names of Allah. Turkish lütfen, 'please', comes from luṭf, of the same root.",
+   "hook": "The Turkish 'please' and a Name of Allah share one root",
+   "sources": [
+    "https://furqan.co/quran-roots/لطف",
+    "https://sozluk.gov.tr/gts?ara=l%C3%BCtfen"
+   ]
+  },
+  {
+   "id": "katib",
+   "ar": "كاتِب",
+   "arTyped": false,
+   "tr": "kātib",
+   "meaning": "scribe",
+   "root": "ك ت ب",
+   "rootTr": "k-t-b",
+   "rootMeaning": "to write",
+   "count": 6,
+   "countAs": "word",
+   "rootCount": 319,
+   "first": "Al-Baqarah 2:282",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "kâtip",
+     "meaning": "secretary, clerk"
+    }
+   ],
+   "fact": "2:282 asks for a scribe to write down a debt.",
+   "hook": "The Arabic word for a scribe",
+   "sources": [
+    "https://furqan.co/quran-roots/كتب",
+    "https://sozluk.gov.tr/gts?ara=k%C3%A2tip"
+   ]
+  },
+  {
+   "id": "quwwa",
+   "ar": "قُوَّة",
+   "arTyped": false,
+   "tr": "quwwa",
+   "meaning": "strength",
+   "root": "ق و ي",
+   "rootTr": "q-w-y",
+   "rootMeaning": "to be strong",
+   "count": 30,
+   "countAs": "word",
+   "rootCount": 42,
+   "first": "Al-Baqarah 2:63",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "kuvvet",
+     "meaning": "strength"
+    }
+   ],
+   "fact": "Al-Qawī, the Strong, comes from the same root.",
+   "hook": "The Arabic word for strength",
+   "sources": [
+    "https://furqan.co/quran-roots/قوي",
+    "https://sozluk.gov.tr/gts?ara=kuvvet"
+   ]
+  },
+  {
+   "id": "daf",
+   "ar": "ضَعْف",
+   "arTyped": false,
+   "tr": "ḍaʿf",
+   "meaning": "weakness",
+   "root": "ض ع ف",
+   "rootTr": "ḍ-ʿ-f",
+   "rootMeaning": "to be weak",
+   "count": 4,
+   "countAs": "word",
+   "rootCount": 52,
+   "first": "Al-Anfal 8:66",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "zaaf",
+     "meaning": "weakness (for something)"
+    }
+   ],
+   "fact": "30:54: from weakness to strength, then weakness again.",
+   "hook": "The Arabic word for weakness",
+   "sources": [
+    "https://furqan.co/quran-roots/ضعف",
+    "https://sozluk.gov.tr/gts?ara=zaaf"
+   ]
+  },
+  {
+   "id": "makan",
+   "ar": "مَكان",
+   "arTyped": false,
+   "tr": "makān",
+   "meaning": "place",
+   "root": "ك و ن",
+   "rootTr": "k-w-n",
+   "rootMeaning": "to be",
+   "count": 27,
+   "countAs": "word",
+   "rootCount": 1390,
+   "first": "An-Nisa 4:20",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "mekân",
+     "meaning": "place"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for place",
+   "sources": [
+    "https://furqan.co/quran-roots/كون",
+    "https://sozluk.gov.tr/gts?ara=mek%C3%A2n"
+   ]
+  },
+  {
+   "id": "khuluq",
+   "ar": "خُلُق",
+   "arTyped": false,
+   "tr": "khuluq",
+   "meaning": "character",
+   "root": "خ ل ق",
+   "rootTr": "kh-l-q",
+   "rootMeaning": "to create",
+   "count": 2,
+   "countAs": "word",
+   "rootCount": 261,
+   "first": "Ash-Shu'ara 26:137",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ahlak",
+     "meaning": "morals, ethics"
+    }
+   ],
+   "fact": "68:4 describes the Prophet's great character with this word. Turkish ahlak comes from its plural.",
+   "hook": "The Arabic word for character",
+   "sources": [
+    "https://furqan.co/quran-roots/خلق",
+    "https://sozluk.gov.tr/gts?ara=ahlak"
+   ]
+  },
+  {
+   "id": "tawakkul",
+   "ar": "تَوَكُّل",
+   "arTyped": true,
+   "tr": "tawakkul",
+   "meaning": "trust in Allah",
+   "root": "و ك ل",
+   "rootTr": "w-k-l",
+   "rootMeaning": "to entrust",
+   "count": 40,
+   "countAs": "verb",
+   "rootCount": 70,
+   "first": "Al 'Imran 3:122",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "tevekkül",
+     "meaning": "trusting in God after doing one's best"
+    }
+   ],
+   "fact": "The noun tawakkul never appears in the Quran, but the verb 'to put one's trust' does.",
+   "hook": "This word is never in the Quran, its verb often is",
+   "sources": [
+    "https://furqan.co/quran-roots/وكل",
+    "https://sozluk.gov.tr/gts?ara=tevekk%C3%BCl"
+   ]
+  },
+  {
+   "id": "ikhlas",
+   "ar": "إِخْلَاص",
+   "arTyped": true,
+   "tr": "ikhlāṣ",
+   "meaning": "sincerity",
+   "root": "خ ل ص",
+   "rootTr": "kh-l-ṣ",
+   "rootMeaning": "to be pure",
+   "count": 31,
+   "countAs": "root",
+   "rootCount": 31,
+   "first": "Al-Baqarah 2:94",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ihlas",
+     "meaning": "sincere devotion"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "ikhlas",
+     "meaning": "sincere"
+    }
+   ],
+   "fact": "The noun ikhlāṣ never appears in the Quran, though Surah 112 is named Al-Ikhlāṣ.",
+   "hook": "Surah Al-Ikhlas is named after a word that is not in it",
+   "sources": [
+    "https://furqan.co/quran-roots/خلص",
+    "https://sozluk.gov.tr/gts?ara=ihlas",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "tawhid",
+   "ar": "تَوْحِيد",
+   "arTyped": true,
+   "tr": "tawḥīd",
+   "meaning": "oneness of Allah",
+   "root": "و ح د",
+   "rootTr": "w-ḥ-d",
+   "rootMeaning": "one",
+   "count": 68,
+   "countAs": "root",
+   "rootCount": 68,
+   "first": "Al-Baqarah 2:61",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "tevhit",
+     "meaning": "belief in God's oneness"
+    }
+   ],
+   "fact": "The word tawḥīd itself never appears in the Quran. Words from its root, like wāḥid, do.",
+   "hook": "Tawhid is not in the Quran as a word",
+   "sources": [
+    "https://furqan.co/quran-roots/وحد",
+    "https://sozluk.gov.tr/gts?ara=tevhit"
+   ]
+  },
+  {
+   "id": "mumin",
+   "ar": "مُؤْمِن",
+   "arTyped": false,
+   "tr": "muʾmin",
+   "meaning": "believer",
+   "root": "أ م ن",
+   "rootTr": "ʾ-m-n",
+   "rootMeaning": "to be safe; to trust",
+   "count": 202,
+   "countAs": "word",
+   "rootCount": 879,
+   "first": "Al-Baqarah 2:8",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "mümin",
+     "meaning": "believer"
+    }
+   ],
+   "fact": "Al-Muʾmin is one of the Names of Allah and the name of Surah 40.",
+   "hook": "The Arabic word for believer",
+   "sources": [
+    "https://furqan.co/quran-roots/أمن",
+    "https://sozluk.gov.tr/gts?ara=m%C3%BCmin"
+   ]
+  },
+  {
+   "id": "rabb",
+   "ar": "رَبّ",
+   "arTyped": false,
+   "tr": "rabb",
+   "meaning": "Lord",
+   "root": "ر ب ب",
+   "rootTr": "r-b-b",
+   "rootMeaning": "to nurture, to raise",
+   "count": 975,
+   "countAs": "word",
+   "rootCount": 980,
+   "first": "Al-Fatihah 1:2",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "rab",
+     "meaning": "Lord"
+    }
+   ],
+   "fact": "Al-Fatihah praises Allah as rabb al-ʿālamīn, Lord of the worlds.",
+   "hook": "The word Lord in the Quran",
+   "sources": [
+    "https://furqan.co/quran-roots/ربب",
+    "https://sozluk.gov.tr/gts?ara=rab"
+   ]
+  },
+  {
+   "id": "ilah",
+   "ar": "إِلٰه",
+   "arTyped": false,
+   "tr": "ilāh",
+   "meaning": "god, deity",
+   "root": "أ ل ه",
+   "rootTr": "ʾ-l-h",
+   "rootMeaning": "to worship",
+   "count": 147,
+   "countAs": "word",
+   "rootCount": 2851,
+   "first": "Al-Baqarah 2:133",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ilah",
+     "meaning": "deity"
+    }
+   ],
+   "fact": "It is the ilāh in lā ilāha illā Allāh.",
+   "hook": "The ilah of the shahada",
+   "sources": [
+    "https://furqan.co/quran-roots/أله",
+    "https://sozluk.gov.tr/gts?ara=ilah"
+   ]
+  },
+  {
+   "id": "hamd",
+   "ar": "حَمْد",
+   "arTyped": false,
+   "tr": "ḥamd",
+   "meaning": "praise",
+   "root": "ح م د",
+   "rootTr": "ḥ-m-d",
+   "rootMeaning": "to praise",
+   "count": 43,
+   "countAs": "word",
+   "rootCount": 68,
+   "first": "Al-Fatihah 1:2",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "hamt",
+     "meaning": "praise and thanks to God"
+    }
+   ],
+   "fact": "Al-Fatihah opens with al-ḥamdu lillāh. Muḥammad and Aḥmad share its root.",
+   "hook": "Muhammad and hamd share one root",
+   "sources": [
+    "https://furqan.co/quran-roots/حمد",
+    "https://sozluk.gov.tr/gts?ara=hamt"
+   ]
+  },
+  {
+   "id": "ghadab",
+   "ar": "غَضَب",
+   "arTyped": false,
+   "tr": "ghaḍab",
+   "meaning": "anger",
+   "root": "غ ض ب",
+   "rootTr": "gh-ḍ-b",
+   "rootMeaning": "to be angry",
+   "count": 14,
+   "countAs": "word",
+   "rootCount": 24,
+   "first": "Al-Baqarah 2:61",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "gazap",
+     "meaning": "anger"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for anger",
+   "sources": [
+    "https://furqan.co/quran-roots/غضب",
+    "https://sozluk.gov.tr/gts?ara=gazap"
+   ]
+  },
+  {
+   "id": "zulm",
+   "ar": "ظُلْم",
+   "arTyped": false,
+   "tr": "ẓulm",
+   "meaning": "wrong, injustice",
+   "root": "ظ ل م",
+   "rootTr": "ẓ-l-m",
+   "rootMeaning": "to wrong; darkness",
+   "count": 20,
+   "countAs": "word",
+   "rootCount": 315,
+   "first": "Al 'Imran 3:108",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "zulüm",
+     "meaning": "oppression"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for injustice",
+   "sources": [
+    "https://furqan.co/quran-roots/ظلم",
+    "https://sozluk.gov.tr/gts?ara=zul%C3%BCm"
+   ]
+  },
+  {
+   "id": "maghfira",
+   "ar": "مَغْفِرَة",
+   "arTyped": false,
+   "tr": "maghfira",
+   "meaning": "forgiveness",
+   "root": "غ ف ر",
+   "rootTr": "gh-f-r",
+   "rootMeaning": "to cover, to forgive",
+   "count": 28,
+   "countAs": "word",
+   "rootCount": 234,
+   "first": "Al-Baqarah 2:175",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "mağfiret",
+     "meaning": "forgiveness"
+    }
+   ],
+   "fact": "Its root means to cover: forgiveness covers a sin.",
+   "hook": "Forgiveness, from a root meaning 'to cover'",
+   "sources": [
+    "https://furqan.co/quran-roots/غفر",
+    "https://sozluk.gov.tr/gts?ara=ma%C4%9Ffiret"
+   ]
+  },
+  {
+   "id": "hujurat",
+   "ar": "حُجُرَة",
+   "arTyped": false,
+   "tr": "ḥujra",
+   "meaning": "private room",
+   "root": "ح ج ر",
+   "rootTr": "ḥ-j-r",
+   "rootMeaning": "stone; to wall in",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 21,
+   "first": "Al-Hujurat 49:4",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "hücre",
+     "meaning": "cell (biology)"
+    }
+   ],
+   "fact": "Surah 49 is named Al-Ḥujurāt. In Turkish, hücre is a biological cell.",
+   "hook": "Rooms in the Quran, a cell in Turkish",
+   "sources": [
+    "https://furqan.co/quran-roots/حجر",
+    "https://sozluk.gov.tr/gts?ara=h%C3%BCcre"
+   ]
+  },
+  {
+   "id": "ruh",
+   "ar": "رُوح",
+   "arTyped": false,
+   "tr": "rūḥ",
+   "meaning": "spirit",
+   "root": "ر و ح",
+   "rootTr": "r-w-ḥ",
+   "rootMeaning": "breath, wind; rest",
+   "count": 21,
+   "countAs": "word",
+   "rootCount": 57,
+   "first": "Al-Baqarah 2:87",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ruh",
+     "meaning": "soul, life"
+    }
+   ],
+   "fact": "It shares its root with rīḥ, wind.",
+   "hook": "Spirit and wind share one root",
+   "sources": [
+    "https://furqan.co/quran-roots/روح",
+    "https://sozluk.gov.tr/gts?ara=ruh"
+   ]
+  },
+  {
+   "id": "adhan",
+   "ar": "أَذان",
+   "arTyped": false,
+   "tr": "adhān",
+   "meaning": "announcement",
+   "root": "أ ذ ن",
+   "rootTr": "ʾ-dh-n",
+   "rootMeaning": "ear; to permit",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 102,
+   "first": "At-Tawbah 9:3",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ezan",
+     "meaning": "call to prayer"
+    }
+   ],
+   "fact": "In the Quran (9:3) adhān is a public announcement. Today it is the call to prayer.",
+   "hook": "The word behind the call to prayer",
+   "sources": [
+    "https://furqan.co/quran-roots/أذن",
+    "https://sozluk.gov.tr/gts?ara=ezan"
+   ]
+  },
+  {
+   "id": "arsh",
+   "ar": "عَرْش",
+   "arTyped": false,
+   "tr": "ʿarsh",
+   "meaning": "throne",
+   "root": "ع ر ش",
+   "rootTr": "ʿ-r-sh",
+   "rootMeaning": "to build a roof; throne",
+   "count": 29,
+   "countAs": "word",
+   "rootCount": 33,
+   "first": "Al-Baqarah 2:259",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "arş",
+     "meaning": "the Throne (highest heaven)"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for the Throne",
+   "sources": [
+    "https://furqan.co/quran-roots/عرش",
+    "https://sozluk.gov.tr/gts?ara=ar%C5%9F"
+   ]
+  },
+  {
+   "id": "misk",
+   "ar": "مِسْك",
+   "arTyped": false,
+   "tr": "misk",
+   "meaning": "musk",
+   "root": "م س ك",
+   "rootTr": "m-s-k",
+   "rootMeaning": "to hold",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 27,
+   "first": "Al-Mutaffifin 83:26",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "misk",
+     "meaning": "musk"
+    }
+   ],
+   "fact": "83:26 describes a drink of Paradise whose seal is musk.",
+   "hook": "The Arabic word for musk",
+   "sources": [
+    "https://furqan.co/quran-roots/مسك",
+    "https://sozluk.gov.tr/gts?ara=misk"
+   ]
+  },
+  {
+   "id": "zanjabil",
+   "ar": "زَنجَبِيل",
+   "arTyped": false,
+   "tr": "zanjabīl",
+   "meaning": "ginger",
+   "root": null,
+   "rootTr": null,
+   "rootMeaning": null,
+   "count": 1,
+   "countAs": "word",
+   "rootCount": null,
+   "first": "Al-Insan 76:17",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "zencefil",
+     "meaning": "ginger"
+    }
+   ],
+   "fact": "76:17 mentions a drink in Paradise mixed with ginger.",
+   "hook": "Ginger is in the Quran",
+   "sources": [
+    "https://corpus.quran.com/",
+    "https://sozluk.gov.tr/gts?ara=zencefil"
+   ]
+  },
+  {
+   "id": "ibriq",
+   "ar": "أَبارِيق",
+   "arTyped": false,
+   "tr": "abārīq",
+   "meaning": "ewers, jugs",
+   "root": "ب ر ق",
+   "rootTr": "b-r-q",
+   "rootMeaning": "to shine",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 7,
+   "first": "Al-Waqi'ah 56:18",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "ibrik",
+     "meaning": "water jug with a spout"
+    }
+   ],
+   "fact": "56:18 mentions cups and ewers in Paradise.",
+   "hook": "The Arabic word for a jug",
+   "sources": [
+    "https://furqan.co/quran-roots/برق",
+    "https://sozluk.gov.tr/gts?ara=ibrik"
+   ]
+  },
+  {
+   "id": "sirat",
+   "ar": "صِراط",
+   "arTyped": false,
+   "tr": "ṣirāṭ",
+   "meaning": "path",
+   "root": "ص ر ط",
+   "rootTr": "ṣ-r-ṭ",
+   "rootMeaning": "path",
+   "count": 45,
+   "countAs": "word",
+   "rootCount": 45,
+   "first": "Al-Fatihah 1:6",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "sırat",
+     "meaning": "the bridge of Sirat"
+    }
+   ],
+   "fact": "Al-Fatihah asks: guide us to the straight path, aṣ-ṣirāṭ al-mustaqīm.",
+   "hook": "The path in Al-Fatihah",
+   "sources": [
+    "https://furqan.co/quran-roots/صرط",
+    "https://sozluk.gov.tr/gts?ara=s%C4%B1rat"
+   ]
+  },
+  {
+   "id": "hilal",
+   "ar": "أَهِلَّة",
+   "arTyped": false,
+   "tr": "ahilla",
+   "meaning": "new moons",
+   "root": "ه ل ل",
+   "rootTr": "h-l-l",
+   "rootMeaning": "to appear (the new moon)",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 5,
+   "first": "Al-Baqarah 2:189",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "hilal",
+     "meaning": "crescent moon"
+    }
+   ],
+   "fact": "2:189: they ask you about the new moons, which mark times for people and for Hajj.",
+   "hook": "The Arabic word for the crescent moon",
+   "sources": [
+    "https://furqan.co/quran-roots/هلل",
+    "https://sozluk.gov.tr/gts?ara=hilal"
+   ]
+  },
+  {
+   "id": "imsak",
+   "ar": "أَمْسَكَ",
+   "arTyped": false,
+   "tr": "amsaka",
+   "meaning": "to hold back",
+   "root": "م س ك",
+   "rootTr": "m-s-k",
+   "rootMeaning": "to hold",
+   "count": 18,
+   "countAs": "verb",
+   "rootCount": 27,
+   "first": "Al-Baqarah 2:231",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "imsak",
+     "meaning": "time to begin the fast"
+    }
+   ],
+   "fact": "Imsāk, the start of the fast, comes from this verb 'to hold back'.",
+   "hook": "Why the start of the fast is called imsak",
+   "sources": [
+    "https://furqan.co/quran-roots/مسك",
+    "https://sozluk.gov.tr/gts?ara=imsak"
+   ]
+  },
+  {
+   "id": "kafur",
+   "ar": "كافُور",
+   "arTyped": false,
+   "tr": "kāfūr",
+   "meaning": "camphor",
+   "root": "ك ف ر",
+   "rootTr": "k-f-r",
+   "rootMeaning": "to cover",
+   "count": 1,
+   "countAs": "word",
+   "rootCount": 525,
+   "first": "Al-Insan 76:5",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "kâfur",
+     "meaning": "camphor"
+    }
+   ],
+   "fact": "It appears once (76:5), in a drink of Paradise.",
+   "hook": "Camphor is in the Quran",
+   "sources": [
+    "https://furqan.co/quran-roots/كفر",
+    "https://sozluk.gov.tr/gts?ara=k%C3%A2fur"
+   ]
+  },
+  {
+   "id": "amn",
+   "ar": "أَمْن",
+   "arTyped": false,
+   "tr": "amn",
+   "meaning": "safety",
+   "root": "أ م ن",
+   "rootTr": "ʾ-m-n",
+   "rootMeaning": "to be safe; to trust",
+   "count": 5,
+   "countAs": "word",
+   "rootCount": 879,
+   "first": "Al-Baqarah 2:125",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "emniyet",
+     "meaning": "security, safety"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "aman",
+     "meaning": "safe, secure"
+    }
+   ],
+   "fact": "It shares its root with īmān, faith. Turkish emniyet comes from amniyya, of the same root.",
+   "hook": "Safety and faith share one root",
+   "sources": [
+    "https://furqan.co/quran-roots/أمن",
+    "https://sozluk.gov.tr/gts?ara=emniyet",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "ajab",
+   "ar": "عَجَب",
+   "arTyped": false,
+   "tr": "ʿajab",
+   "meaning": "wonder",
+   "root": "ع ج ب",
+   "rootTr": "ʿ-j-b",
+   "rootMeaning": "to wonder",
+   "count": 5,
+   "countAs": "word",
+   "rootCount": 27,
+   "first": "Yunus 10:2",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "acayip",
+     "meaning": "strange, odd (from the plural ʿajāʾib)"
+    },
+    {
+     "lang": "Indonesian",
+     "word": "ajaib",
+     "meaning": "magical"
+    }
+   ],
+   "fact": "Turkish acayip comes from its plural, ʿajāʾib.",
+   "hook": "Wonder in the Quran, 'weird' in Turkish",
+   "sources": [
+    "https://furqan.co/quran-roots/عجب",
+    "https://sozluk.gov.tr/gts?ara=acayip",
+    "https://en.wikipedia.org/wiki/List_of_loanwords_in_Indonesian"
+   ]
+  },
+  {
+   "id": "adhab",
+   "ar": "عَذاب",
+   "arTyped": false,
+   "tr": "ʿadhāb",
+   "meaning": "punishment",
+   "root": "ع ذ ب",
+   "rootTr": "ʿ-dh-b",
+   "rootMeaning": "to punish; sweet (water)",
+   "count": 322,
+   "countAs": "word",
+   "rootCount": 373,
+   "first": "Al-Baqarah 2:7",
+   "langs": [
+    {
+     "lang": "Turkish",
+     "word": "azap",
+     "meaning": "torment"
+    }
+   ],
+   "fact": "",
+   "hook": "The Arabic word for punishment",
+   "sources": [
+    "https://furqan.co/quran-roots/عذب",
+    "https://sozluk.gov.tr/gts?ara=azap"
    ]
   }
  ]

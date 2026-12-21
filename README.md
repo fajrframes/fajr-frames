@@ -63,7 +63,7 @@ To skip or remove a post, delete it in Buffer. To have it re-made, also delete i
 - **Fonts**: all SIL Open Font Licence (licences in `engine/fonts/licenses`).
 - **Quran text**: Tanzil text is used unchanged, with credit to tanzil.net.
 - **Islamic sites** (`data/sites.json`): every date and fact was checked against the sources listed with it (UNESCO, Wikipedia, official tourism and news sites). Wording is kept careful where sources differ. Change an entry only with a source.
-- **Arabic words** (`data/words.json`): the Arabic spelling, root, Quran counts and first occurrence are computed by code from the Quranic Arabic Corpus (furqan.co edition), never typed by hand. The languages that use each word come from the Turkish Language Association dictionary (sozluk.gov.tr), Wikipedia's list of Indonesian loanwords and Merriam-Webster. Counts are lemma counts; other counting methods can differ slightly, which the captions say.
+- **Arabic words** (`data/words.json`, 201 words, tools in `tools/words`): the Arabic spelling, root, Quran counts and first occurrence are computed by code from the Quranic Arabic Corpus (furqan.co edition). Only 5 headwords that never occur in the Quran as nouns (ʿaql, fikr, ikhlāṣ, tawḥīd, tawakkul) are typed, and checked against the Turkish Language Association's transliteration. The languages that use each word come from the Turkish Language Association dictionary (sozluk.gov.tr), Wikipedia's list of Indonesian loanwords and Merriam-Webster. Counts are lemma counts; other counting methods can differ slightly, which the captions say.
 - **Nature sounds**: public domain only (CC0 or Public Domain Mark); credits are kept in `assets/sounds/library.json` and each post's `credits.txt`.
 
 ## Local commands

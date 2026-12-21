@@ -11,9 +11,11 @@ export function wordCaption(w, cfg) {
   const lines = [
     `${w.hook} ✨`, '',
     `${w.ar} · ${w.tr} · “${w.meaning}”`,
-    `Root: ${w.root} (${w.rootTr})${w.rootMeaning ? `: “${w.rootMeaning}”` : ''}`,
-    w.countAs === 'verb' ? `In the Quran: ${w.count} times as a verb.` : `In the Quran: ${w.count} times. Words from its root: ${w.rootCount} times. First: ${w.first}.`,
-    w.fact, '',
+    ...(w.root ? [`Root: ${w.root} (${w.rootTr})${w.rootMeaning ? `: “${w.rootMeaning}”` : ''}`] : []),
+    w.countAs === 'verb' ? `In the Quran: ${w.count} times as a verb. First: ${w.first}.`
+      : w.countAs === 'root' ? `In the Quran: words from its root appear ${w.count} times. First: ${w.first}.`
+      : `In the Quran: ${w.count} times${w.rootCount ? `. Words from its root: ${w.rootCount} times` : ''}. First: ${w.first}.`,
+    ...(w.fact ? [w.fact] : []), '',
     'Still used today:',
     ...w.langs.map(l => `• ${l.lang}: ${l.word} (${l.meaning})`), '',
     'Counts: Quranic Arabic Corpus. Other counting methods can differ slightly.',

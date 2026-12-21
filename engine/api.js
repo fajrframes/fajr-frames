@@ -141,9 +141,9 @@ function wordSlide(d, w, part) {
   } else if (part === 'quran') {
     label(ctx, W, 'In the Quran', 560);
     ctx.save(); ctx.textAlign = 'center'; ctx.fillStyle = '#e3c26a'; ctx.font = `600 230px ${SANS2}`; ctx.shadowColor = 'rgba(0,0,0,0.4)'; ctx.shadowBlur = 20; ctx.fillText(String(w.count), W / 2, 840); ctx.restore();
-    let y = para(ctx, W, w.countAs === 'verb' ? 'times as a verb' : 'times', 930, 46, 600, '#f7f4ee', 900);
+    let y = para(ctx, W, w.countAs === 'verb' ? 'times as a verb' : w.countAs === 'root' ? 'times from its root' : 'times', 930, 46, 600, '#f7f4ee', 900);
     y = para(ctx, W, `First: ${w.first}`, y + 10, 36, 500, 'rgba(247,244,238,0.78)', 900);
-    para(ctx, W, w.fact, y + 80, 44, 500, '#f7f4ee', 860, 1.32);
+    if (w.fact) para(ctx, W, w.fact, y + 80, 44, 500, '#f7f4ee', 860, 1.32);
     brandFoot(ctx, W, H, 'Counts: Quranic Arabic Corpus');
   } else {
     const n = w.langs.length;
