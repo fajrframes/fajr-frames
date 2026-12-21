@@ -223,6 +223,12 @@ window.FF = {
     let c;
     if (kind === 'hook') c = hookSlide(D, arg);
     else if (kind === 'mock') c = mockSlide(D, arg);
+    else if (kind === 'cta' && !(D.photoId && photos.has(D.photoId))) {
+      const W = 1080, H = 1920; c = slideCanvas(W, H); const ctx = c.getContext('2d'); bg(ctx, W, H, D, 0);
+      const yb = bigText(ctx, W, arg, 780, 72, 4);
+      para(ctx, W, cfg.shopOpen ? 'Full resolution · link in bio' : 'A new one every day · follow so you don’t miss it', yb + 40, 34, 500, '#f0e6cf', 900);
+      brandFoot(ctx, W, H, '');
+    }
     else if (kind === 'cta') c = ctaSlide(D, arg);
     else if (kind === 'cover') c = coverImg(D);
     else if (kind === 'calendar') c = calendarSlide(D, arg);
