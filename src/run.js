@@ -337,16 +337,36 @@ async function makeReflect(engine, slot, usedPhotoIds) {
     texts: [item.id], title: caption.title, photoList: [photo], caption: caption.text, slides: [file] };
 }
 
+/* Buffer's status page: true while it lists a TikTok photo-post incident that is not resolved, false if not listed, null if unreadable. */
+async function photoIncidentListed() {
+  try {
+    const res = await fetch('https://status.buffer.com/', { headers: { 'User-Agent': 'fajr-frames/1.0' }, signal: AbortSignal.timeout(20000) });
+    if (!res.ok) return null;
+    const text = (await res.text()).replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+    if (text.length < 200) return null;
+    const i = text.search(/tiktok photo posts?[^.]{0,40}fail/i);
+    if (i < 0) return false;
+    return !/resolved/i.test(text.slice(i, i + 400));
+  } catch (e) { return null; }
+}
+
 /* TikTok photo posts break from time to time (Buffer then reports an error that mentions photo posts).
-   While the last photo post failed that way, new photo posts are made as videos. Every 2 days one photo post is tried again. */
-function photoPostsBroken() {
+   While the last photo post failed that way, every new post is made as a video. Carousels are tried again (one post)
+   only once Buffer's status page no longer lists the incident, or after 7 days if the page cannot be read. */
+async function photoPostsBroken() {
   if (env.PHOTO_AS_VIDEO === 'true') return 'video';
   if (env.PHOTO_AS_VIDEO === 'false') return false;
   const tried = history.posts.filter(x => x.format === 'carousel' && ['sent', 'failed'].includes(x.status)).sort((a, b) => a.dueAt.localeCompare(b.dueAt));
   const last = tried[tried.length - 1];
   if (!last || last.status === 'sent' || !/photo/i.test(last.error || '')) return false;
   const pending = history.posts.some(x => x.format === 'carousel' && x.status === 'scheduled' && x.dueAt > last.dueAt && Date.parse(x.dueAt) > Date.now());
-  return !pending && Date.now() - Date.parse(last.dueAt) > 48 * 3600 * 1000 ? 'probe' : 'video';
+  if (pending) return 'video';
+  const listed = await photoIncidentListed();
+  log(`Buffer status page: ${listed === true ? 'TikTok photo incident still open' : listed === false ? 'no TikTok photo incident listed' : 'could not be read'}`);
+  const age = Date.now() - Date.parse(last.dueAt);
+  if (listed === true) return 'video';
+  if (listed === false) return age > 12 * 3600 * 1000 ? 'probe' : 'video';
+  return age > 7 * 864e5 ? 'probe' : 'video';
 }
 
 const MAKERS = { wallpaper: makeWallpaper, site: makeSite, word: makeWord, calendar: makeCalendar, name: makeName, dua: makeDua, reflect: makeReflect };
@@ -467,7 +487,7 @@ async function main() {
       } catch (e) { if (/not found/i.test(e.message)) post.status = 'missing'; }
     }
   }
-  const photoMode = photoPostsBroken();
+  const photoMode = await photoPostsBroken();
   if (photoMode) log(`TikTok photo posts are failing in Buffer, so photo posts go out as videos${photoMode === 'probe' ? ' (one photo post is tried again to see if it works)' : ''}`);
   const slots = slotsToFill().map(x => ({ ...x }));
   let probe = photoMode === 'probe';
