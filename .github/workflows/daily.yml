@@ -10,9 +10,9 @@ on:
         type: boolean
         default: true
       replace_scheduled:
-        description: 'Delete the posts still waiting in Buffer and make them new'
-        type: boolean
-        default: false
+        description: 'Remake posts waiting in Buffer: "all", or dates/times like 2026-12-30 12:00 (comma-separated). Empty = none'
+        type: string
+        default: ''
       max_new_posts:
         description: 'Most new posts to schedule in this run (empty = fill the week)'
         type: string

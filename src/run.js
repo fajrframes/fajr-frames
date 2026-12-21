@@ -131,8 +131,11 @@ async function main() {
     if (ch.isQueuePaused) log('Note: the Buffer queue is paused, so posts will wait until you unpause it.');
 
     /* Manual runs can replace everything that is still waiting in Buffer with freshly made posts. */
-    if (env.REPLACE_SCHEDULED === 'true') {
-      for (const post of history.posts.filter(x => x.status === 'scheduled' && Date.parse(x.dueAt) > Date.now())) {
+    const rep = (env.REPLACE_SCHEDULED || '').trim();
+    if (rep && rep !== 'false') {
+      const wanted = rep === 'true' || rep === 'all' ? null : rep.split(',').map(x => x.trim()).filter(Boolean);
+      const match = post => !wanted || wanted.some(w => w.length === 10 ? post.date === w : `${post.date} ${post.slot || post.dueAt.slice(11, 16)}` === w);
+      for (const post of history.posts.filter(x => x.status === 'scheduled' && Date.parse(x.dueAt) > Date.now() && match(x))) {
         try {
           await buffer.deletePost(post.bufferPostId);
           post.status = 'deleted'; post.deletedAt = new Date().toISOString();

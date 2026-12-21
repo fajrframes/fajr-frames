@@ -20,7 +20,7 @@ async function pixabay(query, { key, r }) {
   const res = await fetch(u, { headers: { 'User-Agent': UA } });
   if (!res.ok) throw new Error(`Pixabay ${res.status}: ${(await res.text()).slice(0, 200)}`);
   const j = await res.json();
-  return (j.hits || []).map(h => ({
+  return (j.hits || []).filter(h => h.isAiGenerated !== true && h.isLowQuality !== true).map(h => ({
     provider: 'pixabay', id: String(h.id), url: h.largeImageURL, page: h.pageURL,
     author: h.user, license: 'Pixabay Content License', text: `${h.tags}`, w: h.imageWidth, h: h.imageHeight
   }));

@@ -84,7 +84,7 @@ const run = (extra = {}) => new Promise(resolve => {
 });
 const n = Number(process.env.TEST_POSTS || 3);
 const code = await run();
-const code2 = await run({ REPLACE_SCHEDULED: 'true' });
+const code2 = await run({ REPLACE_SCHEDULED: 'all' });
 server.close();
 
 const h = JSON.parse(fs.readFileSync(hist, 'utf8'));

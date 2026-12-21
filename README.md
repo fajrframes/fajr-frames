@@ -27,7 +27,7 @@ Every run updates the **previews** branch, so it always shows the posts that wer
 
 After that it runs by itself twice a day (05:23 and 17:23 UTC). Scheduled runs always post (preview only applies to manual runs).
 
-To remake everything that is still waiting in Buffer (for example after a design change), run the workflow by hand with "Preview only" unticked and "Delete the posts still waiting in Buffer and make them new" ticked.
+To remake everything that is still waiting in Buffer (for example after a design change), run the workflow by hand with "Preview only" unticked and `all` in the "Remake posts waiting in Buffer" box. To remake single posts, write their date and time instead, for example `2026-12-30 12:00` (several separated by commas, or just a date for the whole day).
 
 Without `BUFFER_API_KEY` it only makes previews. Without `PIXABAY_KEY` it uses Openverse only.
 
