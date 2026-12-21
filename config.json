@@ -9,7 +9,8 @@
       "themes": [
         "fajr",
         "dhikr",
-        "hope"
+        "hope",
+        "sacred"
       ]
     },
     {
@@ -51,7 +52,7 @@
   ],
   "notes": {
     "phase": "audience = no shop yet (last slide says follow for more). Change to shop when the shop is open (last slide says link in bio).",
-    "slots": "One post per slot per day. Times are UTC: 07:00, 12:00 and 18:00 UTC are 08:00, 13:00 and 19:00 in Germany in winter. The morning and evening slots rotate through their theme lists; the midday slot follows weekdayThemes. Ramadan, Eid and Dhul Hijjah themes take over the midday and evening slots (all three on Eid).",
+    "slots": "One post per slot per day. Times are UTC: 07:00, 12:00 and 18:00 UTC are 08:00, 13:00 and 19:00 in Germany in winter. The morning and evening slots rotate through their theme lists; the midday slot follows weekdayThemes. Ramadan, Eid and Dhul Hijjah themes take over the midday and evening slots (all three on Eid). The morning rotation includes 'sacred': verses about Ramadan, Laylat al-Qadr, Hajj and Eid, so they also come outside their season.",
     "maxScheduled": "How many posts are kept scheduled in Buffer. Buffer Free allows 10 scheduled posts per channel, so keep this at 10 or less.",
     "textCooldownDays": "A text is not used again within this many days (if enough texts are left).",
     "startDate": "No post is scheduled before this date."

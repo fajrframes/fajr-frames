@@ -1,40 +1,11 @@
 {
-  "_about": "Each theme says which verified texts to use (by tag or id), what to search for in photo libraries, the hook lines for slide 1, and extra hashtags. Only texts from data/textbank.json are ever used.",
-  "seasonalOnly": {
-    "ramadan": [
-      "q33",
-      "q34",
-      "d04",
-      "d05"
-    ],
-    "lastten": [
-      "q32",
-      "h02",
-      "q129",
-      "q130",
-      "q148"
-    ],
-    "eid": [
-      "d06",
-      "d08"
-    ],
-    "friday": [
-      "d07",
-      "q38"
-    ],
-    "hajj": [
-      "q39",
-      "q140",
-      "q141",
-      "q142",
-      "q143",
-      "q144"
+  "_about": "Each theme says which verified texts to use (by tag or id), what to search for in photo libraries, the hook lines for slide 1, and extra hashtags. Only texts from data/textbank.json are ever used. Greetings only appear where a theme includes them (on their dates). Verses can appear any time; seasonal themes put their own verses first on those dates.",
+  "eidOnly": {
+    "fitr": [
+      "q147"
     ],
     "adha": [
       "q145"
-    ],
-    "fitr": [
-      "q147"
     ]
   },
   "themes": {
@@ -233,6 +204,31 @@
       "hashtags": [
         "#fajr",
         "#quran"
+      ]
+    },
+    "sacred": {
+      "tags": [
+        "ramadan",
+        "hajj",
+        "eid"
+      ],
+      "photos": [
+        "crescent moon",
+        "mosque night",
+        "night sky stars",
+        "desert sunrise",
+        "lantern night"
+      ],
+      "hooks": [
+        "Verses of Ramadan to keep all year",
+        "The Night of Power: a reminder for any night",
+        "Verses about Hajj for your lock screen",
+        "Lock screens from the blessed months",
+        "Keep these verses close, whatever the month"
+      ],
+      "hashtags": [
+        "#quran",
+        "#quranverses"
       ]
     },
     "ramadan_prep": {

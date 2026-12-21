@@ -1,6 +1,5 @@
 import { hijri, weekday, daysBetween, shuffle } from './util.js';
 
-const RAMADAN_THEMES = ['ramadan_prep', 'ramadan_start', 'ramadan', 'lastten'];
 
 /* The Islamic-calendar theme of a day, or null on ordinary days. */
 export function seasonFor(day) {
@@ -30,25 +29,23 @@ export function themeFor(day, slotIndex, cfg) {
       const list = slot.themes;
       for (let k = 0; k < list.length; k++) { t = list[(dayNo + k) % list.length]; if (!taken.has(t)) break; }
     }
-    if (taken.has(t)) t = ['hope', 'dua', 'names', 'dhikr', 'tawakkul', 'sabr', 'fajr'].find(x => !taken.has(x));
+    if (taken.has(t)) t = ['hope', 'dua', 'names', 'dhikr', 'tawakkul', 'sabr', 'fajr', 'sacred'].find(x => !taken.has(x));
     taken.add(t);
     if (i === slotIndex) theme = t;
   });
   return theme || 'hope';
 }
 
-/* Seasonal texts (Ramadan, Eid, Friday, Hajj) only appear in their season; greetings only where a theme asks for them. */
-function allowedOn(item, day, themeKey, theme, seasonalOnly) {
-  const included = (theme.include || []).includes(item.id);
-  if (item.cat === 'Greeting') return included;
-  const month = hijri(day).month;
-  if (seasonalOnly.lastten.includes(item.id)) return included || themeKey === 'lastten';
-  if ((seasonalOnly.fitr || []).includes(item.id)) return RAMADAN_THEMES.includes(themeKey) || (themeKey === 'eid' && month === 10);
-  if ((seasonalOnly.adha || []).includes(item.id)) return themeKey === 'dhulhijjah' || (themeKey === 'eid' && month === 12);
-  if (seasonalOnly.ramadan.includes(item.id)) return included || RAMADAN_THEMES.includes(themeKey);
-  if (seasonalOnly.eid.includes(item.id)) return included || themeKey === 'eid';
-  if (seasonalOnly.friday.includes(item.id)) return included || weekday(day) === 'Fri';
-  if (seasonalOnly.hajj.includes(item.id)) return included || themeKey === 'dhulhijjah';
+/* Greetings (Ramadan Mubarak, Eid Mubarak, Jumu'ah Mubarakah) only appear on their own dates.
+   Every verse can appear at any time of year; on its dates the seasonal theme puts it first.
+   On Eid, the Eid al-Fitr verse is kept for Eid al-Fitr and the sacrifice verse for Eid al-Adha. */
+function allowedOn(item, day, themeKey, theme, dated) {
+  if (item.cat === 'Greeting') return (theme.include || []).includes(item.id);
+  if (themeKey === 'eid') {
+    const month = hijri(day).month;
+    if (dated.fitr.includes(item.id) && month !== 10) return false;
+    if (dated.adha.includes(item.id) && month !== 12) return false;
+  }
   return true;
 }
 
@@ -79,7 +76,7 @@ export function chooseTexts({ day, dueAt, themeKey, themes, bank, history, cfg, 
   const coolFor = it => (theme.cooldown && (it.tags.includes(primary) || (theme.include || []).includes(it.id))) ? theme.cooldown : cfg.textCooldownDays;
   const fresh = it => gap[it.id] === undefined || gap[it.id] >= coolFor(it);
   const inTheme = it => (theme.include || []).includes(it.id) || it.tags.some(t => theme.tags.includes(t));
-  const pool = bank.filter(it => allowedOn(it, day, themeKey, theme, themes.seasonalOnly));
+  const pool = bank.filter(it => allowedOn(it, day, themeKey, theme, themes.eidOnly));
   const oldestFirst = arr => arr.slice().sort((a, b) => (gap[b.id] ?? 9999) - (gap[a.id] ?? 9999));
   /* Greetings a theme asks for (Jumu'ah Mubarakah, Eid Mubarak...) may come back every week. */
   const greeting = it => it.cat === 'Greeting' && (theme.include || []).includes(it.id) && (gap[it.id] ?? 9999) >= 6;
