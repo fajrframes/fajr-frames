@@ -58,7 +58,7 @@
     },
     "dhikr": {
       "tags": ["dhikr", "shukr", "sakinah"],
-      "photos": ["calm lake", "misty forest", "still water reflection", "green leaves light", "soft clouds"],
+      "photos": ["calm lake", "misty forest", "still water reflection", "forest sunbeams", "soft clouds"],
       "hooks": [
         "Lock screens that remind you to say it",
         "Dhikr you can do in 2 seconds",
@@ -193,6 +193,8 @@
     "ai generated", "ai-generated", "generated", "midjourney", "stable diffusion", "dall-e", "artificial intelligence", "digital art", "illustration", "render", "3d", "cgi", "fantasy",
     "ship", "warship", "military", "navy", "army", "soldier", "weapon", "gun", "war", "tank", "police", "flag",
     "fishing", "fisherman", "angler", "hiker", "hiking", "traveler", "traveller", "tourist", "backpacker", "silhouette", "walking", "standing",
-    "cemetery", "grave", "tomb", "cannabis", "marijuana", "drugs"
+    "cemetery", "grave", "tomb", "cannabis", "marijuana", "drugs", "drug", "hemp", "weed", "cbd", "thc", "ganja", "hashish", "joint", "kush", "sativa", "indica", "narcotic", "tobacco", "vape", "smoke",
+    "truck", "lorry", "car", "cars", "vehicle", "motorcycle", "motorbike", "bus", "train", "airplane", "aircraft", "plane", "jet", "helicopter",
+    "money", "cash", "coins", "logo", "brand", "advertising", "text", "letters", "sign", "poster"
   ]
 }

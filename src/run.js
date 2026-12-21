@@ -48,7 +48,7 @@ const lastFramed = () => {
   return null;
 };
 
-/* A new photo with no person or animal in it (checked by the object detector, not only by tags). */
+/* A new photo with no person, animal or vehicle in it (checked by the object detector, not only by tags). */
 async function cleanPhoto(engine, theme, usedPhotoIds, r) {
   for (let k = 0; k < 10; k++) {
     const photo = await findPhoto({ queries: theme.photos, blocked: themes.blockedPhotoWords, usedIds: usedPhotoIds, env, cfg, r, dir: path.join(OUT, 'photos') });
@@ -59,7 +59,7 @@ async function cleanPhoto(engine, theme, usedPhotoIds, r) {
     log(`  rejected ${photo.provider} ${photo.id}: ${found.map(f => `${f.label} ${f.score}`).join(', ')}`);
     await engine.dropPhoto(photoId);
   }
-  throw new Error('No photo without people or animals found for this theme');
+  throw new Error('No photo without people, animals or vehicles found for this theme');
 }
 
 async function makePost(engine, slot, usedPhotoIds) {
