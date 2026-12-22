@@ -3924,8 +3924,10 @@
         }
       ],
       "bufferPostId": "6b298edf4e287f72e3d4e31a",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T20:41:03.889Z"
+      "status": "sent",
+      "createdAt": "2026-12-21T20:41:03.889Z",
+      "sentAt": "2026-12-22T07:02:28.406Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7722019740989869351"
     },
     {
       "date": "2026-12-22",
@@ -3962,8 +3964,10 @@
         }
       ],
       "bufferPostId": "6b298ef21730e5eff859c280",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T20:41:22.538Z"
+      "status": "sent",
+      "createdAt": "2026-12-21T20:41:22.538Z",
+      "sentAt": "2026-12-22T12:03:25.129Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7722097585804037409"
     },
     {
       "date": "2026-12-22",
@@ -4318,6 +4322,111 @@
       "bufferPostId": "6b2990ac4e287f72e3d58b47",
       "status": "scheduled",
       "createdAt": "2026-12-21T20:48:44.661Z"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "12:00",
+      "dueAt": "2026-12-24T12:00:00.000Z",
+      "name": "2026-12-24_1200",
+      "kind": "site",
+      "siteId": "kalyan",
+      "quiz": false,
+      "theme": "site:kalyan",
+      "hook": "The minaret Genghis Khan spared",
+      "texts": [],
+      "title": "The minaret Genghis Khan spared",
+      "format": "slideshow",
+      "sound": {
+        "file": "ocean-openverse-f2ca017bc770.m4a",
+        "kind": "ocean",
+        "title": "The Ocean Waves",
+        "author": "surrogatemedia",
+        "license": "CC0",
+        "page": "https://freesound.org/people/surrogatemedia/sounds/530996"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "807044",
+          "url": "https://pixabay.com/get/g0af1c0a3f8f2b78a5870f0946e1a2408292631da202897f75b08a946f05e9075da1867e54298d5c29ce39c7be3b20d9276773b65188fa2ab0eb692757a969567_1280.jpg",
+          "page": "https://pixabay.com/photos/uzbekistan-bukhara-minaret-islam-807044/",
+          "author": "jackmac34",
+          "license": "Pixabay Content License",
+          "w": 2736,
+          "h": 3648,
+          "query": "kalyan minaret bukhara"
+        }
+      ],
+      "bufferPostId": "6b2abaf5ebb2a1830b5cb52b",
+      "status": "scheduled",
+      "createdAt": "2026-12-22T18:01:26.248Z"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "18:00",
+      "dueAt": "2026-12-24T18:00:00.000Z",
+      "name": "2026-12-24_1800",
+      "kind": "word",
+      "wordId": "lakin",
+      "theme": "word:lakin",
+      "hook": "The Turkish word for 'but' is Arabic",
+      "texts": [],
+      "title": "The Turkish word for 'but' is Arabic",
+      "format": "carousel",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "4996150",
+          "url": "https://pixabay.com/get/g4eb4c911149088bbb0284a93d3f7890419278623008eb807d88bf7354ff1734c9253bbbc97d627d8df7348e33fafd052aa50623c788bbb5b194ccb4c00a21c8b_1280.jpg",
+          "page": "https://pixabay.com/photos/lake-reflection-nature-water-4996150/",
+          "author": "denfran",
+          "license": "Pixabay Content License",
+          "w": 3917,
+          "h": 5223,
+          "query": "misty forest"
+        }
+      ],
+      "bufferPostId": "6b2abaffc97acf3c10c68076",
+      "status": "scheduled",
+      "createdAt": "2026-12-22T18:01:35.733Z"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "20:00",
+      "dueAt": "2026-12-24T20:00:00.000Z",
+      "name": "2026-12-24_2000",
+      "kind": "reflect",
+      "theme": "dhikr",
+      "hook": "Pause and reflect",
+      "texts": [
+        "q116"
+      ],
+      "title": "Pause and reflect 🤍",
+      "format": "slideshow",
+      "sound": {
+        "file": "ocean-openverse-dadcac56077a.m4a",
+        "kind": "ocean",
+        "title": "ocean waves sea beach close stereo.wav",
+        "author": "lavatorius",
+        "license": "CC0",
+        "page": "https://freesound.org/people/lavatorius/sounds/91234"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "2711940",
+          "url": "https://pixabay.com/get/g93ecac12d3c3260ef123180a8c62e3d45ea9f69a98295d7910001b971d053b1f39b85805148eda8cbe9323602453671464494a66805c5faa82be948e80e928ab_1280.jpg",
+          "page": "https://pixabay.com/photos/point-du-raz-france-brittany-2711940/",
+          "author": "viewsonic99",
+          "license": "Pixabay Content License",
+          "w": 3648,
+          "h": 5472,
+          "query": "misty forest"
+        }
+      ],
+      "bufferPostId": "6b2abb188172c626b1a1b8cb",
+      "status": "scheduled",
+      "createdAt": "2026-12-22T18:02:00.870Z"
     }
   ]
 }
