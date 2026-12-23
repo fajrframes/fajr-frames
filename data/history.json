@@ -4004,8 +4004,10 @@
         }
       ],
       "bufferPostId": "6b298f0ab3e9514a6a5c3541",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T20:41:46.898Z"
+      "status": "sent",
+      "createdAt": "2026-12-21T20:41:46.898Z",
+      "sentAt": "2026-12-22T20:04:35.703Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7722221412085157159"
     },
     {
       "date": "2026-12-23",
@@ -4320,8 +4322,10 @@
         }
       ],
       "bufferPostId": "6b2990ac4e287f72e3d58b47",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T20:48:44.661Z"
+      "status": "sent",
+      "createdAt": "2026-12-21T20:48:44.661Z",
+      "sentAt": "2026-12-22T18:05:56.433Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7722190725907090727"
     },
     {
       "date": "2026-12-24",
@@ -4427,6 +4431,106 @@
       "bufferPostId": "6b2abb188172c626b1a1b8cb",
       "status": "scheduled",
       "createdAt": "2026-12-22T18:02:00.870Z"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "07:00",
+      "dueAt": "2026-12-25T07:00:00.000Z",
+      "name": "2026-12-25_0700",
+      "kind": "wallpaper",
+      "theme": "jumuah",
+      "hook": "Change your lock screen for Jumu'ah",
+      "texts": [
+        "q38",
+        "d07",
+        "q37",
+        "q151"
+      ],
+      "title": "Change your lock screen for Jumu'ah",
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "sand",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "sand",
+          "font": "Aref Ruqaa"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "sand",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "matte",
+          "paper": "sand",
+          "font": "Amiri Quran"
+        }
+      ],
+      "format": "slideshow",
+      "sound": {
+        "file": "rain-openverse-ad4d6958a34f.m4a",
+        "kind": "rain",
+        "title": "rain.wav",
+        "author": "sagetyrtle",
+        "license": "CC0",
+        "page": "https://freesound.org/people/sagetyrtle/sounds/87781"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "108673",
+          "url": "https://pixabay.com/get/g568c298bdc260110f17f97dcb9b77ea128896a76dddafe9924459516ac33b5d95531102a6990b98550e0b2d36db621b472e5c57003c84b3a9e25b728ed5970ee_1280.jpg",
+          "page": "https://pixabay.com/photos/casablanca-mosque-morocco-108673/",
+          "author": "mkultra",
+          "license": "Pixabay Content License",
+          "w": 3000,
+          "h": 4000,
+          "query": "minaret sky"
+        },
+        {
+          "provider": "pixabay",
+          "id": "3043916",
+          "url": "https://pixabay.com/get/gd7272a0d8918b791c2b2eb1887206caba5880a6b5ef47c61d0b696b706c7eb1188891827d7afe6dfc43b236ad35cfa615029fd27d144a04dc77c1de9fecb5516_1280.jpg",
+          "page": "https://pixabay.com/photos/mosaic-art-flowering-architecture-3043916/",
+          "author": "Engin_Akyurt",
+          "license": "Pixabay Content License",
+          "w": 5191,
+          "h": 7783,
+          "query": "islamic architecture arch"
+        },
+        {
+          "provider": "pixabay",
+          "id": "2577380",
+          "url": "https://pixabay.com/get/g06deccf5dd995651dc783515d10f592f493d725650926e1e4777be908bb48fb0f6c5a204aadac03c3588553980309d42272c0799b0712db0249e13e1ca9fcebf_1280.jpg",
+          "page": "https://pixabay.com/photos/cami-islam-antalya-religion-2577380/",
+          "author": "Engin_Akyurt",
+          "license": "Pixabay Content License",
+          "w": 2592,
+          "h": 3549,
+          "query": "minaret sky"
+        },
+        {
+          "provider": "pixabay",
+          "id": "68947",
+          "url": "https://pixabay.com/get/g1b389479cc91e2218614303f0f8ac33c41c8008c80c4d6ea931b7b225f316bb59fb5f7bb805896a0439d6262f8b71e43_1280.jpg",
+          "page": "https://pixabay.com/photos/mosque-ritueller-place-islam-68947/",
+          "author": "stux",
+          "license": "Pixabay Content License",
+          "w": 2981,
+          "h": 4554,
+          "query": "mosque dome"
+        }
+      ],
+      "bufferPostId": "6b2b656d26d3a0dbe56deb5a",
+      "status": "scheduled",
+      "createdAt": "2026-12-23T06:08:46.078Z"
     }
   ]
 }
