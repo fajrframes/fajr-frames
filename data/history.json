@@ -4071,8 +4071,10 @@
         }
       ],
       "bufferPostId": "6b298f1d451c73fc33634ca6",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T20:42:05.709Z"
+      "status": "sent",
+      "createdAt": "2026-12-21T20:42:05.709Z",
+      "sentAt": "2026-12-23T07:02:13.939Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7722391063058550055"
     },
     {
       "date": "2026-12-23",
@@ -4109,8 +4111,10 @@
         }
       ],
       "bufferPostId": "6b298f34b3e9514a6a5c3f71",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T20:42:28.427Z"
+      "status": "sent",
+      "createdAt": "2026-12-21T20:42:28.427Z",
+      "sentAt": "2026-12-23T12:05:05.039Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7722469101205081383"
     },
     {
       "date": "2026-12-23",
@@ -4531,6 +4535,120 @@
       "bufferPostId": "6b2b656d26d3a0dbe56deb5a",
       "status": "scheduled",
       "createdAt": "2026-12-23T06:08:46.078Z"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "12:00",
+      "dueAt": "2026-12-25T12:00:00.000Z",
+      "name": "2026-12-25_1200",
+      "kind": "site",
+      "siteId": "putra",
+      "quiz": true,
+      "theme": "site:putra",
+      "hook": "Where is this?",
+      "texts": [],
+      "title": "The pink mosque on the lake",
+      "format": "slideshow",
+      "sound": {
+        "file": "stream-openverse-65c3ac9f2eea.m4a",
+        "kind": "stream",
+        "title": "Rapids of a lively little stream - water foley",
+        "author": "voxlab",
+        "license": "CC0",
+        "page": "https://freesound.org/people/voxlab/sounds/648544"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "3193887",
+          "url": "https://pixabay.com/get/g0ddc5a2d440e60670521d0ef49dd85b27316c1b46a45ae8b849a0979bfdc49df3e580d4eb6b0df55ec59304ff2db5adc4e0270116bac3844cae181e33d79ceda_1280.jpg",
+          "page": "https://pixabay.com/photos/putra-mosque-mosque-malaysia-islam-3193887/",
+          "author": "Walkerssk",
+          "license": "Pixabay Content License",
+          "w": 2020,
+          "h": 2020,
+          "query": "putra mosque"
+        }
+      ],
+      "bufferPostId": "6b2c0c955909003be4934221",
+      "status": "scheduled",
+      "createdAt": "2026-12-23T18:01:58.451Z"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "18:00",
+      "dueAt": "2026-12-25T18:00:00.000Z",
+      "name": "2026-12-25_1800",
+      "kind": "word",
+      "wordId": "ab",
+      "theme": "word:ab",
+      "hook": "Why parents are 'two fathers' in Turkish",
+      "texts": [],
+      "title": "Why parents are 'two fathers' in Turkish",
+      "format": "slideshow",
+      "sound": {
+        "file": "birds-openverse-f09b3b23ba72.m4a",
+        "kind": "birds",
+        "title": "DeepWoodsBirdApril142012.wav",
+        "author": "kvgarlic",
+        "license": "CC0",
+        "page": "https://freesound.org/people/kvgarlic/sounds/151598"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "9592406",
+          "url": "https://pixabay.com/get/g8395d5c7b430d7b5f11352f780942c9f04170a12774fc9a0175bc4304d4db3a68b94b475432e79ea25a6e94acae6d907cc07e9b0bf407f104138c71e29849d5c_1280.jpg",
+          "page": "https://pixabay.com/photos/sunset-sky-sea-dusk-evening-cloud-9592406/",
+          "author": "Haim_Charbit",
+          "license": "Pixabay Content License",
+          "w": 3228,
+          "h": 5087,
+          "query": "dawn horizon sea"
+        }
+      ],
+      "bufferPostId": "6b2c0ca95909003be493525c",
+      "status": "scheduled",
+      "createdAt": "2026-12-23T18:02:18.003Z"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "20:00",
+      "dueAt": "2026-12-25T20:00:00.000Z",
+      "name": "2026-12-25_2000",
+      "kind": "name",
+      "nameId": "n02",
+      "theme": "names",
+      "hook": "Name 3 of 99",
+      "texts": [
+        "n02"
+      ],
+      "title": "Name 3 of 99: Ar-Rahim",
+      "format": "slideshow",
+      "sound": {
+        "file": "rain-openverse-db7935965bbd.m4a",
+        "kind": "rain",
+        "title": "Gentle Rain on leaves, babbling stream & Birds (Loopable)",
+        "author": "thinkingfish",
+        "license": "CC0",
+        "page": "https://freesound.org/people/thinkingfish/sounds/693699"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "4416194",
+          "url": "https://pixabay.com/get/g00e7359fa4e6803e5edd3073450a6426b48eccbd78b29136ae0561ad83cee83dc1d83036b0b56c56222a11c440b604d238f135d4cbd681f6d71355f443831d73_1280.jpg",
+          "page": "https://pixabay.com/photos/milky-way-galaxy-stars-night-sky-4416194/",
+          "author": "EvgeniT",
+          "license": "Pixabay Content License",
+          "w": 2003,
+          "h": 3000,
+          "query": "ocean horizon"
+        }
+      ],
+      "bufferPostId": "6b2c0cba5909003be4936758",
+      "status": "scheduled",
+      "createdAt": "2026-12-23T18:02:34.626Z"
     }
   ]
 }
