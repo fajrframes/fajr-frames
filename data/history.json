@@ -4293,8 +4293,10 @@
         }
       ],
       "bufferPostId": "6b298f7c6a1f2eb712039263",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T20:43:40.315Z"
+      "status": "sent",
+      "createdAt": "2026-12-21T20:43:40.315Z",
+      "sentAt": "2026-12-24T07:03:59.761Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7722762411928816935"
     },
     {
       "date": "2026-12-22",
@@ -4370,8 +4372,10 @@
         }
       ],
       "bufferPostId": "6b2abaf5ebb2a1830b5cb52b",
-      "status": "scheduled",
-      "createdAt": "2026-12-22T18:01:26.248Z"
+      "status": "sent",
+      "createdAt": "2026-12-22T18:01:26.248Z",
+      "sentAt": "2026-12-24T12:05:31.908Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7722840274770169121"
     },
     {
       "date": "2026-12-24",
@@ -4718,6 +4722,81 @@
       "bufferPostId": "6b2cb75dcf4001168b5a97d2",
       "status": "scheduled",
       "createdAt": "2026-12-24T06:10:37.888Z"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "12:00",
+      "dueAt": "2026-12-26T12:00:00.000Z",
+      "name": "2026-12-26_1200",
+      "kind": "site",
+      "siteId": "quba",
+      "quiz": false,
+      "theme": "site:quba",
+      "hook": "The first mosque in Islam",
+      "texts": [],
+      "title": "The first mosque in Islam",
+      "format": "slideshow",
+      "sound": {
+        "file": "wind-openverse-dedc667c407c.m4a",
+        "kind": "wind",
+        "title": "Noise of wind in tree foliage.",
+        "author": "urupin",
+        "license": "CC0",
+        "page": "https://freesound.org/people/urupin/sounds/381717"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "3345457",
+          "url": "https://pixabay.com/get/g3d01bffe2ad2c77c05f0510ba7ce6ae4a569124340c49ed34eacf3d5827e2f160d557eb65ef90312ba9119c87bf546f7f648e6619cbed416a8fe402f3cc7ce3a_1280.jpg",
+          "page": "https://pixabay.com/photos/cuba-masjid-medina-ive-to-medina-3345457/",
+          "author": "Konevi",
+          "license": "Pixabay Content License",
+          "w": 5472,
+          "h": 3648,
+          "query": "quba mosque"
+        }
+      ],
+      "bufferPostId": "6b2d5db0bc1a406ff0b3b2f8",
+      "status": "scheduled",
+      "createdAt": "2026-12-24T18:00:17.003Z"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "18:00",
+      "dueAt": "2026-12-26T18:00:00.000Z",
+      "name": "2026-12-26_1800",
+      "kind": "word",
+      "wordId": "ahl",
+      "theme": "word:ahl",
+      "hook": "The Arabic word for family",
+      "texts": [],
+      "title": "The Arabic word for family",
+      "format": "slideshow",
+      "sound": {
+        "file": "wind-openverse-263cdaa32531.m4a",
+        "kind": "wind",
+        "title": "Wind through trees at the farm",
+        "author": "felix.blume",
+        "license": "CC0",
+        "page": "https://freesound.org/people/felix.blume/sounds/390434"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "4223901",
+          "url": "https://pixabay.com/get/gb77c576a96f497ba717656aae7c2fa6fac58e9b4f882e97c4158a9d58437f9266d015743b8ef99d8630ca54018f8b3c2d8f11514251f3d0a6350c6a9486fd708_1280.jpg",
+          "page": "https://pixabay.com/photos/nature-sky-clouds-dusk-outdoors-4223901/",
+          "author": "faysalkhan101",
+          "license": "Pixabay Content License",
+          "w": 2574,
+          "h": 3456,
+          "query": "sunrise clouds"
+        }
+      ],
+      "bufferPostId": "6b2d5dcd61e424a9f8ab868d",
+      "status": "scheduled",
+      "createdAt": "2026-12-24T18:00:46.137Z"
     }
   ]
 }
