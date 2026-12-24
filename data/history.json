@@ -4150,8 +4150,10 @@
         }
       ],
       "bufferPostId": "6b298f484e287f72e3d4fd93",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T20:42:49.443Z"
+      "status": "sent",
+      "createdAt": "2026-12-21T20:42:49.443Z",
+      "sentAt": "2026-12-23T18:06:57.302Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7722562205320842535"
     },
     {
       "date": "2026-12-23",
@@ -4189,8 +4191,10 @@
         }
       ],
       "bufferPostId": "6b298f5c1730e5eff859ec8b",
-      "status": "scheduled",
-      "createdAt": "2026-12-21T20:43:08.434Z"
+      "status": "sent",
+      "createdAt": "2026-12-21T20:43:08.434Z",
+      "sentAt": "2026-12-23T20:04:19.963Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7722592599470607655"
     },
     {
       "date": "2026-12-24",
@@ -4649,6 +4653,71 @@
       "bufferPostId": "6b2c0cba5909003be4936758",
       "status": "scheduled",
       "createdAt": "2026-12-23T18:02:34.626Z"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "07:00",
+      "dueAt": "2026-12-26T07:00:00.000Z",
+      "name": "2026-12-26_0700",
+      "kind": "wallpaper",
+      "variant": "pair",
+      "theme": "sabr",
+      "hook": "Left or right?",
+      "texts": [
+        "q77",
+        "q105"
+      ],
+      "title": "Left or right? Both are free to save",
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "mono",
+          "paper": "black",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "mono",
+          "paper": "black",
+          "font": "Scheherazade New"
+        }
+      ],
+      "format": "slideshow",
+      "sound": {
+        "file": "stream-openverse-23ddfe05a2ae.m4a",
+        "kind": "stream",
+        "title": "2018 07 streaming water 1.flac",
+        "author": "arseniiv",
+        "license": "CC0",
+        "page": "https://freesound.org/people/arseniiv/sounds/459695"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "3101530",
+          "url": "https://pixabay.com/get/g9735d0bc4afa3e03f3c29cb3aafe0219992005971fb1a4c16929ef6bc8daf80b978a6852a4c195fa0cd0c91635bef9c73684a6e1a482f4ddf0676cf83c4cf4e4_1280.jpg",
+          "page": "https://pixabay.com/photos/sand-desert-dry-parched-dune-3101530/",
+          "author": "Pengland",
+          "license": "Pixabay Content License",
+          "w": 2736,
+          "h": 3648,
+          "query": "desert dunes"
+        },
+        {
+          "provider": "pixabay",
+          "id": "1075098",
+          "url": "https://pixabay.com/get/g52fde478f68f7f00e0f1ddad225dc47af51630b9799fb8c8b0404c5da74afa4d8e4a85e9e28ace25e247b8464eeb750e595e39ab3641891986e5d6c72f9d862e_1280.jpg",
+          "page": "https://pixabay.com/photos/sahara-orange-vacations-1075098/",
+          "author": "evafelizitas",
+          "license": "Pixabay Content License",
+          "w": 3360,
+          "h": 6000,
+          "query": "desert dunes"
+        }
+      ],
+      "bufferPostId": "6b2cb75dcf4001168b5a97d2",
+      "status": "scheduled",
+      "createdAt": "2026-12-24T06:10:37.888Z"
     }
   ]
 }
