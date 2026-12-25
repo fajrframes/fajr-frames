@@ -4403,8 +4403,10 @@
         }
       ],
       "bufferPostId": "6b2abaffc97acf3c10c68076",
-      "status": "scheduled",
-      "createdAt": "2026-12-22T18:01:35.733Z"
+      "status": "sent",
+      "createdAt": "2026-12-22T18:01:35.733Z",
+      "sentAt": "2026-12-24T18:06:14.516Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7722932963331116327"
     },
     {
       "date": "2026-12-24",
@@ -4441,8 +4443,10 @@
         }
       ],
       "bufferPostId": "6b2abb188172c626b1a1b8cb",
-      "status": "scheduled",
-      "createdAt": "2026-12-22T18:02:00.870Z"
+      "status": "sent",
+      "createdAt": "2026-12-22T18:02:00.870Z",
+      "sentAt": "2026-12-24T20:05:26.183Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7722963797266173223"
     },
     {
       "date": "2026-12-25",
@@ -4797,6 +4801,141 @@
       "bufferPostId": "6b2d5dcd61e424a9f8ab868d",
       "status": "scheduled",
       "createdAt": "2026-12-24T18:00:46.137Z"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "20:00",
+      "dueAt": "2026-12-26T20:00:00.000Z",
+      "name": "2026-12-26_2000",
+      "kind": "dua",
+      "duaId": "study",
+      "theme": "dua",
+      "hook": "Duas for when you study or have an exam",
+      "texts": [
+        "q15",
+        "q16"
+      ],
+      "title": "Duas for when you study or have an exam 🤲",
+      "format": "carousel",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "7989160",
+          "url": "https://pixabay.com/get/g5fccb0eccdf467a1570225c53898b21541d9508625b0884215fd0376e730bcce69eb9bb02d1335d99b1a1eec69cb944deadaa425ca7e19deb025def26a6f2c9b_1280.jpg",
+          "page": "https://pixabay.com/photos/mountains-appenzell-switzerland-7989160/",
+          "author": "GernotBra",
+          "license": "Pixabay Content License",
+          "w": 3937,
+          "h": 5906,
+          "query": "starry sky mountains"
+        },
+        {
+          "provider": "pixabay",
+          "id": "8763986",
+          "url": "https://pixabay.com/get/g7902a3711a738ac107b697ff4fe02658b6f6576474b2b6c6b0725f5f7bfce447344841397b88e757cf68842e2547ecf56cd86befd5fb853a007e6c42c722f3dc_1280.jpg",
+          "page": "https://pixabay.com/photos/sky-mountains-peak-snow-background-8763986/",
+          "author": "we-o_rd35mumfmqeo-ugpm",
+          "license": "Pixabay Content License",
+          "w": 3000,
+          "h": 6000,
+          "query": "starry sky mountains"
+        }
+      ],
+      "bufferPostId": "6b2e097a6a8dfd2bf7a6f8ff",
+      "status": "scheduled",
+      "createdAt": "2026-12-25T06:13:14.621Z"
+    },
+    {
+      "date": "2026-12-27",
+      "slot": "07:00",
+      "dueAt": "2026-12-27T07:00:00.000Z",
+      "name": "2026-12-27_0700",
+      "kind": "wallpaper",
+      "theme": "fajr",
+      "hook": "Start your day with these",
+      "texts": [
+        "q122",
+        "q99",
+        "q48",
+        "q135"
+      ],
+      "title": "Start your day with these",
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "sepia",
+          "paper": "sand",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "sepia",
+          "paper": "sand",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "split",
+          "grade": "sepia",
+          "paper": "sand",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "sepia",
+          "paper": "sand",
+          "font": "Scheherazade New"
+        }
+      ],
+      "format": "carousel",
+      "photos": [
+        {
+          "provider": "openverse",
+          "id": "a26c41bb-5e4a-45e7-9a87-bc3b3b7f3ff7",
+          "url": "https://cdn.stocksnap.io/img-thumbs/960w/LBN8OT4OU0.jpg",
+          "page": "https://stocksnap.io/photo/lighthouse-sky-LBN8OT4OU0",
+          "author": "Bob Richards",
+          "license": "CC0 (stocksnap)",
+          "w": 2946,
+          "h": 3929,
+          "query": "sunrise sea"
+        },
+        {
+          "provider": "pixabay",
+          "id": "2017536",
+          "url": "https://pixabay.com/get/g82aa288ccf52af57ea538ee9374252787b4292b663562b6ff1e69f5d100fc615e597a864ded79ecb5607fb5ac14317e262d370f8a708e2bef55d017edb61c068_1280.jpg",
+          "page": "https://pixabay.com/photos/sun-survey-morning-sunrise-light-2017536/",
+          "author": "photo-graphe",
+          "license": "Pixabay Content License",
+          "w": 3673,
+          "h": 5570,
+          "query": "sunrise sea"
+        },
+        {
+          "provider": "openverse",
+          "id": "56e84a04-7f90-4d1c-8b22-f6fba07e0b8d",
+          "url": "https://cdn.stocksnap.io/img-thumbs/960w/ZVQ6HTQIOJ.jpg",
+          "page": "https://stocksnap.io/photo/sailboat-sunset-ZVQ6HTQIOJ",
+          "author": "Tricia Gray",
+          "license": "CC0 (stocksnap)",
+          "w": 3194,
+          "h": 4791,
+          "query": "sunrise mountains"
+        },
+        {
+          "provider": "pixabay",
+          "id": "4320647",
+          "url": "https://pixabay.com/get/gf5f91662b6fc7251b89c5c61160aa1a890b38491a3852da678161dda2c1b5a6159cf934a9ac963c36c74cbcfef0d9edcd0b6a932cbd00005bc03a7f3832ac1eb_1280.jpg",
+          "page": "https://pixabay.com/photos/mountain-clouds-fog-landscape-4320647/",
+          "author": "marcinjozwiak",
+          "license": "Pixabay Content License",
+          "w": 3876,
+          "h": 4845,
+          "query": "dawn sky"
+        }
+      ],
+      "bufferPostId": "6b2e09931444d0e1aa2beecf",
+      "status": "scheduled",
+      "createdAt": "2026-12-25T06:13:39.292Z"
     }
   ]
 }
