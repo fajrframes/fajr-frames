@@ -4950,8 +4950,10 @@
         }
       ],
       "bufferPostId": "6b2e09931444d0e1aa2beecf",
-      "status": "scheduled",
-      "createdAt": "2026-12-25T06:13:39.292Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T06:13:39.292Z",
+      "sentAt": "2026-12-27T07:03:15.968Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7723875322453675303"
     },
     {
       "date": "2026-12-27",
@@ -4988,8 +4990,10 @@
         }
       ],
       "bufferPostId": "6b2eaed420526577bb701f45",
-      "status": "scheduled",
-      "createdAt": "2026-12-25T17:58:44.243Z"
+      "status": "sent",
+      "createdAt": "2026-12-25T17:58:44.243Z",
+      "sentAt": "2026-12-27T12:05:38.999Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7723953424944942375"
     },
     {
       "date": "2026-12-27",
@@ -5332,6 +5336,73 @@
       "bufferPostId": "6b30a9b26a8dfd2bf78da2c7",
       "status": "scheduled",
       "createdAt": "2026-12-27T06:01:22.815Z"
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "12:00",
+      "dueAt": "2026-12-29T12:00:00.000Z",
+      "name": "2026-12-29_1200",
+      "kind": "site",
+      "siteId": "sabanci",
+      "quiz": true,
+      "theme": "site:sabanci",
+      "hook": "Where is this?",
+      "texts": [],
+      "title": "A mosque with six minarets by the river",
+      "format": "slideshow",
+      "sound": {
+        "file": "birds-openverse-86bcdd337728.m4a",
+        "kind": "birds",
+        "title": "Birds-near home 1.wav",
+        "author": "gurek",
+        "license": "CC0",
+        "page": "https://freesound.org/people/gurek/sounds/433001"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "3099387",
+          "url": "https://pixabay.com/get/ge7b712a2a6def23d2b1889fdfc233629036f2cc93d624110688ff17185370a26ff110baac74089d43fffb568de4942e45b0c94faea76f49d7b802d13d906226e_1280.jpg",
+          "page": "https://pixabay.com/photos/water-river-architecture-sky-3099387/",
+          "author": "CarlyMcCarly",
+          "license": "Pixabay Content License",
+          "w": 5184,
+          "h": 3456,
+          "query": "adana mosque"
+        }
+      ],
+      "bufferPostId": "6b3150823e18cd5004ca7a65",
+      "status": "scheduled",
+      "createdAt": "2026-12-27T17:53:06.956Z"
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "18:00",
+      "dueAt": "2026-12-29T18:00:00.000Z",
+      "name": "2026-12-29_1800",
+      "kind": "word",
+      "wordId": "khalifa",
+      "theme": "word:khalifa",
+      "hook": "The Arabic word for a successor",
+      "texts": [],
+      "title": "The Arabic word for a successor",
+      "format": "carousel",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "4434387",
+          "url": "https://pixabay.com/get/gb8826ecef995c021dfe74c97afffff51424969b43c75f3929ba827fbdb644e649169523ec56f270879ef3f7856350f03e0f52b92335b04c6599f558df0e89158_1280.jpg",
+          "page": "https://pixabay.com/photos/forest-tree-naturally-landscape-4434387/",
+          "author": "rawqstudio",
+          "license": "Pixabay Content License",
+          "w": 4190,
+          "h": 7769,
+          "query": "forest path light"
+        }
+      ],
+      "bufferPostId": "6b31508e4276e63d63a1ae06",
+      "status": "scheduled",
+      "createdAt": "2026-12-27T17:53:18.156Z"
     }
   ]
 }
