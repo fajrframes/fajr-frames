@@ -5219,8 +5219,10 @@
         }
       ],
       "bufferPostId": "6b2ffee82b0a8710745e11f2",
-      "status": "scheduled",
-      "createdAt": "2026-12-26T17:52:40.593Z"
+      "status": "sent",
+      "createdAt": "2026-12-26T17:52:40.593Z",
+      "sentAt": "2026-12-28T18:08:22.037Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7724417910076132647"
     },
     {
       "date": "2026-12-28",
@@ -5250,8 +5252,10 @@
         }
       ],
       "bufferPostId": "6b30a9997c55a0d3257cb0a3",
-      "status": "scheduled",
-      "createdAt": "2026-12-27T06:00:58.030Z"
+      "status": "sent",
+      "createdAt": "2026-12-27T06:00:58.030Z",
+      "sentAt": "2026-12-28T20:05:51.405Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7724448149971979553"
     },
     {
       "date": "2026-12-29",
@@ -5604,6 +5608,98 @@
       "bufferPostId": "6b32a44d9efd29bb472a7df7",
       "status": "scheduled",
       "createdAt": "2026-12-28T18:02:53.660Z"
+    },
+    {
+      "date": "2026-12-31",
+      "slot": "07:00",
+      "dueAt": "2026-12-31T07:00:00.000Z",
+      "name": "2026-12-31_0700",
+      "kind": "wallpaper",
+      "theme": "names",
+      "hook": "Which Name of Allah do you need today?",
+      "texts": [
+        "n41",
+        "n98",
+        "n102",
+        "n07"
+      ],
+      "title": "Which Name of Allah do you need today?",
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "bone",
+          "font": "Aref Ruqaa"
+        },
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "bone",
+          "font": "Reem Kufi"
+        },
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "bone",
+          "font": "Amiri Quran"
+        }
+      ],
+      "format": "carousel",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "970704",
+          "url": "https://pixabay.com/get/gd339b73ba45dbd896d2edd0ac24a9a22bc8bec66c6fac8548e8714f911d256dd80ed1e911bdb9a905ac6d0a46acedfe06e5a908d95571cc4b3bff7e4976f4c99_1280.jpg",
+          "page": "https://pixabay.com/photos/mountain-summit-clouds-970704/",
+          "author": "DeltaWorks",
+          "license": "Pixabay Content License",
+          "w": 3226,
+          "h": 4399,
+          "query": "misty valley"
+        },
+        {
+          "provider": "pixabay",
+          "id": "6365680",
+          "url": "https://pixabay.com/get/g6f7620adfbc900103dbcbc69840d6ad37d47760b0d731732a4f3f75be1731d6d6f2b264878fe3b8cb7cd19c77338508024b46e12181a90a73ae6bb2d7ca623da_1280.jpg",
+          "page": "https://pixabay.com/photos/lighthouse-island-sea-tower-ocean-6365680/",
+          "author": "apnear40",
+          "license": "Pixabay Content License",
+          "w": 4000,
+          "h": 6000,
+          "query": "ocean horizon"
+        },
+        {
+          "provider": "pixabay",
+          "id": "6400665",
+          "url": "https://pixabay.com/get/g57ddba11ebd6e9b8b93bacffb136f82604e5fe517b1215524cca4335deb6ca09d41a8a32344fb6cf4941a91fef0bcb34d6c2c85eaf6dc6fbb784fd1d7a0d93c7_1280.jpg",
+          "page": "https://pixabay.com/photos/aurora-night-finland-sky-stars-6400665/",
+          "author": "moonatarvainen",
+          "license": "Pixabay Content License",
+          "w": 2640,
+          "h": 3960,
+          "query": "starry sky"
+        },
+        {
+          "provider": "pixabay",
+          "id": "6071475",
+          "url": "https://pixabay.com/get/gc96cf8eb58d851bc52ffbdf31e26f0a3aa3dd2f28734a09089c82d170956d6371444574a7492ccbe9d0b01d62a9cd799fcbc8f3e5fbbd31d1e41d57103e333eb_1280.jpg",
+          "page": "https://pixabay.com/photos/snow-mountains-peak-summit-6071475/",
+          "author": "Kanenori",
+          "license": "Pixabay Content License",
+          "w": 4000,
+          "h": 5600,
+          "query": "clouds above mountains"
+        }
+      ],
+      "bufferPostId": "6b3357037cf40506c8809889",
+      "status": "scheduled",
+      "createdAt": "2026-12-29T06:45:23.516Z"
     }
   ]
 }
