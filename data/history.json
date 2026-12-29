@@ -5346,8 +5346,10 @@
         }
       ],
       "bufferPostId": "6b30a9b26a8dfd2bf78da2c7",
-      "status": "scheduled",
-      "createdAt": "2026-12-27T06:01:22.815Z"
+      "status": "sent",
+      "createdAt": "2026-12-27T06:01:22.815Z",
+      "sentAt": "2026-12-29T07:03:51.571Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7724617611257941287"
     },
     {
       "date": "2026-12-29",
@@ -5384,8 +5386,10 @@
         }
       ],
       "bufferPostId": "6b3150823e18cd5004ca7a65",
-      "status": "scheduled",
-      "createdAt": "2026-12-27T17:53:06.956Z"
+      "status": "sent",
+      "createdAt": "2026-12-27T17:53:06.956Z",
+      "sentAt": "2026-12-29T12:05:37.229Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7724695701766130977"
     },
     {
       "date": "2026-12-29",
@@ -5700,6 +5704,111 @@
       "bufferPostId": "6b3357037cf40506c8809889",
       "status": "scheduled",
       "createdAt": "2026-12-29T06:45:23.516Z"
+    },
+    {
+      "date": "2026-12-31",
+      "slot": "12:00",
+      "dueAt": "2026-12-31T12:00:00.000Z",
+      "name": "2026-12-31_1200",
+      "kind": "site",
+      "siteId": "alnoor",
+      "quiz": true,
+      "theme": "site:alnoor",
+      "hook": "Where is this?",
+      "texts": [],
+      "title": "A mosque with a record-breaking charity box",
+      "format": "slideshow",
+      "sound": {
+        "file": "rain-openverse-ad4d6958a34f.m4a",
+        "kind": "rain",
+        "title": "rain.wav",
+        "author": "sagetyrtle",
+        "license": "CC0",
+        "page": "https://freesound.org/people/sagetyrtle/sounds/87781"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "338896",
+          "url": "https://pixabay.com/get/g08b2d5ec67cd51f0a7c992cd202af909023700b60cb5ec421f6ad456f92ca76c69e69927340fe2461a5623c9abb6d6735543d8e3540b731a5137260d3366b5d2_1280.jpg",
+          "page": "https://pixabay.com/photos/mosque-sharjah-building-338896/",
+          "author": "atimedia",
+          "license": "Pixabay Content License",
+          "w": 2560,
+          "h": 1920,
+          "query": "sharjah mosque"
+        }
+      ],
+      "bufferPostId": "6b33f5e1929979eff75da5c8",
+      "status": "scheduled",
+      "createdAt": "2026-12-29T18:03:14.494Z"
+    },
+    {
+      "date": "2026-12-31",
+      "slot": "18:00",
+      "dueAt": "2026-12-31T18:00:00.000Z",
+      "name": "2026-12-31_1800",
+      "kind": "word",
+      "wordId": "hikma",
+      "theme": "word:hikma",
+      "hook": "Wisdom in Arabic, Turkish and Indonesian",
+      "texts": [],
+      "title": "Wisdom in Arabic, Turkish and Indonesian",
+      "format": "carousel",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "3755795",
+          "url": "https://pixabay.com/get/g60a43e2e93d8d2c5b45b7f9ad65b33fc448d59bc20a0f8fbe0a7e7101622271f335db1ceda09723699840630909371d7dc70a9cec275748b941584adc98e79a6_1280.jpg",
+          "page": "https://pixabay.com/photos/sunset-trees-lake-moorland-3755795/",
+          "author": "pixel2013",
+          "license": "Pixabay Content License",
+          "w": 3456,
+          "h": 5184,
+          "query": "calm lake"
+        }
+      ],
+      "bufferPostId": "6b33f5ed131484acae17fd60",
+      "status": "scheduled",
+      "createdAt": "2026-12-29T18:03:25.787Z"
+    },
+    {
+      "date": "2026-12-31",
+      "slot": "20:00",
+      "dueAt": "2026-12-31T20:00:00.000Z",
+      "name": "2026-12-31_2000",
+      "kind": "reflect",
+      "theme": "tawakkul",
+      "hook": "Pause and reflect",
+      "texts": [
+        "q182"
+      ],
+      "title": "Pause and reflect 🤍",
+      "format": "slideshow",
+      "sound": {
+        "file": "stream-openverse-65c3ac9f2eea.m4a",
+        "kind": "stream",
+        "title": "Rapids of a lively little stream - water foley",
+        "author": "voxlab",
+        "license": "CC0",
+        "page": "https://freesound.org/people/voxlab/sounds/648544"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "5848868",
+          "url": "https://pixabay.com/get/gb6aea752fa8f886b9ab68a314f85f8a20427842fadc449836f8c2e301a1f4963f93ab1d73e0d6e184ad89565875865b611db2cd7500b93576eaf22a4b9882ad8_1280.jpg",
+          "page": "https://pixabay.com/photos/lake-mountains-reflection-snow-5848868/",
+          "author": "ViJakob",
+          "license": "Pixabay Content License",
+          "w": 2250,
+          "h": 3375,
+          "query": "mountain peak clouds"
+        }
+      ],
+      "bufferPostId": "6b33f604ee76f8b08e121e8c",
+      "status": "scheduled",
+      "createdAt": "2026-12-29T18:03:48.352Z"
     }
   ]
 }
