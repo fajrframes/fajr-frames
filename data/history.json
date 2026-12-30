@@ -5516,8 +5516,10 @@
         }
       ],
       "bufferPostId": "6b320023463a1e3678bed393",
-      "status": "scheduled",
-      "createdAt": "2026-12-28T06:22:27.114Z"
+      "status": "sent",
+      "createdAt": "2026-12-28T06:22:27.114Z",
+      "sentAt": "2026-12-30T07:03:39.649Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7724988767819336993"
     },
     {
       "date": "2026-12-30",
@@ -5554,8 +5556,10 @@
         }
       ],
       "bufferPostId": "6b32a439342c77b88141c500",
-      "status": "scheduled",
-      "createdAt": "2026-12-28T18:02:33.848Z"
+      "status": "sent",
+      "createdAt": "2026-12-28T18:02:33.848Z",
+      "sentAt": "2026-12-30T12:06:13.482Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7725066853445389601"
     },
     {
       "date": "2026-12-30",
@@ -5905,6 +5909,104 @@
       "bufferPostId": "6b34a0d257756705bf9f83a7",
       "status": "scheduled",
       "createdAt": "2026-12-30T06:12:34.390Z"
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "12:00",
+      "dueAt": "2027-01-01T12:00:00.000Z",
+      "name": "2027-01-01_1200",
+      "kind": "site",
+      "siteId": "bibikhanym",
+      "quiz": false,
+      "theme": "site:bibikhanym",
+      "hook": "One of the largest mosques of the 15th century",
+      "texts": [],
+      "title": "One of the largest mosques of the 15th century",
+      "format": "slideshow",
+      "sound": {
+        "file": "birds-openverse-f09b3b23ba72.m4a",
+        "kind": "birds",
+        "title": "DeepWoodsBirdApril142012.wav",
+        "author": "kvgarlic",
+        "license": "CC0",
+        "page": "https://freesound.org/people/kvgarlic/sounds/151598"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "196942",
+          "url": "https://pixabay.com/get/g78e66c7ca5d9094f0c3fc39b9ce7cd214c622c43335550f15c7cb635cd71f09d2aa24a3b24b48ad1732c2c09743c21f8afc1c29c54dfa1790d9d8fa99c4cc470_1280.jpg",
+          "page": "https://pixabay.com/photos/bibi-xanom-mosque-samarkand-196942/",
+          "author": "LoggaWiggler",
+          "license": "Pixabay Content License",
+          "w": 4000,
+          "h": 3000,
+          "query": "bibi khanum samarkand"
+        }
+      ],
+      "bufferPostId": "6b354705bb0f54f22d6da1dc",
+      "status": "scheduled",
+      "createdAt": "2026-12-30T18:01:41.945Z"
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "18:00",
+      "dueAt": "2027-01-01T18:00:00.000Z",
+      "name": "2027-01-01_1800",
+      "kind": "word",
+      "wordId": "jumua",
+      "theme": "word:jumua",
+      "hook": "Why Friday is called the day of gathering",
+      "texts": [],
+      "title": "Why Friday is called the day of gathering",
+      "format": "carousel",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "5106501",
+          "url": "https://pixabay.com/get/g26375f86f0f70b4d00188d9f9d0a118b7db6bcf38b18c2f222dc2661ad1c9ab33b2af97911585a4fa771167d50bd8c9b3a2cdfb92d4aea62e64ad6046663541a_1280.jpg",
+          "page": "https://pixabay.com/photos/forest-tree-sunset-environment-5106501/",
+          "author": "Minaliza",
+          "license": "Pixabay Content License",
+          "w": 3864,
+          "h": 5824,
+          "query": "forest path light"
+        }
+      ],
+      "bufferPostId": "6b3547100ddb17bb3efe997f",
+      "status": "scheduled",
+      "createdAt": "2026-12-30T18:01:53.145Z"
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "20:00",
+      "dueAt": "2027-01-01T20:00:00.000Z",
+      "name": "2027-01-01_2000",
+      "kind": "name",
+      "nameId": "n06",
+      "theme": "names",
+      "hook": "Name 7 of 99",
+      "texts": [
+        "n06"
+      ],
+      "title": "Name 7 of 99: Al-Mu'min",
+      "format": "carousel",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "7963244",
+          "url": "https://pixabay.com/get/g60e0b741e2c2b06d7666ccab0046658659cbe423b9a46622c4f9ff26119cf10844c35092c9dc1b9a9e24a5d03324c36bc986ff6b29d97203de2e1a9f99e7dca6_1280.jpg",
+          "page": "https://pixabay.com/photos/desert-sand-dunes-sandstorm-7963244/",
+          "author": "Jason_Leung",
+          "license": "Pixabay Content License",
+          "w": 3072,
+          "h": 4096,
+          "query": "desert dunes sunset"
+        }
+      ],
+      "bufferPostId": "6b35471a066df54c82a19b97",
+      "status": "scheduled",
+      "createdAt": "2026-12-30T18:02:03.259Z"
     }
   ]
 }
