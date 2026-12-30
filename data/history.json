@@ -5417,8 +5417,10 @@
         }
       ],
       "bufferPostId": "6b31508e4276e63d63a1ae06",
-      "status": "scheduled",
-      "createdAt": "2026-12-27T17:53:18.156Z"
+      "status": "sent",
+      "createdAt": "2026-12-27T17:53:18.156Z",
+      "sentAt": "2026-12-29T18:08:09.530Z",
+      "link": "https://www.tiktok.com/@fajrframes114/video/7724788839042125095?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
     },
     {
       "date": "2026-12-29",
@@ -5455,8 +5457,10 @@
         }
       ],
       "bufferPostId": "6b320019ff2c8162dabca99d",
-      "status": "scheduled",
-      "createdAt": "2026-12-28T06:22:17.595Z"
+      "status": "sent",
+      "createdAt": "2026-12-28T06:22:17.595Z",
+      "sentAt": "2026-12-29T20:05:25.948Z",
+      "link": "https://www.tiktok.com/@fajrframes114/video/7724819283749915943?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
     },
     {
       "date": "2026-12-30",
@@ -5809,6 +5813,98 @@
       "bufferPostId": "6b33f604ee76f8b08e121e8c",
       "status": "scheduled",
       "createdAt": "2026-12-29T18:03:48.352Z"
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "07:00",
+      "dueAt": "2027-01-01T07:00:00.000Z",
+      "name": "2027-01-01_0700",
+      "kind": "wallpaper",
+      "theme": "jumuah",
+      "hook": "Your Friday lock screen is here",
+      "texts": [
+        "d07",
+        "q86",
+        "q150",
+        "q149"
+      ],
+      "title": "Your Friday lock screen is here",
+      "looks": [
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "clay",
+          "font": "Scheherazade New"
+        },
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "clay",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "clay",
+          "font": "Amiri Quran"
+        },
+        {
+          "layout": "full",
+          "grade": "warm",
+          "paper": "clay",
+          "font": "Scheherazade New"
+        }
+      ],
+      "format": "carousel",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "7146800",
+          "url": "https://pixabay.com/get/g67cc0669ee93d2e00cd0ab7db8dfc979315c1d4eb0153c2f884acf6b91f3ea1587c914eb950d779b086405b7075bd311cbb329646b6e1e46be9b228244f7487e_1280.jpg",
+          "page": "https://pixabay.com/photos/louvre-paris-france-building-7146800/",
+          "author": "Leonhard_Niederwimmer",
+          "license": "Pixabay Content License",
+          "w": 4667,
+          "h": 7000,
+          "query": "mosque courtyard"
+        },
+        {
+          "provider": "pixabay",
+          "id": "9780493",
+          "url": "https://pixabay.com/get/g0188d72564b9927ed771a9c86d413d8d5f515e870aa0e27eb949be58ad14c98fac34e1a8e730aaab16f0dec7d37873882e60b5306cee16f9b15e9ad3b3d50ba7_1280.jpg",
+          "page": "https://pixabay.com/photos/samarkand-architecture-registan-9780493/",
+          "author": "xusenru",
+          "license": "Pixabay Content License",
+          "w": 4672,
+          "h": 7008,
+          "query": "mosque dome"
+        },
+        {
+          "provider": "pixabay",
+          "id": "3565951",
+          "url": "https://pixabay.com/get/g21f8e28f5fc93b2e07200a627e8ae52a3c926731f2fe7af4edff126c4e321fd9ad629994c24cdb7f7a1b2fa35190091fd57a37e615e718df30f8c386fd13e52d_1280.jpg",
+          "page": "https://pixabay.com/photos/cami-date-turkey-minaret-religion-3565951/",
+          "author": "tunaolger",
+          "license": "Pixabay Content License",
+          "w": 2912,
+          "h": 4368,
+          "query": "minaret sky"
+        },
+        {
+          "provider": "pixabay",
+          "id": "9780503",
+          "url": "https://pixabay.com/get/g96ede4fd248f3be5f07aa1f7ade82b054c771e9fb055053b3551db3322030d88d026bf6b277d06a561ed807a351cafba2cf76a61b1a57fffedce319dc04855e7_1280.jpg",
+          "page": "https://pixabay.com/photos/samarkand-architecture-registan-9780503/",
+          "author": "xusenru",
+          "license": "Pixabay Content License",
+          "w": 4672,
+          "h": 7008,
+          "query": "mosque courtyard"
+        }
+      ],
+      "bufferPostId": "6b34a0d257756705bf9f83a7",
+      "status": "scheduled",
+      "createdAt": "2026-12-30T06:12:34.390Z"
     }
   ]
 }
