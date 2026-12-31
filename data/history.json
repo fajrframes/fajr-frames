@@ -5714,8 +5714,10 @@
         }
       ],
       "bufferPostId": "6b3357037cf40506c8809889",
-      "status": "scheduled",
-      "createdAt": "2026-12-29T06:45:23.516Z"
+      "status": "sent",
+      "createdAt": "2026-12-29T06:45:23.516Z",
+      "sentAt": "2026-12-31T07:04:16.866Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7725359940583329063"
     },
     {
       "date": "2026-12-31",
@@ -5752,8 +5754,10 @@
         }
       ],
       "bufferPostId": "6b33f5e1929979eff75da5c8",
-      "status": "scheduled",
-      "createdAt": "2026-12-29T18:03:14.494Z"
+      "status": "sent",
+      "createdAt": "2026-12-29T18:03:14.494Z",
+      "sentAt": "2026-12-31T12:05:31.658Z",
+      "link": "https://tiktok.com/@fajrframes5/video/7725437955346648359"
     },
     {
       "date": "2026-12-31",
@@ -6068,6 +6072,104 @@
       "bufferPostId": "6b35f2d61ce30ac4b750a33e",
       "status": "scheduled",
       "createdAt": "2026-12-31T06:14:46.410Z"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "12:00",
+      "dueAt": "2027-01-02T12:00:00.000Z",
+      "name": "2027-01-02_1200",
+      "kind": "site",
+      "siteId": "hassan2",
+      "quiz": true,
+      "theme": "site:hassan2",
+      "hook": "Where is this?",
+      "texts": [],
+      "title": "A mosque built over the ocean",
+      "format": "slideshow",
+      "sound": {
+        "file": "rain-openverse-db7935965bbd.m4a",
+        "kind": "rain",
+        "title": "Gentle Rain on leaves, babbling stream & Birds (Loopable)",
+        "author": "thinkingfish",
+        "license": "CC0",
+        "page": "https://freesound.org/people/thinkingfish/sounds/693699"
+      },
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "1623134",
+          "url": "https://pixabay.com/get/g02f23564d48a2497456d2144d2e4e6f0d3b0afad501177bc5c7a08f1a429053548f3c8521f9c4dc7fe4793797d0eadace66a34a39be47704805ae0fcd2ec5989_1280.jpg",
+          "page": "https://pixabay.com/photos/casablanca-mosque-minaret-fog-1623134/",
+          "author": "DanielWanke",
+          "license": "Pixabay Content License",
+          "w": 4928,
+          "h": 3264,
+          "query": "hassan ii mosque"
+        }
+      ],
+      "bufferPostId": "6b3698892d966fc1e3528adb",
+      "status": "scheduled",
+      "createdAt": "2026-12-31T18:01:46.026Z"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "18:00",
+      "dueAt": "2027-01-02T18:00:00.000Z",
+      "name": "2027-01-02_1800",
+      "kind": "word",
+      "wordId": "lawh",
+      "theme": "word:lawh",
+      "hook": "The Arabic word for a tablet",
+      "texts": [],
+      "title": "The Arabic word for a tablet",
+      "format": "carousel",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "2035446",
+          "url": "https://pixabay.com/get/g25f53b30276af29f3f07cc067dd2e77a33d529d1b503ffe700bd5c430d4ccf15922a33340af47e236b77be4402ed814b2bf6add187cc8222ee26ed389620747f_1280.jpg",
+          "page": "https://pixabay.com/photos/death-valley-california-desert-sky-2035446/",
+          "author": "12019",
+          "license": "Pixabay Content License",
+          "w": 1333,
+          "h": 2000,
+          "query": "mountain sunrise"
+        }
+      ],
+      "bufferPostId": "6b3698941ce30ac4b79b7b98",
+      "status": "scheduled",
+      "createdAt": "2026-12-31T18:01:56.855Z"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "20:00",
+      "dueAt": "2027-01-02T20:00:00.000Z",
+      "name": "2027-01-02_2000",
+      "kind": "dua",
+      "duaId": "parents",
+      "theme": "dua",
+      "hook": "A dua for your parents",
+      "texts": [
+        "q14"
+      ],
+      "title": "A dua for your parents 🤲",
+      "format": "carousel",
+      "photos": [
+        {
+          "provider": "pixabay",
+          "id": "6612993",
+          "url": "https://pixabay.com/get/gf95da9a80b02816e9c6839f85b4671e89f6d29b231564ad21cdd0ed7027c2ac230461873ffae1ae4a215dce361ebd9a27a1f185a5a2d92aff5ee2581c284b540_1280.jpg",
+          "page": "https://pixabay.com/photos/dolomites-mountains-fog-alps-6612993/",
+          "author": "bronzedigitals",
+          "license": "Pixabay Content License",
+          "w": 4118,
+          "h": 6177,
+          "query": "crescent moon night"
+        }
+      ],
+      "bufferPostId": "6b36989b2d966fc1e3529145",
+      "status": "scheduled",
+      "createdAt": "2026-12-31T18:02:04.438Z"
     }
   ]
 }
